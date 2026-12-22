@@ -1,0 +1,24 @@
+# Mide los videos dos veces al día y deja los números en gh-pages/medidas/retencion.json (Studio › Crecer los lee solo).
+# Sin las claves de YouTube no falla: deja escrito que faltan, y Studio lo muestra en «Qué le falta».
+name: Medir
+on:
+  schedule: [{ cron: "15 11,23 * * *" }]
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_ES: ${{ secrets.YT_REFRESH_ES }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Abrir gh-pages (o crearla)
+        run: |
+          git fetch origin gh-pages && git worktree add gh origin/gh-pages || { git worktree add --orphan -b gh-pages gh; }
+      - run: python canal/medir.py gh
+      - name: Guardar
+        run: |
+          cd gh && git config user.name "fabrica-documental" && git config user.email "fabrica@users.noreply.github.com"
+          git add medidas && (git commit -m "Medidas $(date -u +%F)" && git push origin HEAD:gh-pages) || echo "sin cambios"

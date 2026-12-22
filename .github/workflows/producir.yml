@@ -1,0 +1,55 @@
+# Produce un documental: Claude (con tu plan) escribe el guion, se revisa, se arma el largo y sus Shorts, y queda en una
+# lista «aprobacion-documental» para que lo apruebes. NO publica nada. Se lanza a mano (Actions › Producir › Run) con un tema.
+name: Producir documental
+on:
+  workflow_dispatch:
+    inputs:
+      tema: { description: "Tema del documental", required: true }
+permissions: { contents: write, issues: write }
+concurrency: { group: producir, cancel-in-progress: false }
+jobs:
+  producir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+      TEMA: ${{ inputs.tema }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Herramientas (ffmpeg, voz gratis, Claude)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install -q edge-tts pillow requests
+          npm install -g --no-fund --no-audit @anthropic-ai/claude-code
+      - name: Pruebas de la fábrica
+        run: python pruebas/probar.py
+      - name: La IA escribe el guion
+        run: |
+          if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then echo "::error::Falta el secreto CLAUDE_CODE_OAUTH_TOKEN"; exit 1; fi
+          python canal/guion.py pedido "$TEMA" > pedido.md
+          for intento in 1 2; do
+            claude -p "Lee pedido.md y escribe el guion en guion.json siguiendo sus reglas al pie de la letra. Solo el JSON." \
+              --allowedTools "Read,Write" > /dev/null
+            python canal/guion.py revisar guion.json && break
+            python canal/guion.py revisar guion.json > fallas.txt || true
+            echo "Corrige guion.json: $(cat fallas.txt)" > pedido-arreglo.md
+            claude -p "Lee pedido-arreglo.md y corrige guion.json. Solo el JSON." --allowedTools "Read,Write" > /dev/null
+          done
+          python canal/guion.py revisar guion.json
+      - name: Armar el largo y los Shorts
+        run: python canal/produccion.py guion.json salida
+      - name: Dejarlo para aprobar
+        run: |
+          ID=$(python -c "import json;print(json.load(open('salida/manifiesto.json'))['id'])")
+          gh label create aprobacion-documental --color 5319E7 2>/dev/null || true
+          gh release create "doc-$ID" salida/largo.mp4 salida/short-*.mp4 salida/miniatura.jpg salida/largo.srt salida/manifiesto.json guion.json \
+            --title "Documental: $ID" --notes "Producción para aprobar. No está publicada." --prerelease
+          python - <<'PY' > cuerpo.md
+          import json; m = json.load(open("salida/manifiesto.json"))
+          print(f"## {m['titulo']}\n\nLargo de {m['largo']['seg']/60:.0f} min y {len(m['shorts'])} Shorts que llevan a él.\n")
+          print("Videos y miniatura: en la publicación «doc-" + m["id"] + "» (Releases).\n")
+          print("Shorts:\n" + "\n".join(f"- {s['titulo']} ({s['seg']:.0f} s)" for s in m["shorts"]))
+          print("\n- [ ] Publicar en YouTube (sube en privado: primero el largo, después los Shorts con su enlace)")
+          PY
+          gh issue create --label aprobacion-documental --title "Aprobar documental $ID" --body-file cuerpo.md

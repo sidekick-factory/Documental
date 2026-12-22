@@ -1,0 +1,33 @@
+# Cuando marcas «Publicar» en una lista «aprobacion-documental», sube el largo y sus Shorts en PRIVADO.
+name: Publicar documental
+on:
+  issues: { types: [edited] }
+permissions: { contents: write, issues: write }
+concurrency: { group: publicar, cancel-in-progress: false }
+jobs:
+  publicar:
+    if: contains(github.event.issue.labels.*.name, 'aprobacion-documental') && contains(github.event.issue.body, '- [x] Publicar')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_ES: ${{ secrets.YT_REFRESH_ES }}
+      TITULO: ${{ github.event.issue.title }}
+      NUM: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bajar la producción aprobada
+        run: |
+          ID=$(echo "$TITULO" | sed -n 's/^Aprobar documental \([a-z0-9-]*\)$/\1/p')
+          [ -n "$ID" ] || { echo "::error::No entiendo el título de la lista"; exit 1; }
+          mkdir prod && gh release download "doc-$ID" -D prod
+      - name: Subir a YouTube en privado
+        run: python canal/subir.py prod
+      - name: Anotar y cerrar la lista
+        run: |
+          git config user.name "fabrica-documental"; git config user.email "fabrica@users.noreply.github.com"
+          git add canal/subidas.jsonl && git commit -m "Subido: $TITULO" && git push
+          gh issue comment "$NUM" --body "Subido en privado a YouTube. Revísalo y pásalo a público cuando quieras."
+          gh issue close "$NUM"

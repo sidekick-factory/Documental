@@ -1,0 +1,5 @@
+__pycache__/
+salida/
+*.mp4
+pedido*.md
+fallas.txt

@@ -1,0 +1,224 @@
+{
+ "id": "ejemplo-inventor",
+ "tema": "EJEMPLO: un inventor imaginario (solo para pruebas)",
+ "titulo": "EJEMPLO: El inventor que escondió su mejor idea durante 50 años",
+ "titulos_alt": [
+  "EJEMPLO: La carta que nadie leyó",
+  "EJEMPLO: Lo que el inventor no contó"
+ ],
+ "miniatura": {
+  "palabras": [
+   "LA CARTA",
+   "OCULTA"
+  ],
+  "persona": ""
+ },
+ "frase_canal": "Cada semana, lo que los grandes genios escribieron en secreto",
+ "resumen": "Guion de ejemplo para probar la fábrica. No es una historia real.",
+ "fuentes": [
+  {
+   "autor": "Fuente de ejemplo A",
+   "obra": "Libro de prueba",
+   "anio": 1950
+  },
+  {
+   "autor": "Fuente de ejemplo B",
+   "obra": "Archivo de prueba",
+   "anio": 1960
+  },
+  {
+   "autor": "Fuente de ejemplo C",
+   "obra": "Carta de prueba",
+   "anio": 1938
+  }
+ ],
+ "apertura": {
+  "texto": "Viena, 1938. EJEMPLO de apertura: un inventor imaginario guarda una carta que nadie leyó durante cincuenta años. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.. Pero hay algo todavía más extraño. ¿Qué harías tú si supieras lo que él sabía? Hoy vas a conocer su historia, y al final quizá entiendas por qué la escondió.",
+  "escenas": [
+   {
+    "busqueda": "",
+    "texto": "Viena, 1938"
+   },
+   {
+    "busqueda": "",
+    "texto": "Una carta guardada"
+   },
+   {
+    "busqueda": "",
+    "texto": "¿Qué harías tú?"
+   }
+  ]
+ },
+ "capitulos": [
+  {
+   "titulo": "Capítulo de ejemplo 1",
+   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
+   "gancho": "Pero eso no fue lo peor.",
+   "escenas": [
+    {
+     "busqueda": "",
+     "texto": "Escena 1.1"
+    },
+    {
+     "busqueda": "",
+     "texto": "Escena 1.2"
+    }
+   ]
+  },
+  {
+   "titulo": "Capítulo de ejemplo 2",
+   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
+   "gancho": "Pero eso no fue lo peor.",
+   "escenas": [
+    {
+     "busqueda": "",
+     "texto": "Escena 2.1"
+    },
+    {
+     "busqueda": "",
+     "texto": "Escena 2.2"
+    }
+   ]
+  },
+  {
+   "titulo": "Capítulo de ejemplo 3",
+   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
+   "gancho": "Pero eso no fue lo peor.",
+   "escenas": [
+    {
+     "busqueda": "",
+     "texto": "Escena 3.1"
+    },
+    {
+     "busqueda": "",
+     "texto": "Escena 3.2"
+    }
+   ]
+  },
+  {
+   "titulo": "Capítulo de ejemplo 4",
+   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
+   "gancho": "Pero eso no fue lo peor.",
+   "escenas": [
+    {
+     "busqueda": "",
+     "texto": "Escena 4.1"
+    },
+    {
+     "busqueda": "",
+     "texto": "Escena 4.2"
+    }
+   ]
+  },
+  {
+   "titulo": "Capítulo de ejemplo 5",
+   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
+   "gancho": "Pero eso no fue lo peor.",
+   "escenas": [
+    {
+     "busqueda": "",
+     "texto": "Escena 5.1"
+    },
+    {
+     "busqueda": "",
+     "texto": "Escena 5.2"
+    }
+   ]
+  },
+  {
+   "titulo": "Capítulo de ejemplo 6",
+   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
+   "gancho": "Pero eso no fue lo peor.",
+   "escenas": [
+    {
+     "busqueda": "",
+     "texto": "Escena 6.1"
+    },
+    {
+     "busqueda": "",
+     "texto": "Escena 6.2"
+    }
+   ]
+  },
+  {
+   "titulo": "Capítulo de ejemplo 7",
+   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
+   "gancho": "Pero eso no fue lo peor.",
+   "escenas": [
+    {
+     "busqueda": "",
+     "texto": "Escena 7.1"
+    },
+    {
+     "busqueda": "",
+     "texto": "Escena 7.2"
+    }
+   ]
+  },
+  {
+   "titulo": "Capítulo de ejemplo 8",
+   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
+   "gancho": "Pero eso no fue lo peor.",
+   "escenas": [
+    {
+     "busqueda": "",
+     "texto": "Escena 8.1"
+    },
+    {
+     "busqueda": "",
+     "texto": "Escena 8.2"
+    }
+   ]
+  },
+  {
+   "titulo": "Capítulo de ejemplo 9",
+   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
+   "gancho": "Pero eso no fue lo peor.",
+   "escenas": [
+    {
+     "busqueda": "",
+     "texto": "Escena 9.1"
+    },
+    {
+     "busqueda": "",
+     "texto": "Escena 9.2"
+    }
+   ]
+  },
+  {
+   "titulo": "Capítulo de ejemplo 10",
+   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
+   "gancho": "",
+   "escenas": [
+    {
+     "busqueda": "",
+     "texto": "Escena 10.1"
+    },
+    {
+     "busqueda": "",
+     "texto": "Escena 10.2"
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "gancho": "Escondió su mejor idea 50 años",
+   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar.",
+   "capitulo": 0,
+   "cierre": "La historia completa está en el video del canal."
+  },
+  {
+   "gancho": "Nadie leyó esta carta",
+   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar.",
+   "capitulo": 3,
+   "cierre": "La historia completa está en el video del canal."
+  },
+  {
+   "gancho": "Lo que dijo al final",
+   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar.",
+   "capitulo": 9,
+   "cierre": "La historia completa está en el video del canal."
+  }
+ ]
+}

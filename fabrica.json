@@ -1,0 +1,10 @@
+{
+  "id": "documental",
+  "nombre": "Documentales de genios",
+  "tipo": "documental",
+  "etiqueta": "aprobacion-documental",
+  "medidas": { "retencion": "medidas/retencion.json" },
+  "canales": [
+    { "id": "genios-es", "nombre": "Canal de documentales (nombre por elegir)", "idioma": "es", "red": "youtube", "formatos": ["largo", "short"] }
+  ]
+}
