@@ -1,0 +1,8 @@
+{
+ "fecha": "2026-12-22",
+ "claves": false,
+ "videos": {},
+ "avisos": [
+  "faltan las claves de YouTube en los secretos del repositorio: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_ES"
+ ]
+}
