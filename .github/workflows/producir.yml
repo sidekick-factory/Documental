@@ -51,13 +51,15 @@ jobs:
         run: |
           ID=$(python -c "import json;print(json.load(open('salida/manifiesto.json'))['id'])")
           gh label create aprobacion-documental --color 5319E7 2>/dev/null || true
-          gh release create "doc-$ID" salida/largo.mp4 salida/short-*.mp4 salida/miniatura.jpg salida/largo.srt salida/manifiesto.json guion.json \
-            --title "Documental: $ID" --notes "Producción para aprobar. No está publicada." --prerelease
+          export TAG="doc-$ID-$(date -u +%Y%m%d-%H%M)"
+          gh release create "$TAG" salida/largo.mp4 salida/short-*.mp4 salida/miniatura.jpg salida/largo.srt salida/manifiesto.json guion.json \
+            --title "Documental: $ID ($TAG)" --notes "Producción para aprobar. No está publicada." --prerelease
           python - <<'PY' > cuerpo.md
           import json; m = json.load(open("salida/manifiesto.json"))
           print(f"## {m['titulo']}\n\nLargo de {m['largo']['seg']/60:.0f} min y {len(m['shorts'])} Shorts que llevan a él.\n")
-          print("Videos y miniatura: en la publicación «doc-" + m["id"] + "» (Releases).\n")
+          import os; print("Videos y miniatura: en la publicación «" + os.environ["TAG"] + "» (Releases).\n")
+          print("Producción: " + os.environ["TAG"] + "\n")
           print("Shorts:\n" + "\n".join(f"- {s['titulo']} ({s['seg']:.0f} s)" for s in m["shorts"]))
           print("\n- [ ] Publicar en YouTube (sube en privado: primero el largo, después los Shorts con su enlace)")
           PY
-          gh issue create --label aprobacion-documental --title "Aprobar documental $ID" --body-file cuerpo.md
+          gh issue create --label aprobacion-documental --title "Aprobar documental $ID ($(date -u +%d-%m %H:%M))" --body-file cuerpo.md

@@ -15,14 +15,16 @@ jobs:
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_ES: ${{ secrets.YT_REFRESH_ES }}
       TITULO: ${{ github.event.issue.title }}
+      CUERPO: ${{ github.event.issue.body }}
       NUM: ${{ github.event.issue.number }}
     steps:
       - uses: actions/checkout@v4
       - name: Bajar la producción aprobada
         run: |
-          ID=$(echo "$TITULO" | sed -n 's/^Aprobar documental \([a-z0-9-]*\)$/\1/p')
-          [ -n "$ID" ] || { echo "::error::No entiendo el título de la lista"; exit 1; }
-          mkdir prod && gh release download "doc-$ID" -D prod
+          TAG=$(printf '%s\n' "$CUERPO" | sed -n 's/^Producción: \(doc-[a-z0-9-]*\)\r\{0,1\}$/\1/p' | head -1)
+          [ -n "$TAG" ] || TAG="doc-$(echo "$TITULO" | sed -n 's/^Aprobar documental \([a-z0-9-]*\).*$/\1/p')"
+          [ "$TAG" != "doc-" ] || { echo "::error::No encuentro qué producción aprobar"; exit 1; }
+          mkdir prod && gh release download "$TAG" -D prod
       - name: Subir a YouTube en privado
         run: python canal/subir.py prod
       - name: Anotar y cerrar la lista
