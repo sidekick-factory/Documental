@@ -62,4 +62,4 @@ jobs:
           print("Shorts:\n" + "\n".join(f"- {s['titulo']} ({s['seg']:.0f} s)" for s in m["shorts"]))
           print("\n- [ ] Publicar en YouTube (sube en privado: primero el largo, después los Shorts con su enlace)")
           PY
-          gh issue create --label aprobacion-documental --title "Aprobar documental $ID ($(date -u +%d-%m %H:%M))" --body-file cuerpo.md
+          gh issue create --label aprobacion-documental --title "Aprobar documental $ID ($(date -u "+%d-%m %H:%M"))" --body-file cuerpo.md
