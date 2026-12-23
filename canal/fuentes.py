@@ -124,13 +124,16 @@ def ia(pedido: str, destino: Path, estilo: str = "") -> dict | None:
     for vez in range(3):
         try:
             r = requests.post(url, timeout=120, headers={"Authorization": f"Bearer {os.environ['CF_API_TOKEN']}"},
-                              json={"prompt": texto, "steps": 4, "seed": int(_hash(pedido)[:6], 16)})
+                              json={"prompt": texto, "steps": 4})   # el modelo solo acepta prompt y steps
             if r.status_code in (401, 403):
                 _ia.update(apagada=True, motivo="la clave de Cloudflare no sirve o no tiene permiso de Workers AI")
             elif r.status_code == 429 or (r.status_code >= 400 and re.search(r"neuron|daily|quota|limit", r.text, re.I)):
                 _ia.update(apagada=True, motivo="se terminó el cupo gratis del día de Cloudflare")
             if _ia["apagada"]:
                 print(f"[ia] apagada: {_ia['motivo']} ({r.status_code})", file=sys.stderr)
+                return None
+            if 400 <= r.status_code < 500:   # pedido mal armado: reintentar no sirve; se dice por qué
+                print(f"[ia] «{pedido[:60]}»: Cloudflare respondió {r.status_code}: {r.text[:300]}", file=sys.stderr)
                 return None
             r.raise_for_status()
             img = Image.open(io.BytesIO(base64.b64decode(r.json()["result"]["image"]))).convert("RGB")
