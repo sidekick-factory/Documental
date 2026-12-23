@@ -10,6 +10,7 @@ import hashlib
 import io
 import os
 import re
+import time
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -68,7 +69,7 @@ def intentos(busqueda: str) -> list[str]:
     return list(dict.fromkeys(out))
 
 
-AJENAS = re.compile(r"^PIA\d|NASA|[Cc]onfused|[Ff]alsely|[Mm]isidentified|exoplanet|Kepler[- ]?(space|telescope|mission)|\d{4}-\d\d-\d\d", re.I)   # el telescopio Kepler y fotos actuales
+AJENAS = re.compile(r"\.(djvu|pdf)$|Kepler[- ]?\d|^PIA\d|NASA|[Cc]onfused|[Ff]alsely|[Mm]isidentified|exoplanet|Kepler[- ]?(space|telescope|mission)|\d{4}-\d\d-\d\d", re.I)   # el telescopio Kepler y fotos actuales
 
 
 def buscar(busqueda: str, destino: Path, texto_tarjeta: str = "") -> dict:
@@ -78,14 +79,21 @@ def buscar(busqueda: str, destino: Path, texto_tarjeta: str = "") -> dict:
     import sys
     paginas = []
     for q in intentos(busqueda):
-        try:
-            r = requests.get(API, headers=AGENTE, timeout=30, params={
-                "action": "query", "format": "json", "generator": "search", "gsrsearch": q,
-                "gsrnamespace": 6, "gsrlimit": 12, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 2200})
-            paginas = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
-        except Exception as e:
-            print(f"[imagenes] «{q}»: la búsqueda falló ({type(e).__name__})", file=sys.stderr)
-            paginas = []
+        paginas = []
+        for vez in range(3):   # Wikimedia a veces corta por muchas consultas seguidas: se espera y se reintenta
+            try:
+                r = requests.get(API, headers=AGENTE, timeout=30, params={
+                    "action": "query", "format": "json", "generator": "search", "gsrsearch": q,
+                    "gsrnamespace": 6, "gsrlimit": 12, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 2200})
+                j = r.json()
+                if r.status_code == 429 or "error" in j:
+                    raise RuntimeError(str(r.status_code))
+                paginas = sorted((j.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+                break
+            except Exception as e:
+                print(f"[imagenes] «{q}»: la búsqueda falló ({type(e).__name__} {e}), intento {vez + 1}", file=sys.stderr)
+                time.sleep(3 * (vez + 1))
+        time.sleep(0.4)
         paginas = [p for p in paginas if not AJENAS.search(p.get("title", "")) and
                    ((p.get("imageinfo") or [{}])[0].get("mime", "image/jpeg") or "").startswith("image/") and
                    not (p.get("imageinfo") or [{}])[0].get("mime", "").endswith(("svg+xml", "gif"))]
