@@ -141,9 +141,11 @@ def resolver(t: dict, n: int, carpeta: Path, evitar: set, estilo_ia: str = "") -
     if v == "frase":
         rs = _real(busca, carpeta, 1, evitar) if busca else []
         return [{**r, "como": "frase"} for r in rs[:1]]
+    if v == "stock" and not pide:   # sin banco de fotos, el detalle genérico se recrea (nunca una foto cualquiera de Wikimedia)
+        pide = f"{busca}, still life detail, 17th century, no modern objects"
     pasos = {"real": [("real", busca), ("stock", alt), ("ia", pide), ("real", alt)],
              "escena": [("ia", pide), ("stock", busca or alt), ("real", alt)],   # una foto real cualquiera engaña: solo si se dio «alt»
-             "stock": [("stock", busca), ("ia", pide), ("real", alt or busca)]}[v]
+             "stock": [("stock", busca), ("ia", pide), ("real", alt)]}[v]
     out = []
     for fuente, q in pasos:
         if len(out) >= n or not q:

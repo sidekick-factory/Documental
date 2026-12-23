@@ -77,7 +77,8 @@ def producir(g: dict, sal: Path, prueba=False, muestra=False) -> dict:
         tiempos = T.cortes(dichos, dicho["palabras"], dicho["seg"])
         tomas_plan, reales = [], []
         for toma, (t0, t1) in zip(lista, tiempos):
-            n = 1 if toma.get("ver") in ("cita", "frase") else T.cuantas_imagenes(t1 - t0)
+            # las escenas con IA van de a una (cuidan el cupo del día); las reales se parten si la frase es larga
+            n = T.cuantas_imagenes(t1 - t0) if toma.get("ver") == "real" else 1
             rs = T.resolver(toma, n, tr / "img", vistos, g.get("epoca", ""))
             for r in rs:
                 fuentes_usadas[r.get("fuente", "real")] = fuentes_usadas.get(r.get("fuente", "real"), 0) + 1
