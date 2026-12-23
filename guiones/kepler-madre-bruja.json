@@ -51,23 +51,23 @@
   "texto": "Ratisbona, noviembre de 1630. Un hombre de cincuenta y ocho años llega a caballo a una ciudad que no es la suya. Viene con fiebre. Y viene a cobrar un sueldo que el emperador le debe desde hace años. Muere pocos días después, lejos de su mujer y de sus hijos. Ese hombre había descubierto las tres leyes que gobiernan el movimiento de los planetas. Las mismas que, cuatro siglos después, todavía se usan para calcular órbitas. Se llamaba Johannes Kepler. Y su tumba no existe: la guerra la borró pocos años después. Pero eso no es lo más extraño de su vida. Diez años antes, mientras terminaba un libro sobre la música de los planetas, Kepler tuvo que dejarlo todo para defender a su madre. Katharina, una viuda que vendía hierbas, estaba encerrada y encadenada. La acusaban de bruja. Y un manuscrito que circulaba de mano en mano, una historia sobre un viaje a la Luna, lo había escrito él. Años después, el propio Kepler sospechó que aquel sueño había alimentado los rumores contra ella. Pero hay algo todavía más extraño. Antes de morir, Kepler escribió las palabras que quería sobre su tumba. ¿Qué escribe un hombre que midió el cielo cuando sabe que va a desaparecer bajo la tierra? Hoy vas a conocer la historia de Kepler y de su madre. Y al final quizá entiendas por qué, para él, buscar las leyes del cielo y buscar a Dios eran exactamente lo mismo.",
   "escenas": [
    {
-    "busqueda": "Regensburg engraving Merian",
+    "busqueda": "Regensburg Merian",
     "texto": "Ratisbona, 1630"
    },
    {
-    "busqueda": "Johannes Kepler portrait 1610",
+    "busqueda": "Johannes Kepler 1610",
     "texto": "Johannes Kepler"
    },
    {
-    "busqueda": "Kepler planetary orbits diagram",
+    "busqueda": "Mysterium Cosmographicum",
     "texto": "Las leyes de los planetas"
    },
    {
-    "busqueda": "witch trial woodcut 17th century",
+    "busqueda": "Hexenverbrennung",
     "texto": "La acusaban de bruja"
    },
    {
-    "busqueda": "Kepler Somnium 1634 title page",
+    "busqueda": "Somnium Kepler",
     "texto": "Un sueño sobre la Luna"
    }
   ]
@@ -79,7 +79,7 @@
    "gancho": "Lo que nadie imaginaba es que ese niño enfermo iba a estudiar para ser pastor.",
    "escenas": [
     {
-     "busqueda": "Weil der Stadt Merian engraving",
+     "busqueda": "Weil der Stadt Merian",
      "texto": "Weil der Stadt"
     },
     {
@@ -87,7 +87,7 @@
      "texto": "El cometa de 1577"
     },
     {
-     "busqueda": "lunar eclipse woodcut 16th century",
+     "busqueda": "Mondfinsternis",
      "texto": "Un eclipse de Luna"
     }
    ]
@@ -98,19 +98,19 @@
    "gancho": "Pero la verdadera revelación le llegó en medio de una clase.",
    "escenas": [
     {
-     "busqueda": "Tübingen Merian engraving",
+     "busqueda": "Tübingen Merian",
      "texto": "Tubinga"
     },
     {
-     "busqueda": "Michael Maestlin portrait",
+     "busqueda": "Michael Maestlin",
      "texto": "Michael Maestlin"
     },
     {
-     "busqueda": "Copernicus heliocentric diagram De revolutionibus",
+     "busqueda": "De revolutionibus orbium coelestium",
      "texto": "El Sol en el centro"
     },
     {
-     "busqueda": "Graz Merian engraving",
+     "busqueda": "Graz Merian",
      "texto": "Graz, 1594"
     }
    ]
@@ -121,7 +121,7 @@
    "gancho": "Pero en la tierra, las cosas estaban a punto de ponerse peligrosas.",
    "escenas": [
     {
-     "busqueda": "Mysterium Cosmographicum platonic solids model",
+     "busqueda": "Kepler Platonic solids",
      "texto": "El modelo de los sólidos perfectos"
     },
     {
@@ -129,7 +129,7 @@
      "texto": "El misterio del cosmos, 1596"
     },
     {
-     "busqueda": "platonic solids Kepler",
+     "busqueda": "Harmonices Mundi solids",
      "texto": "Cinco sólidos, seis planetas"
     }
    ]
@@ -140,19 +140,19 @@
    "gancho": "Lo que iba a encontrar en esos números le costaría años de lucha.",
    "escenas": [
     {
-     "busqueda": "Prague castle engraving 17th century",
+     "busqueda": "Prag Merian",
      "texto": "Praga"
     },
     {
-     "busqueda": "Tycho Brahe portrait",
+     "busqueda": "Tycho Brahe",
      "texto": "Tycho Brahe"
     },
     {
-     "busqueda": "Uraniborg engraving Blaeu",
+     "busqueda": "Uraniborg",
      "texto": "El observatorio de Tycho"
     },
     {
-     "busqueda": "Rudolf II portrait Hans von Aachen",
+     "busqueda": "Rudolf II Hans von Aachen",
      "texto": "El emperador Rodolfo Segundo"
     }
    ]
@@ -163,11 +163,11 @@
    "gancho": "Pero el cielo que se ordenaba ante sus ojos contrastaba con una vida que estaba a punto de romperse.",
    "escenas": [
     {
-     "busqueda": "Mars orbit diagram Astronomia Nova",
+     "busqueda": "Astronomia nova Kepler",
      "texto": "La órbita de Marte"
     },
     {
-     "busqueda": "Astronomia Nova 1609 title page",
+     "busqueda": "Astronomia nova 1609",
      "texto": "Astronomía nueva, 1609"
     },
     {
@@ -175,7 +175,7 @@
      "texto": "Un cuarto del ancho de la Luna"
     },
     {
-     "busqueda": "ellipse Kepler first law diagram",
+     "busqueda": "Kepler ellipse",
      "texto": "Una elipse"
     }
    ]
@@ -186,7 +186,7 @@
    "gancho": "Entonces llegó la carta que nadie quiere recibir.",
    "escenas": [
     {
-     "busqueda": "Prague 1611 engraving",
+     "busqueda": "Prague 1611",
      "texto": "Praga, 1611"
     },
     {
@@ -194,7 +194,7 @@
      "texto": "Linz"
     },
     {
-     "busqueda": "17th century family mourning engraving",
+     "busqueda": "Totentanz",
      "texto": "Lo que perdió en 1611"
     }
    ]
@@ -205,19 +205,19 @@
    "gancho": "Y sabía otra cosa: que algo escrito por él mismo podía estar en manos de los acusadores.",
    "escenas": [
     {
-     "busqueda": "Leonberg Merian engraving",
+     "busqueda": "Leonberg Merian",
      "texto": "Leonberg"
     },
     {
-     "busqueda": "witch trial woodcut 17th century",
+     "busqueda": "Hexenverbrennung",
      "texto": "Una acusación de brujería"
     },
     {
-     "busqueda": "medicinal herbs woodcut 16th century",
+     "busqueda": "Kräuterbuch",
      "texto": "Hierbas y remedios"
     },
     {
-     "busqueda": "witch burning engraving 17th century",
+     "busqueda": "Hexen Holzschnitt",
      "texto": "La hoguera"
     }
    ]
@@ -228,15 +228,15 @@
    "gancho": "Mientras tanto, la acusación se convirtió en un proceso. Y el proceso, en una celda.",
    "escenas": [
     {
-     "busqueda": "Kepler Somnium 1634 title page",
+     "busqueda": "Somnium Kepler",
      "texto": "Sueño, publicado en 1634"
     },
     {
-     "busqueda": "Galileo Sidereus Nuncius moon drawings",
+     "busqueda": "Sidereus Nuncius",
      "texto": "La Luna"
     },
     {
-     "busqueda": "Earth from the moon engraving 17th century",
+     "busqueda": "Selenographia Hevelius",
      "texto": "La Tierra vista desde la Luna"
     }
    ]
@@ -247,15 +247,15 @@
    "gancho": "Y lo más asombroso es lo que publicó justo en medio de esa pesadilla.",
    "escenas": [
     {
-     "busqueda": "17th century prison engraving",
+     "busqueda": "Kerker Kupferstich",
      "texto": "Güglingen, 1620"
     },
     {
-     "busqueda": "Württemberg map 17th century",
+     "busqueda": "Württemberg Karte 1600",
      "texto": "Württemberg"
     },
     {
-     "busqueda": "17th century manuscript legal document",
+     "busqueda": "Kepler manuscript",
      "texto": "La defensa"
     }
    ]
@@ -266,15 +266,15 @@
    "gancho": "Unos meses después, a su madre la llevaron frente al verdugo.",
    "escenas": [
     {
-     "busqueda": "Harmonices Mundi planet melodies",
+     "busqueda": "Harmonices Mundi",
      "texto": "Las melodías de los planetas"
     },
     {
-     "busqueda": "Harmonices Mundi 1619 title page",
+     "busqueda": "Harmonices Mundi 1619",
      "texto": "La armonía del mundo, 1619"
     },
     {
-     "busqueda": "solar system orbits diagram 17th century",
+     "busqueda": "Harmonia Macrocosmica Cellarius",
      "texto": "Cuanto más lejos, más lento"
     }
    ]
@@ -285,15 +285,15 @@
    "gancho": "Kepler había salvado a su madre de la hoguera. Pero su propia iglesia le tenía reservada otra herida.",
    "escenas": [
     {
-     "busqueda": "torture instruments engraving 17th century",
+     "busqueda": "Folterinstrumente",
      "texto": "Los instrumentos"
     },
     {
-     "busqueda": "old woman praying engraving",
+     "busqueda": "betende Frau Dürer",
      "texto": "Rezó el Padrenuestro"
     },
     {
-     "busqueda": "17th century village engraving Germany",
+     "busqueda": "Dorf Merian",
      "texto": "La vuelta al pueblo"
     }
    ]
@@ -304,15 +304,15 @@
    "gancho": "Pero la gran guerra ya había empezado, y no iba a dejarle terminar en paz su última obra.",
    "escenas": [
     {
-     "busqueda": "Lutheran church interior 17th century engraving",
+     "busqueda": "Lutherische Kirche Kupferstich",
      "texto": "Su propia iglesia"
     },
     {
-     "busqueda": "Johannes Kepler portrait 1620",
+     "busqueda": "Johannes Kepler 1620",
      "texto": "Kepler"
     },
     {
-     "busqueda": "God as geometer medieval manuscript",
+     "busqueda": "God as architect Bible moralisee",
      "texto": "Dios geómetra"
     }
    ]
@@ -323,19 +323,19 @@
    "gancho": "Su último viaje empezó por una deuda.",
    "escenas": [
     {
-     "busqueda": "Tabulae Rudolphinae frontispiece 1627",
+     "busqueda": "Tabulae Rudolphinae",
      "texto": "Las Tablas Rudolfinas"
     },
     {
-     "busqueda": "Thirty Years War Callot Miseries of War",
+     "busqueda": "Callot Misères de la guerre",
      "texto": "La Guerra de los Treinta Años"
     },
     {
-     "busqueda": "Ulm Merian engraving",
+     "busqueda": "Ulm Merian",
      "texto": "Ulm, 1627"
     },
     {
-     "busqueda": "Gassendi transit of Mercury 1631",
+     "busqueda": "Pierre Gassendi",
      "texto": "Mercurio frente al Sol"
     }
    ]
@@ -346,19 +346,19 @@
    "gancho": "",
    "escenas": [
     {
-     "busqueda": "Regensburg Merian engraving",
+     "busqueda": "Regensburg Merian 1644",
      "texto": "Ratisbona, noviembre de 1630"
     },
     {
-     "busqueda": "Kepler monument Regensburg",
+     "busqueda": "Keplerdenkmal Regensburg",
      "texto": "Su tumba perdida"
     },
     {
-     "busqueda": "Johannes Kepler portrait",
+     "busqueda": "Johannes Kepler",
      "texto": "Medí los cielos"
     },
     {
-     "busqueda": "starry night engraving 17th century",
+     "busqueda": "Harmonia Macrocosmica",
      "texto": "Ahora mido las sombras de la tierra"
     }
    ]

@@ -58,19 +58,39 @@ def tarjeta(texto: str, destino: Path, ancho=1920, alto=1080) -> dict:
     return {"archivo": str(destino), "titulo": "", "autor": "", "licencia": "", "url": "", "tarjeta": True}
 
 
+def intentos(busqueda: str) -> list[str]:
+    """De la búsqueda más precisa a la más simple: Wikimedia exige todas las palabras, así que se van soltando (pura)."""
+    ps = busqueda.split()
+    out = [busqueda + " filetype:bitmap", busqueda]
+    for n in (3, 2):
+        if len(ps) > n:
+            out.append(" ".join(ps[:n]) + " filetype:bitmap")
+    return list(dict.fromkeys(out))
+
+
+AJENAS = re.compile(r"^PIA\d|NASA|exoplanet|Kepler[- ]?(space|telescope|mission)|\d{4}-\d\d-\d\d", re.I)   # el telescopio Kepler y fotos actuales
+
+
 def buscar(busqueda: str, destino: Path, texto_tarjeta: str = "") -> dict:
     if os.environ.get("IMAGENES") == "prueba" or not busqueda:
         return tarjeta(texto_tarjeta or busqueda, destino)
     import requests
     import sys
-    try:
-        r = requests.get(API, headers=AGENTE, timeout=30, params={
-            "action": "query", "format": "json", "generator": "search", "gsrsearch": busqueda + " filetype:bitmap",
-            "gsrnamespace": 6, "gsrlimit": 12, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 2200})
-        paginas = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
-    except Exception as e:
-        print(f"[imagenes] «{busqueda}»: la búsqueda falló ({type(e).__name__} {getattr(locals().get('r'), 'status_code', '')})", file=sys.stderr)
-        paginas = []
+    paginas = []
+    for q in intentos(busqueda):
+        try:
+            r = requests.get(API, headers=AGENTE, timeout=30, params={
+                "action": "query", "format": "json", "generator": "search", "gsrsearch": q,
+                "gsrnamespace": 6, "gsrlimit": 12, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 2200})
+            paginas = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+        except Exception as e:
+            print(f"[imagenes] «{q}»: la búsqueda falló ({type(e).__name__})", file=sys.stderr)
+            paginas = []
+        paginas = [p for p in paginas if not AJENAS.search(p.get("title", "")) and
+                   ((p.get("imageinfo") or [{}])[0].get("mime", "image/jpeg") or "").startswith("image/") and
+                   not (p.get("imageinfo") or [{}])[0].get("mime", "").endswith(("svg+xml", "gif"))]
+        if paginas:
+            break
     motivos = []
     for p in paginas:
         ii = (p.get("imageinfo") or [{}])[0]
