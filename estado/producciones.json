@@ -187,7 +187,33 @@
     },
     "nota": "El guion se escribió en el chat con tu plan de Claude: no tiene costo aparte medido."
    }
+  },
+  {
+   "id": "kepler-muestra",
+   "tag": "doc-kepler-muestra-20261223-1904",
+   "titulo": "Muestra de 1 minuto: Kepler descifró el cielo mientras su madre esperaba en cadenas un juicio por bruja",
+   "canal": "genios-es",
+   "idioma": "es",
+   "dia": "2026-12-23",
+   "issue": 6,
+   "largo": {
+    "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-kepler-muestra-20261223-1904/largo.mp4",
+    "seg": 62.9,
+    "miniatura": "https://github.com/sidekick-factory/Documental/releases/download/doc-kepler-muestra-20261223-1904/miniatura.jpg"
+   },
+   "shorts": [],
+   "imagenes_reales": 10,
+   "minutos_maquina": 7.0,
+   "gasto": {
+    "total_usd": 0.0,
+    "por_etapa": {
+     "voz": 0.0,
+     "imagenes": 0.0,
+     "maquina": 0.0
+    },
+    "nota": "El guion se escribió en el chat con tu plan de Claude: no tiene costo aparte medido."
+   }
   }
  ],
- "actualizado": "2026-12-23T06:43:48+00:00"
+ "actualizado": "2026-12-23T19:04:06+00:00"
 }
