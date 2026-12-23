@@ -83,6 +83,15 @@ def _paginas(busqueda: str) -> tuple[list[dict], int]:
     import requests
     import sys
     paginas, nivel = [], 0
+    if busqueda.startswith("File:"):   # un archivo exacto de Commons (retratos y documentos clave: sin sorpresas)
+        try:
+            j = requests.get(API, headers=AGENTE, timeout=30, params={
+                "action": "query", "format": "json", "titles": busqueda, "prop": "imageinfo",
+                "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 2600}).json()
+            return [p for p in (j.get("query") or {}).get("pages", {}).values() if p.get("imageinfo")], 0
+        except Exception as e:
+            print(f"[imagenes] «{busqueda}»: no se pudo leer ({type(e).__name__})", file=sys.stderr)
+            return [], 0
     for nivel, q in enumerate(intentos(busqueda)):
         paginas = []
         for vez in range(4):   # Wikimedia a veces dice «búsqueda muy ocupada»: se espera cada vez más y se reintenta

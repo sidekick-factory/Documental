@@ -30,6 +30,6 @@ with tempfile.TemporaryDirectory() as d:
         rs = T.resolver(t, 1, Path(d), vistas, g.get("epoca", ""))
         de = rs[0].get("fuente", "real") if rs else "sin imagen"
         cuenta[f"{t['ver']}->{de}"] += 1
-        print(f"{k:3d} {t['ver']:6s} -> {de:8s} {rs[0].get('como', '') if rs else '':8s} {(t.get('busca') or t.get('pide') or '')[:60]}", flush=True)
+        print(f"{k:3d} {t['ver']:6s} -> {de:8s} {rs[0].get('como', '') if rs else '':8s} {(t.get('busca') or t.get('pide') or '')[:50]:50s} = {(rs[0].get('titulo') or '')[:70] if rs else ''}", flush=True)
 print("\n" + "\n".join(f"{k}: {v}" for k, v in sorted(cuenta.items())))
 print("IA:", F.estado_ia())

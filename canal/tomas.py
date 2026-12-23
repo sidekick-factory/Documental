@@ -142,7 +142,7 @@ def resolver(t: dict, n: int, carpeta: Path, evitar: set, estilo_ia: str = "") -
         rs = _real(busca, carpeta, 1, evitar) if busca else []
         return [{**r, "como": "frase"} for r in rs[:1]]
     pasos = {"real": [("real", busca), ("stock", alt), ("ia", pide), ("real", alt)],
-             "escena": [("ia", pide), ("stock", busca or alt), ("real", busca or alt)],
+             "escena": [("ia", pide), ("stock", busca or alt), ("real", alt)],   # una foto real cualquiera engaña: solo si se dio «alt»
              "stock": [("stock", busca), ("ia", pide), ("real", alt or busca)]}[v]
     out = []
     for fuente, q in pasos:
