@@ -57,11 +57,18 @@
    },
    {
     "dice": "Una viuda de setenta y cuatro años lleva más de un año encerrada y encadenada.",
-    "ver": "real",
+    "ver": "escena",
+    "pide": "an elderly peasant woman sitting on straw in a dark stone cell, iron chain on her ankle, faint light from a small window",
     "busca": "Hexen Holzschnitt 1555"
    },
    {
-    "dice": "Hoy la llevan ante el verdugo. La acusan de bruja, y en esos años muchas mujeres como ella terminaron en la hoguera.",
+    "dice": "Hoy la llevan ante el verdugo.",
+    "ver": "escena",
+    "pide": "two guards leading an old woman in a headscarf down a dark stone corridor lit by a torch, seen from behind",
+    "busca": "Folterinstrumente"
+   },
+   {
+    "dice": "La acusan de bruja, y en esos años muchas mujeres como ella terminaron en la hoguera.",
     "ver": "real",
     "busca": "Hexenverbrennung Derenburg 1555",
     "como": "pantalla"
@@ -85,7 +92,13 @@
     "busca": "Johannes Kepler 1627 portrait"
    },
    {
-    "dice": "Para salvarla, dejó sus libros y escribió su defensa punto por punto.",
+    "dice": "Para salvarla, dejó sus libros y viajó a defenderla.",
+    "ver": "escena",
+    "pide": "a man in a black 17th century coat riding a horse along a muddy country road under grey clouds, seen from behind",
+    "busca": "Württemberg"
+   },
+   {
+    "dice": "Y escribió su defensa punto por punto.",
     "ver": "real",
     "busca": "Astronomia nova title page 1609",
     "como": "copia"
