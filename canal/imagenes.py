@@ -139,6 +139,20 @@ def elegir(paginas: list[dict], cuantas: int, evitar: set) -> tuple[list[dict], 
     return elegidas, motivos
 
 
+GENERICAS = {"portrait", "woodcut", "holzschnitt", "engraving", "title", "page", "diagram", "model", "century", "16th",
+             "17th", "with", "from", "drawings", "drawing", "old", "file", "jpg", "png"}
+
+
+def relacionada(busqueda: str, titulo: str) -> bool:
+    """¿El archivo tiene que ver con lo buscado? Comparte al menos una palabra con significado (pura)."""
+    import unicodedata
+    def palabras(t):
+        t = unicodedata.normalize("NFKD", t.lower()).encode("ascii", "ignore").decode()
+        return {w for w in re.findall(r"[a-z]{4,}", t) if w not in GENERICAS}
+    q = palabras(busqueda)
+    return not q or bool(q & palabras(titulo))
+
+
 def buscar_varias(busqueda: str, carpeta: Path, texto_tarjeta: str = "", cuantas: int = 3, evitar: set | None = None) -> list[dict]:
     """Hasta `cuantas` imágenes distintas para una escena (más imágenes = más cambios en pantalla). Si no hay ninguna,
     una tarjeta con la frase. Cada una: {"archivo", "titulo", "autor", "licencia", "url", "ancho"}."""
@@ -148,8 +162,12 @@ def buscar_varias(busqueda: str, carpeta: Path, texto_tarjeta: str = "", cuantas
     import requests
     import sys
     paginas, nivel = _paginas(busqueda)
+    exacta = busqueda.startswith("File:")
+    if not exacta:   # un resultado que no comparte ninguna palabra con lo buscado es casi siempre otra cosa
+        paginas = [p for p in paginas if relacionada(busqueda, p.get("title", ""))]
     # con la búsqueda simplificada los resultados se alejan del tema: solo se toma el primero
-    elegidas, motivos = elegir(paginas, cuantas if nivel == 0 else 1, evitar or set())
+    # (un archivo exacto se puede repetir: se eligió a mano, como el retrato de la persona)
+    elegidas, motivos = elegir(paginas, cuantas if nivel == 0 else 1, set() if exacta else (evitar or set()))
     out = []
     for k, p in enumerate(elegidas):
         ii = (p.get("imageinfo") or [{}])[0]

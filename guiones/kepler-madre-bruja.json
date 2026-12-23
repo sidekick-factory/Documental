@@ -68,7 +68,7 @@
  ],
  "miniatura": {
   "persona": "Johannes Kepler",
-  "busca": "Johannes Kepler 1620",
+  "busca": "File:Portrait of Johannes Kepler.jpg",
   "versiones": [
    [
     "SALVÓ A SU MADRE",
@@ -105,30 +105,29 @@
    {
     "dice": "Le muestran los instrumentos de tortura, uno por uno, y le explican para qué sirve cada uno.",
     "ver": "real",
-    "busca": "Folterinstrumente Holzschnitt",
+    "busca": "File:Bambergisches Halsgericht. Holzschnitt von 1513 Folterinstrumente.jpg",
     "alt": "medieval torture instruments museum"
    },
    {
     "dice": "La acusan de bruja.",
     "ver": "real",
-    "busca": "Hexenverbrennung Derenburg 1555"
+    "busca": "File:Zeitung Derenburg 1555.JPG"
    },
    {
     "dice": "Y en esos años, en el sur de Alemania, muchas mujeres acusadas como ella terminaron en la hoguera.",
     "ver": "real",
-    "busca": "witch burning woodcut 16th century",
+    "busca": "File:Burning witches Malleus Maleficarum Montague Summers.jpg",
     "alt": "fire flames dark"
    },
    {
     "dice": "Se llama Katharina.",
     "ver": "frase",
-    "texto": "SE LLAMA KATHARINA",
-    "busca": "Leonberg Merian"
+    "texto": "SE LLAMA KATHARINA"
    },
    {
     "dice": "Y su hijo es el hombre que descubrió las tres leyes que gobiernan el movimiento de los planetas,",
     "ver": "real",
-    "busca": "Johannes Kepler 1620",
+    "busca": "File:Portrait of Johannes Kepler.jpg",
     "como": "copia"
    },
    {
@@ -141,7 +140,7 @@
     "dice": "Se llama Johannes Kepler.",
     "ver": "frase",
     "texto": "SE LLAMA JOHANNES KEPLER",
-    "busca": "Kepler 1627 portrait"
+    "busca": "File:Johannes-kepler-tabulae-rudolphinae-google-arts-culture.jpg"
    },
    {
     "dice": "Para defenderla, dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes.",
@@ -152,7 +151,7 @@
    {
     "dice": "Pero hay algo que vuelve esta historia todavía más extraña.",
     "ver": "real",
-    "busca": "Kepler Somnium 1634 title page",
+    "busca": "File:El Sueño o la Astronomía de la Luna.jpg",
     "como": "copia"
    },
    {
@@ -170,7 +169,7 @@
    {
     "dice": "Años después, el propio Kepler sospechó que aquel sueño había alimentado los rumores contra su madre.",
     "ver": "real",
-    "busca": "Hevelius Selenographia moon map",
+    "busca": "File:Selenographia map of moon.jpg",
     "como": "copia"
    },
    {
@@ -182,7 +181,7 @@
    {
     "dice": "¿Y qué palabras quiso Kepler sobre su propia tumba, una tumba que la guerra iba a borrar?",
     "ver": "real",
-    "busca": "Regensburg Merian 1644",
+    "busca": "File:Plan - Ratisbona - Regensburg - Hollar - Merian - um 1644.jpg",
     "rotulo": "Ratisbona"
    },
    {
@@ -205,10 +204,9 @@
    "tomas": [
     {
      "dice": "Johannes Kepler nació el 27 de diciembre de 1571 en Weil der Stadt, un pueblo del sur de Alemania.",
-     "ver": "real",
-     "busca": "Weil der Stadt Merian",
-     "rotulo": "Weil der Stadt · 1571",
-     "alt": "old german town square"
+     "ver": "escena",
+     "pide": "a small walled town in southern Germany in the 16th century, church tower, half-timbered houses, winter morning",
+     "rotulo": "Weil der Stadt · 1571"
     },
     {
      "dice": "Nació antes de tiempo, pequeño y débil.",
@@ -226,7 +224,7 @@
      "dice": "Piénsalo: el hombre que iba a descifrar el cielo apenas podía ver bien las estrellas.",
      "ver": "frase",
      "texto": "APENAS PODÍA VER LAS ESTRELLAS",
-     "busca": "Johannes Kepler 1620"
+     "busca": "File:Portrait of Johannes Kepler.jpg"
     },
     {
      "dice": "Su familia no ayudaba.",
@@ -237,7 +235,7 @@
     {
      "dice": "Su padre, Heinrich, era un soldado a sueldo, violento, que se iba a pelear guerras ajenas y un día ya no volvió.",
      "ver": "real",
-     "busca": "Landsknechte Holzschnitt",
+     "busca": "File:Landsknechte, Inventarnummer 42,41.jpg",
      "alt": "old sword armor"
     },
     {
@@ -321,30 +319,30 @@
     {
      "dice": "Gracias a una beca del duque de Württemberg, entró al seminario de Tubinga para estudiar teología.",
      "ver": "real",
-     "busca": "Tübingen Merian",
+     "busca": "File:De Merian Sueviae 242.jpg",
      "rotulo": "Tubinga · 1589"
     },
     {
      "dice": "Su sueño era ser pastor luterano.",
      "ver": "real",
-     "busca": "Tübinger Stift"
+     "busca": "File:De Merian Sueviae 242.jpg"
     },
     {
      "dice": "Allí conoció a un profesor que le cambió la vida: Michael Maestlin.",
      "ver": "real",
-     "busca": "Michael Maestlin",
+     "busca": "File:Michael Maestlin.jpg",
      "como": "copia"
     },
     {
      "dice": "En público, Maestlin enseñaba el sistema de siempre, con la Tierra quieta en el centro.",
      "ver": "real",
-     "busca": "Ptolemaic geocentric system Cellarius",
+     "busca": "File:Cellarius ptolemaic system.jpg",
      "como": "pantalla"
     },
     {
      "dice": "Pero a sus mejores alumnos les mostraba otra idea, la de Copérnico:",
      "ver": "real",
-     "busca": "Nicolaus Copernicus portrait Torun",
+     "busca": "File:Nicolaus Copernicus. Reproduction of line engraving.jpg",
      "como": "copia"
     },
     {
@@ -368,14 +366,13 @@
     {
      "dice": "En 1594, a punto de terminar teología, le llegó una noticia que no esperaba.",
      "ver": "real",
-     "busca": "Graz Merian",
+     "busca": "File:Eggenberg (Merian).jpg",
      "rotulo": "Graz · 1594"
     },
     {
      "dice": "En Graz, en Austria, necesitaban un profesor de matemáticas, y sus superiores lo eligieron a él.",
-     "ver": "real",
-     "busca": "Graz 1635 Vischer",
-     "alt": "old austrian city"
+     "ver": "escena",
+     "pide": "an old Austrian city on a river below a castle hill, late 16th century, view from a distance"
     },
     {
      "dice": "Kepler no quería ir. Sentía que lo alejaban de su vocación.",
@@ -411,7 +408,7 @@
    "gancho": {
     "dice": "Pero la verdadera revelación le llegó en medio de una clase.",
     "ver": "real",
-    "busca": "Mysterium Cosmographicum Kepler",
+    "busca": "File:Mysterium Cosmographicum front page.jpg",
     "como": "copia"
    }
   },
@@ -446,25 +443,25 @@
     {
      "dice": "Kepler pensó en los cinco sólidos perfectos de la geometría: el cubo, la pirámide, y otros tres cuerpos de caras iguales.",
      "ver": "real",
-     "busca": "Kepler platonic solids Harmonices Mundi",
+     "busca": "File:Kepler Platonic Solids.tif",
      "como": "copia"
     },
     {
      "dice": "Y se imaginó que Dios los había colocado uno dentro de otro, como cajas, y que entre ellos giraban las órbitas de los planetas.",
      "ver": "real",
-     "busca": "Kepler Platonic solid model of the Solar system",
+     "busca": "File:Mysterium Cosmographicum solar system model.jpg",
      "como": "copia"
     },
     {
      "dice": "Cinco espacios, seis planetas.",
      "ver": "frase",
      "texto": "CINCO ESPACIOS, SEIS PLANETAS",
-     "busca": "Mysterium Cosmographicum model"
+     "busca": "File:Kepler's Cosmographicum.jpg"
     },
     {
      "dice": "Lo publicó en 1596 en un libro que tituló, sin modestia, El misterio del cosmos.",
      "ver": "real",
-     "busca": "Mysterium Cosmographicum title page 1596",
+     "busca": "File:Mystervm Cosmographicvm (1Ed.).jpg",
      "como": "copia",
      "rotulo": "1596 · El misterio del cosmos"
     },
@@ -489,7 +486,7 @@
     {
      "dice": "Kepler no había dejado de ser un hombre de fe.",
      "ver": "real",
-     "busca": "Johannes Kepler 1620",
+     "busca": "File:Portrait of Johannes Kepler.jpg",
      "como": "copia"
     },
     {
@@ -523,13 +520,12 @@
     {
      "dice": "Católicos y protestantes se acusaban, se perseguían y, muy pronto, se matarían en una guerra de treinta años.",
      "ver": "real",
-     "busca": "Callot Misères de la guerre"
+     "busca": "File:Hanging from The Miseries and Misfortunes of War by Jacques Callot.jpg"
     },
     {
      "dice": "En Graz, el archiduque católico decidió que los protestantes debían convertirse o irse.",
-     "ver": "real",
-     "busca": "Ferdinand II Holy Roman Emperor portrait",
-     "como": "copia"
+     "ver": "escena",
+     "pide": "a herald reading a decree aloud to a crowd in a town square, 1598, soldiers watching"
     },
     {
      "dice": "Kepler era luterano.",
@@ -553,32 +549,32 @@
     {
      "dice": "Fue a Praga.",
      "ver": "real",
-     "busca": "Prague Merian",
+     "busca": "File:Bohemiae Moraviae et Silesiae (Merian) 106.jpg",
      "rotulo": "Praga · 1600"
     },
     {
      "dice": "Allí vivía el astrónomo más famoso de Europa, el danés Tycho Brahe,",
      "ver": "real",
-     "busca": "Tycho Brahe portrait",
+     "busca": "File:Porträtt av Tycho Brahe - Skoklosters slott - 90153.tif",
      "como": "copia"
     },
     {
      "dice": "un noble excéntrico que había perdido parte de la nariz en un duelo",
      "ver": "real",
-     "busca": "Tycho Brahe 1596",
+     "busca": "File:Brahe-1.jpg",
      "como": "copia"
     },
     {
      "dice": "y que tenía los datos del cielo más precisos del mundo.",
      "ver": "real",
-     "busca": "Tycho Brahe mural quadrant",
+     "busca": "File:Mauerquadrant.jpg",
      "como": "copia"
     },
     {
      "dice": "Tycho necesitaba la mente de Kepler. Kepler necesitaba los números de Tycho.",
      "ver": "frase",
      "texto": "LA MENTE Y LOS NÚMEROS",
-     "busca": "Uraniborg"
+     "busca": "File:Brahe Uraniborg 1598.jpg"
     },
     {
      "dice": "Pero desconfiaban el uno del otro, y Tycho le mostraba los datos con cuentagotas.",
@@ -602,15 +598,13 @@
     {
      "dice": "Kepler heredó su puesto de matemático del emperador Rodolfo Segundo.",
      "ver": "real",
-     "busca": "Rudolf II Hans von Aachen",
+     "busca": "File:Hans von Aachen (circle) - Rudolf II..jpg",
      "como": "copia"
     },
     {
      "dice": "Y heredó algo más valioso: treinta años de observaciones de Marte.",
-     "ver": "real",
-     "busca": "Tycho Brahe observations manuscript",
-     "como": "copia",
-     "alt": "old handwritten numbers"
+     "ver": "escena",
+     "pide": "pages of handwritten astronomical observation tables full of numbers on a desk, candlelight"
     }
    ],
    "gancho": {
@@ -694,7 +688,7 @@
      "dice": "Y todo encajó.",
      "ver": "frase",
      "texto": "Y TODO ENCAJÓ",
-     "busca": "Astronomia nova 1609"
+     "busca": "File:Kepler Marsbahn.png"
     },
     {
      "dice": "Los planetas no giran en círculos. Giran en elipses, y van más rápido cuando están cerca del Sol.",
@@ -705,7 +699,7 @@
     {
      "dice": "Lo publicó en 1609 en su Astronomía nueva.",
      "ver": "real",
-     "busca": "Astronomia nova 1609",
+     "busca": "File:Kepler Marsbahn.png",
      "como": "copia",
      "rotulo": "1609 · Astronomía nueva"
     },
@@ -803,8 +797,8 @@
     },
     {
      "dice": "Se mudó a Linz, en Austria, como profesor.",
-     "ver": "real",
-     "busca": "Linz Merian",
+     "ver": "escena",
+     "pide": "an old Austrian city on the Danube with a castle on a hill, early 17th century",
      "rotulo": "Linz · 1612"
     },
     {
@@ -856,8 +850,8 @@
    "tomas": [
     {
      "dice": "En 1615, en Leonberg, el pueblo donde vivía la madre de Kepler,",
-     "ver": "real",
-     "busca": "Leonberg Merian",
+     "ver": "escena",
+     "pide": "a small hilltop town in Württemberg in the early 17th century, church spire, vineyards, grey sky",
      "rotulo": "Leonberg · 1615"
     },
     {
@@ -880,8 +874,8 @@
     },
     {
      "dice": "Justo el tipo de mujer que, en aquella Europa, terminaba señalada.",
-     "ver": "real",
-     "busca": "Hexen Holzschnitt 1555"
+     "ver": "escena",
+     "pide": "villagers pointing at an old woman in a headscarf in a muddy village street, 1615"
     },
     {
      "dice": "Pronto se sumaron otras voces.",
@@ -933,14 +927,13 @@
     },
     {
      "dice": "En esos años, en el sur de Alemania, miles de personas fueron juzgadas por brujería, y muchas terminaron en la hoguera.",
-     "ver": "real",
-     "busca": "Hexenprozess Holzschnitt",
-     "alt": "fire flames dark"
+     "ver": "escena",
+     "pide": "an old woman standing before stern judges at a long wooden table in a dim courtroom, 1620"
     },
     {
      "dice": "Kepler, el matemático del emperador, recibió la noticia lejos, en Linz.",
      "ver": "real",
-     "busca": "Johannes Kepler 1620",
+     "busca": "File:Portrait of Johannes Kepler.jpg",
      "como": "copia",
      "rotulo": "Linz"
     },
@@ -1061,10 +1054,9 @@
     },
     {
      "dice": "La llevaron a Güglingen y la encerraron encadenada.",
-     "ver": "real",
-     "busca": "Güglingen Merian",
-     "rotulo": "Güglingen",
-     "alt": "old village tower"
+     "ver": "escena",
+     "pide": "a small walled German town with a stone tower used as a prison, early 17th century, dusk",
+     "rotulo": "Güglingen"
     },
     {
      "dice": "Tenía más de setenta años.",
@@ -1088,7 +1080,7 @@
      "dice": "No lo hizo.",
      "ver": "frase",
      "texto": "NO LO HIZO",
-     "busca": "Kepler 1627 portrait"
+     "busca": "File:Johannes-kepler-tabulae-rudolphinae-google-arts-culture.jpg"
     },
     {
      "dice": "Dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes para defenderla.",
@@ -1118,7 +1110,7 @@
      "dice": "El hombre que había demostrado que el cielo obedece leyes intentaba demostrar, ahora, que la tierra también.",
      "ver": "frase",
      "texto": "EL CIELO OBEDECE LEYES. LA TIERRA TAMBIÉN",
-     "busca": "Astronomia nova 1609"
+     "busca": "File:Kepler Marsbahn.png"
     },
     {
      "dice": "Que un niño enfermo es un niño enfermo.",
@@ -1146,13 +1138,13 @@
     {
      "dice": "Los papeles del proceso, con la defensa que había preparado Kepler, fueron enviados a los juristas de la Universidad de Tubinga,",
      "ver": "real",
-     "busca": "Tübingen Merian",
+     "busca": "File:De Merian Sueviae 242.jpg",
      "rotulo": "Tubinga"
     },
     {
      "dice": "la misma universidad donde él había estudiado para ser pastor.",
      "ver": "real",
-     "busca": "Tübinger Stift"
+     "busca": "File:De Merian Sueviae 242.jpg"
     },
     {
      "dice": "Ellos tendrían la última palabra. Y su decisión fue a la vez un alivio y una amenaza.",
@@ -1164,7 +1156,7 @@
    "gancho": {
     "dice": "Y lo más asombroso es lo que publicó justo en medio de esa pesadilla.",
     "ver": "real",
-    "busca": "Harmonices Mundi 1619 title page",
+    "busca": "File:Harmonices Mundi 0001-lg.jpg",
     "como": "copia"
    }
   },
@@ -1210,7 +1202,7 @@
     {
      "dice": "En 1619, con el proceso contra su madre en marcha, Kepler publicó La armonía del mundo.",
      "ver": "real",
-     "busca": "Harmonices Mundi 1619",
+     "busca": "File:Harmonices Mundi 0001-lg.jpg",
      "como": "copia",
      "rotulo": "1619 · La armonía del mundo"
     },
@@ -1300,10 +1292,9 @@
    "tomas": [
     {
      "dice": "En septiembre de 1621, el tribunal decidió un último paso.",
-     "ver": "real",
-     "busca": "Güglingen Merian",
-     "rotulo": "Güglingen · septiembre de 1621",
-     "alt": "old court room"
+     "ver": "escena",
+     "pide": "a small walled German town with a stone tower used as a prison, early 17th century, dusk",
+     "rotulo": "Güglingen · septiembre de 1621"
     },
     {
      "dice": "No la torturarían, pero la llevarían ante el verdugo para que viera los instrumentos de tortura y le explicarían, uno por uno, para qué servían.",
@@ -1356,7 +1347,7 @@
      "dice": "Su hijo había ganado.",
      "ver": "frase",
      "texto": "SU HIJO HABÍA GANADO",
-     "busca": "Kepler 1627 portrait"
+     "busca": "File:Johannes-kepler-tabulae-rudolphinae-google-arts-culture.jpg"
     },
     {
      "dice": "Pero no pudo volver tranquila a su pueblo, donde algunos todavía querían verla muerta.",
@@ -1403,7 +1394,7 @@
      "dice": "Pero salvó a su madre.",
      "ver": "frase",
      "texto": "PERO SALVÓ A SU MADRE",
-     "busca": "Johannes Kepler 1620"
+     "busca": "File:Portrait of Johannes Kepler.jpg"
     }
    ],
    "gancho": {
@@ -1424,8 +1415,8 @@
     },
     {
      "dice": "Y sin embargo, en Linz, el pastor de su propia iglesia le negó la comunión.",
-     "ver": "real",
-     "busca": "Linz Merian",
+     "ver": "escena",
+     "pide": "an old Austrian city on the Danube with a castle on a hill, early 17th century",
      "rotulo": "Linz"
     },
     {
@@ -1445,7 +1436,7 @@
      "dice": "Los católicos lo habían echado por ser protestante. Los protestantes lo apartaron por pensar demasiado.",
      "ver": "frase",
      "texto": "APARTADO POR PENSAR DEMASIADO",
-     "busca": "Johannes Kepler 1620"
+     "busca": "File:Portrait of Johannes Kepler.jpg"
     },
     {
      "dice": "Y aun así, nunca dejó de creer.",
@@ -1480,7 +1471,7 @@
     {
      "dice": "Kepler tampoco era un hombre sin contradicciones.",
      "ver": "real",
-     "busca": "Kepler 1627 portrait",
+     "busca": "File:Johannes-kepler-tabulae-rudolphinae-google-arts-culture.jpg",
      "como": "copia"
     },
     {
@@ -1520,7 +1511,7 @@
     {
      "dice": "Kepler trabajaba en su obra más útil: las Tablas Rudolfinas,",
      "ver": "real",
-     "busca": "Tabulae Rudolphinae frontispiece",
+     "busca": "File:Tabulae Rudolphinae - Frontispiece.png",
      "como": "copia"
     },
     {
@@ -1546,7 +1537,7 @@
     {
      "dice": "Terminó de imprimir las tablas en Ulm, en 1627.",
      "ver": "real",
-     "busca": "Ulm Merian",
+     "busca": "File:Ulm-1643-Merian.jpg",
      "rotulo": "Ulm · 1627"
     },
     {
@@ -1558,7 +1549,7 @@
     {
      "dice": "Y así fue: el astrónomo francés Pierre Gassendi lo observó desde París, exactamente como Kepler había anunciado.",
      "ver": "real",
-     "busca": "Pierre Gassendi portrait",
+     "busca": "File:Pierre Gassendi MET DP822461.jpg",
      "como": "copia",
      "rotulo": "París · 1631"
     },
@@ -1576,7 +1567,7 @@
     {
      "dice": "en 1628 Kepler aceptó trabajar para Wallenstein, el general más poderoso del ejército imperial,",
      "ver": "real",
-     "busca": "Wallenstein portrait van Dyck",
+     "busca": "File:Albrecht von Wallenstein, duca.jpg",
      "como": "copia"
     },
     {
@@ -1637,12 +1628,12 @@
     {
      "dice": "Lo enterraron en un cementerio de la ciudad.",
      "ver": "real",
-     "busca": "Regensburg Merian 1644"
+     "busca": "File:Plan - Ratisbona - Regensburg - Hollar - Merian - um 1644.jpg"
     },
     {
      "dice": "Pocos años después, la guerra arrasó ese lugar, y nadie volvió a saber dónde estaban sus restos.",
      "ver": "real",
-     "busca": "Callot Misères de la guerre"
+     "busca": "File:Hanging from The Miseries and Misfortunes of War by Jacques Callot.jpg"
     },
     {
      "dice": "Pero quedaron las palabras que él mismo había preparado para su tumba. Decían:",
@@ -1695,7 +1686,7 @@
     {
      "dice": "Si esta historia te dejó pensando, quédate: en este canal contamos lo que los genios vivieron lejos de los libros.",
      "ver": "real",
-     "busca": "Johannes Kepler 1620",
+     "busca": "File:Portrait of Johannes Kepler.jpg",
      "como": "copia"
     }
    ]
