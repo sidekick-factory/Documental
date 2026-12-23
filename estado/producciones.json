@@ -93,7 +93,54 @@
     },
     "nota": "El guion se escribió en el chat con tu plan de Claude: no tiene costo aparte medido."
    }
+  },
+  {
+   "id": "kepler-madre-bruja",
+   "tag": "doc-kepler-madre-bruja-20261223-0514",
+   "titulo": "Kepler descifró el cielo mientras su madre esperaba en cadenas un juicio por bruja",
+   "canal": "genios-es",
+   "idioma": "es",
+   "dia": "2026-12-23",
+   "issue": 4,
+   "largo": {
+    "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-kepler-madre-bruja-20261223-0514/largo.mp4",
+    "seg": 1413.3,
+    "miniatura": "https://github.com/sidekick-factory/Documental/releases/download/doc-kepler-madre-bruja-20261223-0514/miniatura.jpg"
+   },
+   "shorts": [
+    {
+     "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-kepler-madre-bruja-20261223-0514/short-1.mp4",
+     "seg": 48.6,
+     "titulo": "Su madre fue acusada de bruja"
+    },
+    {
+     "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-kepler-madre-bruja-20261223-0514/short-2.mp4",
+     "seg": 47.2,
+     "titulo": "La Tierra canta miseria y hambre"
+    },
+    {
+     "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-kepler-madre-bruja-20261223-0514/short-3.mp4",
+     "seg": 48.0,
+     "titulo": "Le mostraron los instrumentos de tortura"
+    },
+    {
+     "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-kepler-madre-bruja-20261223-0514/short-4.mp4",
+     "seg": 43.2,
+     "titulo": "Escribió su epitafio y su tumba desapareció"
+    }
+   ],
+   "imagenes_reales": 109,
+   "minutos_maquina": 78.0,
+   "gasto": {
+    "total_usd": 0.0,
+    "por_etapa": {
+     "voz": 0.0,
+     "imagenes": 0.0,
+     "maquina": 0.0
+    },
+    "nota": "El guion se escribió en el chat con tu plan de Claude: no tiene costo aparte medido."
+   }
   }
  ],
- "actualizado": "2026-12-23T03:19:57+00:00"
+ "actualizado": "2026-12-23T05:15:32+00:00"
 }
