@@ -94,10 +94,10 @@ def mezclar(video: Path, voz: Path, salida: Path, musica_vol=0.07) -> None:
         ff("-i", str(video), "-i", str(voz), "-stream_loop", "-1", "-i", str(m),
            "-filter_complex", f"[2:a]volume={musica_vol}[m];[1:a][m]amix=inputs=2:duration=first:dropout_transition=0,"
                               "loudnorm=I=-16:TP=-1.5[a]",
-           "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", str(salida))
+           "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(salida))
     else:
         ff("-i", str(video), "-i", str(voz), "-filter_complex", "[1:a]loudnorm=I=-16:TP=-1.5[a]",
-           "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", str(salida))
+           "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(salida))
 
 
 def largo(plan: list[dict], trabajo: Path, salida: Path) -> list[tuple[float, str]]:

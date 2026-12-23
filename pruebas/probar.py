@@ -102,6 +102,24 @@ def _():
     assert s.startswith("1\n00:00:00,000 -->") and "00:01:02,500 --> 00:01:03,500\nfin" in s
 
 
+@prueba("cada producción queda anotada para Studio con sus videos, su lista y su gasto real (sin inventar el del guion)")
+def _():
+    import registrar as R
+    with tempfile.TemporaryDirectory() as d:
+        prod, gh = Path(d) / "prod", Path(d) / "gh"
+        prod.mkdir()
+        (prod / "manifiesto.json").write_text(json.dumps({"id": "x", "titulo": "T", "canal": "genios-es", "idioma": "es",
+            "largo": {"archivo": "largo.mp4", "seg": 1400, "miniatura": "miniatura.jpg"}, "shorts": [{"archivo": "short-1.mp4", "seg": 48, "titulo": "G"}], "creditos": 39}))
+        e = R.registrar(gh, prod, "doc-x-1", 7, 33)
+        assert e["largo"]["url"].endswith("/releases/download/doc-x-1/largo.mp4") and e["issue"] == 7 and e["minutos_maquina"] == 33
+        assert e["gasto"]["total_usd"] == 0 and "guion" not in e["gasto"]["por_etapa"] and "plan" in e["gasto"]["nota"]
+        (prod / "ia.json").write_text(json.dumps([{"total_cost_usd": 0.31}, {"total_cost_usd": 0.05}]))
+        e = R.registrar(gh, prod, "doc-x-1", 8)
+        datos = json.loads((gh / "estado" / "producciones.json").read_text())
+        assert len(datos["producciones"]) == 1, "la misma etiqueta se reemplaza, no se repite"
+        assert datos["producciones"][0]["gasto"]["por_etapa"]["guion"] == 0.36 and datos["producciones"][0]["gasto"]["total_usd"] == 0.36
+
+
 if "--completa" in sys.argv:
     @prueba("arma un documental de ejemplo entero: largo 16:9, Shorts 9:16 de menos de 60 s, miniatura y manifiesto")
     def _():

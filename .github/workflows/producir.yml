@@ -38,15 +38,20 @@ jobs:
           python canal/guion.py pedido "$TEMA" > pedido.md
           for intento in 1 2; do
             claude -p "Lee pedido.md y escribe el guion en guion.json siguiendo sus reglas al pie de la letra. Solo el JSON." \
-              --allowedTools "Read,Write" > /dev/null
+              --allowedTools "Read,Write" --output-format json > ia-$intento-a.json || true
             python canal/guion.py revisar guion.json && break
             python canal/guion.py revisar guion.json > fallas.txt || true
             echo "Corrige guion.json: $(cat fallas.txt)" > pedido-arreglo.md
-            claude -p "Lee pedido-arreglo.md y corrige guion.json. Solo el JSON." --allowedTools "Read,Write" > /dev/null
+            claude -p "Lee pedido-arreglo.md y corrige guion.json. Solo el JSON." --allowedTools "Read,Write" --output-format json > ia-$intento-b.json || true
           done
           python canal/guion.py revisar guion.json
       - name: Armar el largo y los Shorts
-        run: python canal/produccion.py guion.json salida
+        run: |
+          T0=$(date +%s)
+          python canal/produccion.py guion.json salida
+          echo "MINUTOS=$(( ($(date +%s) - T0 + 59) / 60 ))" >> "$GITHUB_ENV"
+          # lo que costó la IA del guion (si la fábrica lo escribió): se junta para el medidor de Studio
+          ls ia-*.json >/dev/null 2>&1 && python -c "import json,glob;print(json.dumps([json.load(open(f)) for f in glob.glob('ia-*.json') if open(f).read().strip()]))" > salida/ia.json || true
       - name: Dejarlo para aprobar
         run: |
           ID=$(python -c "import json;print(json.load(open('salida/manifiesto.json'))['id'])")
@@ -62,4 +67,10 @@ jobs:
           print("Shorts:\n" + "\n".join(f"- {s['titulo']} ({s['seg']:.0f} s)" for s in m["shorts"]))
           print("\n- [ ] Publicar en YouTube (sube en privado: primero el largo, después los Shorts con su enlace)")
           PY
-          gh issue create --label aprobacion-documental --title "Aprobar documental $ID ($(date -u "+%d-%m %H:%M"))" --body-file cuerpo.md
+          URL=$(gh issue create --label aprobacion-documental --title "Aprobar documental $ID ($(date -u "+%d-%m %H:%M"))" --body-file cuerpo.md)
+          NUM=${URL##*/}
+          # Studio la muestra con sus videos y su gasto (mismo molde que los videos 3D)
+          git config user.name "fabrica-documental"; git config user.email "fabrica@users.noreply.github.com"
+          git fetch origin gh-pages && git worktree add gh origin/gh-pages
+          python canal/registrar.py gh salida "$TAG" "$NUM" "$MINUTOS"
+          cd gh && git add estado && git commit -m "Producción $TAG" && git push origin HEAD:gh-pages
