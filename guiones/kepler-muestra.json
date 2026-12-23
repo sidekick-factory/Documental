@@ -1,0 +1,119 @@
+{
+ "tema": "Johannes Kepler y el juicio por brujería contra su madre",
+ "titulo": "Muestra de 1 minuto: Kepler descifró el cielo mientras su madre esperaba en cadenas un juicio por bruja",
+ "miniatura": {
+  "persona": "Johannes Kepler",
+  "busca": "Johannes Kepler 1610",
+  "versiones": [
+   [
+    "SALVÓ A SU MADRE",
+    "DE LA HOGUERA"
+   ]
+  ]
+ },
+ "epoca": "early 17th century southern Germany and Bohemia",
+ "frase_canal": "Las historias que los grandes genios vivieron lejos de los libros",
+ "resumen": "Johannes Kepler descubrió las leyes que mueven a los planetas. Al mismo tiempo, su madre Katharina, una viuda que vendía hierbas, fue acusada de brujería, encerrada en cadenas durante catorce meses y llevada ante los instrumentos de tortura. Kepler dejó todo para defenderla. Esta es la historia de un hombre que buscaba a Dios en las matemáticas del cielo mientras el mundo a su alrededor se hundía en el miedo.",
+ "fuentes": [
+  {
+   "autor": "Ulinka Rublack",
+   "obra": "The Astronomer and the Witch: Johannes Kepler's Fight for His Mother",
+   "anio": 2015
+  },
+  {
+   "autor": "Max Caspar",
+   "obra": "Kepler",
+   "anio": 1948
+  },
+  {
+   "autor": "Johannes Kepler",
+   "obra": "Somnium (traducción y notas de Edward Rosen, 1967)",
+   "anio": 1634
+  },
+  {
+   "autor": "Johannes Kepler",
+   "obra": "Harmonices Mundi",
+   "anio": 1619
+  },
+  {
+   "autor": "Johannes Kepler",
+   "obra": "Astronomia Nova",
+   "anio": 1609
+  },
+  {
+   "autor": "Arthur Koestler",
+   "obra": "The Sleepwalkers",
+   "anio": 1959
+  }
+ ],
+ "id": "kepler-muestra",
+ "apertura": {
+  "tomas": [
+   {
+    "dice": "Güglingen, en el sur de Alemania, septiembre de 1621.",
+    "ver": "real",
+    "busca": "Folterinstrumente Holzschnitt",
+    "rotulo": "Güglingen · septiembre de 1621"
+   },
+   {
+    "dice": "Una viuda de setenta y cuatro años lleva más de un año encerrada y encadenada.",
+    "ver": "real",
+    "busca": "Hexen Holzschnitt 1555"
+   },
+   {
+    "dice": "Hoy la llevan ante el verdugo. La acusan de bruja, y en esos años muchas mujeres como ella terminaron en la hoguera.",
+    "ver": "real",
+    "busca": "Hexenverbrennung Derenburg 1555",
+    "como": "pantalla"
+   },
+   {
+    "dice": "Se llama Katharina.",
+    "ver": "frase",
+    "texto": "SE LLAMA KATHARINA",
+    "busca": "Leonberg Merian"
+   },
+   {
+    "dice": "Y su hijo es el hombre que descubrió las leyes que mueven a los planetas.",
+    "ver": "real",
+    "busca": "Johannes Kepler 1610 portrait",
+    "como": "copia"
+   },
+   {
+    "dice": "Se llama Johannes Kepler.",
+    "ver": "frase",
+    "texto": "SE LLAMA JOHANNES KEPLER",
+    "busca": "Johannes Kepler 1627 portrait"
+   },
+   {
+    "dice": "Para salvarla, dejó sus libros y escribió su defensa punto por punto.",
+    "ver": "real",
+    "busca": "Astronomia nova title page 1609",
+    "como": "copia"
+   },
+   {
+    "dice": "Frente a los instrumentos de tortura, según las actas, ella respondió que aunque le arrancaran las venas una por una, no tenía nada que confesar.",
+    "ver": "cita",
+    "texto": "Aunque me *arranquen las venas una por una*, no tengo *nada que confesar*.",
+    "autor": "Katharina Kepler, 1621"
+   },
+   {
+    "dice": "Pero hay algo que vuelve esta historia más extraña: un manuscrito sobre un viaje a la Luna,",
+    "ver": "real",
+    "busca": "Kepler Somnium 1634 title page",
+    "como": "copia"
+   },
+   {
+    "dice": "que circulaba de mano en mano. Lo había escrito él.",
+    "ver": "real",
+    "busca": "Hevelius Selenographia moon map",
+    "como": "copia"
+   },
+   {
+    "dice": "¿Y qué palabras quiso Kepler sobre su propia tumba, una tumba que la guerra iba a borrar?",
+    "ver": "real",
+    "busca": "Regensburg Merian 1644",
+    "rotulo": "Ratisbona · 1630"
+   }
+  ]
+ }
+}

@@ -65,10 +65,10 @@ def tarjeta(texto: str, destino: Path, ancho=1920, alto=1080) -> dict:
 def intentos(busqueda: str) -> list[str]:
     """De la búsqueda más precisa a la más simple: Wikimedia exige todas las palabras, así que se van soltando (pura)."""
     ps = busqueda.split()
-    out = [busqueda + " filetype:bitmap", busqueda]
+    out = [busqueda]   # (sin «filetype:»: Wikimedia se satura menos; las que no son fotos se descartan después)
     for n in (3, 2):
         if len(ps) > n:
-            out.append(" ".join(ps[:n]) + " filetype:bitmap")
+            out.append(" ".join(ps[:n]))
     return list(dict.fromkeys(out))
 
 
@@ -140,7 +140,7 @@ def buscar_varias(busqueda: str, carpeta: Path, texto_tarjeta: str = "", cuantas
     import sys
     paginas, nivel = _paginas(busqueda)
     # con la búsqueda simplificada los resultados se alejan del tema: solo se toma el primero
-    elegidas, motivos = elegir(paginas, cuantas if nivel <= 1 else 1, evitar or set())
+    elegidas, motivos = elegir(paginas, cuantas if nivel == 0 else 1, evitar or set())
     out = []
     for k, p in enumerate(elegidas):
         ii = (p.get("imageinfo") or [{}])[0]

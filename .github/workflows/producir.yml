@@ -6,6 +6,7 @@ on:
     inputs:
       tema: { description: "Tema del documental (si no hay guion ya escrito)", required: false }
       guion: { description: "Guion ya escrito en guiones/ (ej.: guiones/kepler-madre-bruja.json). Si se da, la IA no escribe.", required: false }
+      muestra: { description: "1 = solo la apertura (muestra de alrededor de un minuto, sin Shorts, no se puede publicar)", required: false, default: "" }
 permissions: { contents: write, issues: write }
 concurrency: { group: producir, cancel-in-progress: false }
 jobs:
@@ -17,6 +18,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       TEMA: ${{ inputs.tema }}
       GUION: ${{ inputs.guion }}
+      MUESTRA: ${{ inputs.muestra }}
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
@@ -34,7 +36,7 @@ jobs:
         run: |
           if [ -n "$GUION" ]; then
             case "$GUION" in guiones/*.json) ;; *) echo "::error::El guion tiene que estar en guiones/"; exit 1;; esac
-            cp "$GUION" guion.json && python canal/guion.py revisar guion.json && exit 0
+            cp "$GUION" guion.json && python canal/guion.py revisar guion.json ${MUESTRA:+--muestra} && exit 0
             exit 1
           fi
           [ -n "$TEMA" ] || { echo "::error::Falta el tema o el guion"; exit 1; }
@@ -52,7 +54,7 @@ jobs:
       - name: Armar el largo y los Shorts
         run: |
           T0=$(date +%s)
-          python canal/produccion.py guion.json salida
+          python canal/produccion.py guion.json salida ${MUESTRA:+--muestra}
           echo "MINUTOS=$(( ($(date +%s) - T0 + 59) / 60 ))" >> "$GITHUB_ENV"
           # lo que costó la IA del guion (si la fábrica lo escribió): se junta para el medidor de Studio
           ls ia-*.json >/dev/null 2>&1 && python -c "import json,glob;print(json.dumps([json.load(open(f)) for f in glob.glob('ia-*.json') if open(f).read().strip()]))" > salida/ia.json || true
@@ -61,17 +63,22 @@ jobs:
           ID=$(python -c "import json;print(json.load(open('salida/manifiesto.json'))['id'])")
           gh label create aprobacion-documental --color 5319E7 2>/dev/null || true
           export TAG="doc-$ID-$(date -u +%Y%m%d-%H%M)"
+          shopt -s nullglob
           gh release create "$TAG" salida/largo.mp4 salida/short-*.mp4 salida/miniatura*.jpg salida/largo.srt salida/manifiesto.json guion.json \
             --title "Documental: $ID ($TAG)" --notes "Producción para aprobar. No está publicada." --prerelease
           python - <<'PY' > cuerpo.md
           import json; m = json.load(open("salida/manifiesto.json"))
-          print(f"## {m['titulo']}\n\nLargo de {m['largo']['seg']/60:.0f} min y {len(m['shorts'])} Shorts que llevan a él.\n")
+          print(f"## {m['titulo']}\n\nLargo de {m['largo']['seg']/60:.1f} min y {len(m['shorts'])} Shorts que llevan a él.\n")
           import os; print("Videos y miniatura: en la publicación «" + os.environ["TAG"] + "» (Releases).\n")
           print("Producción: " + os.environ["TAG"] + "\n")
           print("Shorts:\n" + "\n".join(f"- {s['titulo']} ({s['seg']:.0f} s)" for s in m["shorts"]))
-          print("\n- [ ] Publicar en YouTube (sube en privado: primero el largo, después los Shorts con su enlace)")
+          if m.get("muestra"):
+              print("\nEs una muestra para ver el estilo: no se publica (no tiene casilla de publicar).")
+          else:
+              print("\n- [ ] Publicar en YouTube (sube en privado: primero el largo, después los Shorts con su enlace)")
           PY
-          URL=$(gh issue create --label aprobacion-documental --title "Aprobar documental $ID ($(date -u "+%d-%m %H:%M"))" --body-file cuerpo.md)
+          if [ -n "$MUESTRA" ]; then TITULO="Muestra de 1 minuto: $ID (no se publica)"; else TITULO="Aprobar documental $ID ($(date -u "+%d-%m %H:%M"))"; fi
+          URL=$(gh issue create --label aprobacion-documental --title "$TITULO" --body-file cuerpo.md)
           NUM=${URL##*/}
           # Studio la muestra con sus videos y su gasto (mismo molde que los videos 3D)
           git config user.name "fabrica-documental"; git config user.email "fabrica@users.noreply.github.com"

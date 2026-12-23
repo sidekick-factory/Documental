@@ -2,6 +2,7 @@
 
     python canal/produccion.py <guion.json> <carpeta de salida> [--prueba]
 
+--muestra: solo la apertura (para ver el estilo con poco gasto).
 --prueba: sin red (voz en silencio y tarjetas en vez de fotos) y acepta un guion corto. Para probar la cadena.
 Deja en la salida: largo.mp4, short-1.mp4…, miniatura.jpg, largo.srt y manifiesto.json (lo que se aprueba y se sube).
 Nada se sube desde aquí.
@@ -54,8 +55,10 @@ def imagenes_short(imgs_cap: list[list[str]], k: int, carpeta: Path, gancho: str
     return out[:24] or [I.tarjeta(gancho, carpeta / "tarjeta.jpg", 1080, 1920)["archivo"]]
 
 
-def producir(g: dict, sal: Path, prueba=False) -> dict:
-    mal = G.revisar(g, largo=(0, G.LARGO_MAX) if prueba else (G.LARGO_MIN, G.LARGO_MAX))
+def producir(g: dict, sal: Path, prueba=False, muestra=False) -> dict:
+    """muestra=True: solo la apertura del guion (alrededor de un minuto), sin Shorts, para ver el estilo antes de gastar
+    en un documental entero."""
+    mal = G.revisar_muestra(g) if muestra else G.revisar(g, largo=(0, G.LARGO_MAX) if prueba else (G.LARGO_MIN, G.LARGO_MAX))
     if mal:
         raise SystemExit("El guion no pasa el control:\n- " + "\n- ".join(mal))
     if prueba:
@@ -64,7 +67,7 @@ def producir(g: dict, sal: Path, prueba=False) -> dict:
         os.environ.setdefault("MUSICA", "no")
     sal.mkdir(parents=True, exist_ok=True)
     tr = sal / "trabajo"
-    bloques = [{"titulo": None, **g["apertura"]}] + [{**c} for c in g["capitulos"]]
+    bloques = [{"titulo": None, **g["apertura"]}] + ([] if muestra else [{**c} for c in g["capitulos"]])
     creditos, vistos, imgs_cap, plan, t = [], set(), [], [], 0.0
     fuentes_usadas = {"real": 0, "stock": 0, "ia": 0, "tarjeta": 0}
     for k, b in enumerate(bloques):
@@ -101,13 +104,13 @@ def producir(g: dict, sal: Path, prueba=False) -> dict:
         retrato = None if r.get("tarjeta") else r["archivo"]
     versiones = mi.get("versiones") or [mi.get("palabras") or [g["titulo"][:16]]]
     miniaturas = []
-    for i, v in enumerate(versiones[:3], 1):
+    for i, v in enumerate(versiones[:1 if muestra else 3], 1):
         nombre_m = "miniatura.jpg" if i == 1 else f"miniatura-{i}.jpg"
         M.miniatura(retrato, v, sal / nombre_m, mi.get("sub", ""))
         miniaturas.append(nombre_m)
     shorts = []
     musica_fondo = str(tr / "largo" / "musica" / "fondo.wav") if musica else None
-    for i, s in enumerate(g["shorts"], 1):
+    for i, s in enumerate([] if muestra else g["shorts"], 1):
         texto = f'{s["gancho"]}. {s["texto"]} {s["cierre"]}'
         dicho = V.decir(texto, tr / "voz" / f"short-{i}.mp3")
         imgs = imagenes_short(imgs_cap, 1 + s["capitulo"], tr / f"short-{i}", s["gancho"])
@@ -126,7 +129,8 @@ def producir(g: dict, sal: Path, prueba=False) -> dict:
                      "descripcion": G.descripcion(g, marcas, creditos, musica)},
            "shorts": shorts, "creditos": len(creditos), "imagenes": len([c for c in creditos if not c.get("ia")]),
            "imagenes_ia": n_ia, "contenido_sintetico": n_ia > 0, "fuentes_imagenes": fuentes_usadas,
-           "musica": [m["titulo"] for m in musica], "tarjetas": fuentes_usadas.get("tarjeta", 0), "prueba": prueba}
+           "musica": [m["titulo"] for m in musica], "tarjetas": fuentes_usadas.get("tarjeta", 0), "prueba": prueba,
+           "muestra": muestra}
     (sal / "manifiesto.json").write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding="utf-8")
     return man
 
@@ -135,5 +139,6 @@ if __name__ == "__main__":
     if len(sys.argv) < 3:
         print(__doc__)
         sys.exit(2)
-    m = producir(json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")), Path(sys.argv[2]), "--prueba" in sys.argv)
+    m = producir(json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")), Path(sys.argv[2]), "--prueba" in sys.argv,
+                 "--muestra" in sys.argv)
     print(f"Listo: largo de {m['largo']['seg'] / 60:.1f} min y {len(m['shorts'])} Shorts en {sys.argv[2]}")

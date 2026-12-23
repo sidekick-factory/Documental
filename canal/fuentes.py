@@ -101,7 +101,7 @@ def stock(busqueda: str, carpeta: Path, cuantas: int = 1, evitar: set | None = N
 # ------------------------------------------------------------------ escenas recreadas con IA
 def ia_disponible() -> bool:
     return bool(os.environ.get("CF_ACCOUNT_ID") and os.environ.get("CF_API_TOKEN")) and not _ia["apagada"] \
-        and os.environ.get("IMAGENES") != "prueba" and _ia["hechas"] < int(os.environ.get("IA_MAX", "150"))
+        and os.environ.get("IMAGENES") != "prueba" and _ia["hechas"] < int(os.environ.get("IA_MAX", "160"))
 
 
 def encuadrar(img: Image.Image, ar: float = 16 / 9, ancho: int = 1920) -> Image.Image:

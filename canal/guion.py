@@ -147,6 +147,19 @@ def revisar(g: dict, largo=(LARGO_MIN, LARGO_MAX)) -> list[str]:
     return mal
 
 
+def revisar_muestra(g: dict) -> list[str]:
+    """Para una muestra corta: el id y que cada toma de la apertura tenga lo que necesita (pura)."""
+    mal = [] if re.fullmatch(r"[a-z0-9][a-z0-9-]{2,60}", str(g.get("id", ""))) else ["el id tiene que ser corto, en minúsculas y sin acentos"]
+    tomas = T.lista_tomas(g.get("apertura") or {})
+    if not tomas:
+        mal.append("la apertura no tiene tomas")
+    for k, t in enumerate(tomas, 1):
+        falta = T.revisar_toma(t)
+        if falta:
+            mal.append(f"la toma {k} {falta}")
+    return mal
+
+
 def descripcion(g: dict, marcas: list[tuple[float, str]], creditos: list[dict], musica: list[dict] | None = None) -> str:
     """Descripción del video largo: frase del canal, resumen, capítulos con minuto, fuentes y créditos de imágenes."""
     def mmss(s):
@@ -185,7 +198,7 @@ def main(a: list[str]) -> int:
         return 0
     if len(a) >= 2 and a[0] == "revisar":
         g = json.loads(Path(a[1]).read_text(encoding="utf-8"))
-        mal = revisar(g)
+        mal = revisar_muestra(g) if "--muestra" in a else revisar(g)
         print(f"{minutos(g)} min de narración")
         for x in mal:
             print("NO PASA:", x)
