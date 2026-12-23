@@ -72,9 +72,10 @@ def intentos(busqueda: str) -> list[str]:
 AJENAS = re.compile(r"\.(djvu|pdf)$|Kepler[- ]?\d|^PIA\d|NASA|[Cc]onfused|[Ff]alsely|[Mm]isidentified|exoplanet|Kepler[- ]?(space|telescope|mission)|\d{4}-\d\d-\d\d", re.I)   # el telescopio Kepler y fotos actuales
 
 
-def buscar(busqueda: str, destino: Path, texto_tarjeta: str = "") -> dict:
-    if os.environ.get("IMAGENES") == "prueba" or not busqueda:
-        return tarjeta(texto_tarjeta or busqueda, destino)
+ANCHO_BUENO, ANCHO_MIN = 1500, 1000   # desde 1500 px se puede hacer zoom sin que se note; menos de 1000 se ve borroso
+
+
+def _paginas(busqueda: str) -> list[dict]:
     import requests
     import sys
     paginas = []
@@ -84,7 +85,7 @@ def buscar(busqueda: str, destino: Path, texto_tarjeta: str = "") -> dict:
             try:
                 r = requests.get(API, headers=AGENTE, timeout=30, params={
                     "action": "query", "format": "json", "generator": "search", "gsrsearch": q,
-                    "gsrnamespace": 6, "gsrlimit": 12, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 2200})
+                    "gsrnamespace": 6, "gsrlimit": 15, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 2600})
                 j = r.json()
                 if r.status_code == 429 or "error" in j:
                     raise RuntimeError(str(r.status_code))
@@ -99,32 +100,74 @@ def buscar(busqueda: str, destino: Path, texto_tarjeta: str = "") -> dict:
                    not (p.get("imageinfo") or [{}])[0].get("mime", "").endswith(("svg+xml", "gif"))]
         if paginas:
             break
-    motivos = []
+    return paginas
+
+
+def elegir(paginas: list[dict], cuantas: int, evitar: set) -> tuple[list[dict], list[str]]:
+    """De los resultados, las libres y más grandes primero (pero sin perder el orden de relevancia entre las grandes).
+    Las de menos de ANCHO_MIN solo entran si no hay ninguna otra (pura)."""
+    libres, motivos = [], []
     for p in paginas:
         ii = (p.get("imageinfo") or [{}])[0]
-        meta = ii.get("extmetadata") or {}
-        if not es_libre(meta):
-            motivos.append("licencia " + (meta.get("LicenseShortName") or {}).get("value", "?")[:20])
+        if not es_libre(ii.get("extmetadata") or {}):
+            motivos.append("licencia " + ((ii.get("extmetadata") or {}).get("LicenseShortName") or {}).get("value", "?")[:20])
+            continue
+        if ii.get("descriptionurl") in evitar:
             continue
         if ii.get("width", 0) < 800:
             motivos.append("chica")
             continue
+        libres.append(p)
+    grandes = [p for p in libres if (p.get("imageinfo") or [{}])[0].get("width", 0) >= ANCHO_BUENO]
+    medias = [p for p in libres if ANCHO_MIN <= (p.get("imageinfo") or [{}])[0].get("width", 0) < ANCHO_BUENO]
+    chicas = [p for p in libres if (p.get("imageinfo") or [{}])[0].get("width", 0) < ANCHO_MIN]
+    elegidas = (grandes + medias)[:cuantas] or chicas[:1]
+    return elegidas, motivos
+
+
+def buscar_varias(busqueda: str, carpeta: Path, texto_tarjeta: str = "", cuantas: int = 3, evitar: set | None = None) -> list[dict]:
+    """Hasta `cuantas` imágenes distintas para una escena (más imágenes = más cambios en pantalla). Si no hay ninguna,
+    una tarjeta con la frase. Cada una: {"archivo", "titulo", "autor", "licencia", "url", "ancho"}."""
+    base = nombre(busqueda + texto_tarjeta)[:-4]
+    if os.environ.get("IMAGENES") == "prueba" or not busqueda:
+        return [tarjeta(texto_tarjeta or busqueda, carpeta / f"{base}.jpg")]
+    import requests
+    import sys
+    paginas = _paginas(busqueda)
+    elegidas, motivos = elegir(paginas, cuantas, evitar or set())
+    out = []
+    for k, p in enumerate(elegidas):
+        ii = (p.get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata") or {}
         try:
             rr = requests.get(ii.get("thumburl") or ii["url"], headers=AGENTE, timeout=60)
             rr.raise_for_status()
             img = Image.open(io.BytesIO(rr.content)).convert("RGB")
         except Exception as e:
-            motivos.append(f"bajada {type(e).__name__} {getattr(locals().get('rr'), 'status_code', '')}")
+            motivos.append(f"bajada {type(e).__name__}")
             continue
-        img.thumbnail((2400, 2400))
+        img.thumbnail((2800, 2800))
+        destino = carpeta / f"{base}-{k}.jpg"
         destino.parent.mkdir(parents=True, exist_ok=True)
-        img.save(destino, quality=92)
-        return {"archivo": str(destino), "titulo": p.get("title", "").replace("File:", ""),
-                "autor": limpiar((meta.get("Artist") or {}).get("value")),
-                "licencia": (meta.get("LicenseShortName") or {}).get("value", "Dominio público"),
-                "url": ii.get("descriptionurl", "")}
-    print(f"[imagenes] «{busqueda}»: {len(paginas)} resultados, ninguno sirvió: {', '.join(motivos[:6]) or 'sin resultados'}", file=sys.stderr)
-    return tarjeta(texto_tarjeta or busqueda, destino)
+        img.save(destino, quality=93)
+        out.append({"archivo": str(destino), "titulo": p.get("title", "").replace("File:", ""),
+                    "autor": limpiar((meta.get("Artist") or {}).get("value")),
+                    "licencia": (meta.get("LicenseShortName") or {}).get("value", "Dominio público"),
+                    "url": ii.get("descriptionurl", ""), "ancho": ii.get("width", 0)})
+    if not out:
+        print(f"[imagenes] «{busqueda}»: {len(paginas)} resultados, ninguno sirvió: {', '.join(motivos[:6]) or 'sin resultados'}", file=sys.stderr)
+        return [tarjeta(texto_tarjeta or busqueda, carpeta / f"{base}.jpg")]
+    return out
+
+
+def buscar(busqueda: str, destino: Path, texto_tarjeta: str = "") -> dict:
+    """Una sola imagen (la miniatura y la prueba de imágenes la usan)."""
+    r = buscar_varias(busqueda, destino.parent, texto_tarjeta, 1)[0]
+    if Path(r["archivo"]) != destino:
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        Path(r["archivo"]).replace(destino)
+        r["archivo"] = str(destino)
+    return r
 
 
 def nombre(busqueda: str) -> str:

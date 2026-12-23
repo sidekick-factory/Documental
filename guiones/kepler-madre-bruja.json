@@ -48,11 +48,16 @@
   }
  ],
  "apertura": {
-  "texto": "Ratisbona, noviembre de 1630. Un hombre de cincuenta y ocho años llega a caballo a una ciudad que no es la suya. Viene con fiebre. Y viene a cobrar un sueldo que el emperador le debe desde hace años. Muere pocos días después, lejos de su mujer y de sus hijos. Ese hombre había descubierto las tres leyes que gobiernan el movimiento de los planetas. Las mismas que, cuatro siglos después, todavía se usan para calcular órbitas. Se llamaba Johannes Kepler. Y su tumba no existe: la guerra la borró pocos años después. Pero eso no es lo más extraño de su vida. Diez años antes, mientras terminaba un libro sobre la música de los planetas, Kepler tuvo que dejarlo todo para defender a su madre. Katharina, una viuda que vendía hierbas, estaba encerrada y encadenada. La acusaban de bruja. Y un manuscrito que circulaba de mano en mano, una historia sobre un viaje a la Luna, lo había escrito él. Años después, el propio Kepler sospechó que aquel sueño había alimentado los rumores contra ella. Pero hay algo todavía más extraño. Antes de morir, Kepler escribió las palabras que quería sobre su tumba. ¿Qué escribe un hombre que midió el cielo cuando sabe que va a desaparecer bajo la tierra? Hoy vas a conocer la historia de Kepler y de su madre. Y al final quizá entiendas por qué, para él, buscar las leyes del cielo y buscar a Dios eran exactamente lo mismo.",
+  "texto": "Güglingen, en el sur de Alemania, septiembre de 1621. Una viuda de setenta y cuatro años lleva más de un año encerrada y encadenada. Hoy la llevan ante el verdugo. Le muestran los instrumentos de tortura, uno por uno, y le explican para qué sirve cada uno. La acusan de bruja. Y en esos años, en el sur de Alemania, muchas mujeres acusadas como ella terminaron en la hoguera. Se llama Katharina. Y su hijo es el hombre que descubrió las tres leyes que gobiernan el movimiento de los planetas, las mismas que, cuatro siglos después, todavía se usan para calcular órbitas. Se llama Johannes Kepler. Para defenderla, dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes. Pero hay algo que vuelve esta historia todavía más extraña. Un manuscrito que circulaba de mano en mano, una historia sobre un viaje a la Luna, lo había escrito él. Años después, el propio Kepler sospechó que aquel sueño había alimentado los rumores contra su madre. ¿Qué respondió Katharina frente al verdugo? ¿Y qué palabras quiso Kepler sobre su propia tumba, una tumba que la guerra iba a borrar? Hoy vas a conocer la historia de Kepler y de su madre. Y al final quizá entiendas por qué, para él, buscar las leyes del cielo y buscar a Dios eran exactamente lo mismo.",
   "escenas": [
    {
-    "busqueda": "Regensburg Merian",
-    "texto": "Ratisbona, 1630"
+    "busqueda": "Folterinstrumente",
+    "texto": "Frente al verdugo",
+    "rotulo": "Güglingen · septiembre de 1621"
+   },
+   {
+    "busqueda": "Hexen 1555",
+    "texto": "La acusaban de bruja"
    },
    {
     "busqueda": "Johannes Kepler 1627",
@@ -63,12 +68,12 @@
     "texto": "Las leyes de los planetas"
    },
    {
-    "busqueda": "Derenburg 1555",
-    "texto": "La acusaban de bruja"
-   },
-   {
     "busqueda": "Hevelius Selenographia",
     "texto": "Un sueño sobre la Luna"
+   },
+   {
+    "busqueda": "Regensburg Merian",
+    "texto": "Una tumba que la guerra borró"
    }
   ]
  },

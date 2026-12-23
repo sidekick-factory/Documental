@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -39,6 +40,15 @@ def srt(bloques: list[dict]) -> str:
     return "\n".join(out)
 
 
+def rotulo(e: dict, m: int) -> str:
+    """El cartelito de abajo a la izquierda: la fecha o el lugar de la escena, cuando su frase tiene un año (pura).
+    El guion puede darlo con "rotulo"; si no, se usa la frase corta de la escena."""
+    if e.get("rotulo"):
+        return str(e["rotulo"])[:48]
+    texto = (e.get("texto") or "").strip()
+    return texto[:48] if re.search(r"\b1\d{3}\b", texto) and len(texto) <= 48 else ""
+
+
 def producir(g: dict, sal: Path, prueba=False) -> dict:
     mal = G.revisar(g, largo=(0, G.LARGO_MAX) if prueba else (G.LARGO_MIN, G.LARGO_MAX))
     if mal:
@@ -46,6 +56,7 @@ def producir(g: dict, sal: Path, prueba=False) -> dict:
     if prueba:
         os.environ.setdefault("VOZ_MOTOR", "prueba")
         os.environ.setdefault("IMAGENES", "prueba")
+        os.environ.setdefault("MUSICA", "no")
     sal.mkdir(parents=True, exist_ok=True)
     tr = sal / "trabajo"
     caps = g["capitulos"]
@@ -57,38 +68,48 @@ def producir(g: dict, sal: Path, prueba=False) -> dict:
         escenas = b["escenas"] or [{"busqueda": "", "texto": b["titulo"] or g["titulo"]}]
         segs = M.tiempos_escenas(dicho["seg"], escenas)
         escenas = escenas[:len(segs)]
-        rutas = []
-        for e in escenas:
-            r = I.buscar(e.get("busqueda", ""), tr / "img" / I.nombre(e.get("busqueda", "") + e.get("texto", "")), e.get("texto", ""))
-            rutas.append(r["archivo"])
-            if r.get("url") and r["url"] not in vistos:
-                vistos.add(r["url"])
-                creditos.append(r)
-        imgs_cap.append(rutas)
+        rutas_cap, esc_plan = [], []
+        for m, (e, seg) in enumerate(zip(escenas, segs)):
+            # varias imágenes por escena (más cambios en pantalla); las ya usadas en otra escena no se repiten
+            rs = I.buscar_varias(e.get("busqueda", ""), tr / "img", e.get("texto", ""), 3, vistos)
+            for r in rs:
+                if r.get("url") and r["url"] not in vistos:
+                    vistos.add(r["url"])
+                    creditos.append(r)
+            rutas = [r["archivo"] for r in rs]
+            rutas_cap += rutas
+            esc_plan.append({"imagenes": rutas, "seg": seg, "rotulo": rotulo(e, m)})
+        imgs_cap.append(rutas_cap)
         if b["titulo"]:
             t += M.TARJETA_SEG
         plan.append({"titulo": b["titulo"], "audio": str(tr / "voz" / f"b{k:03d}.mp3"), "seg": dicho["seg"],
-                     "escenas": list(zip(rutas, segs)), "palabras": dicho["palabras"], "inicio": t})
+                     "escenas": esc_plan, "palabras": dicho["palabras"], "inicio": t})
         t += dicho["seg"]
-    marcas = M.largo(plan, tr / "largo", sal / "largo.mp4")
+    marcas, musica = M.largo(plan, tr / "largo", sal / "largo.mp4")
     (sal / "largo.srt").write_text(srt(plan), encoding="utf-8")
     # miniatura: retrato de la persona (si se encuentra) o la primera imagen
     persona = (g.get("miniatura") or {}).get("persona", "")
     foto = I.buscar(persona + " portrait", tr / "img" / "miniatura.jpg", persona) if persona else {"archivo": imgs_cap[0][0]}
     M.miniatura(foto["archivo"], g["miniatura"]["palabras"], sal / "miniatura.jpg")
     shorts = []
+    musica_fondo = str(tr / "largo" / "musica" / "fondo.wav") if musica else None
     for i, s in enumerate(g["shorts"], 1):
         texto = f'{s["gancho"]}. {s["texto"]} {s["cierre"]}'
         dicho = V.decir(texto, tr / "voz" / f"short-{i}.mp3")
         imgs = imgs_cap[1 + s["capitulo"]] if 1 + s["capitulo"] < len(imgs_cap) else imgs_cap[0]
+        fondo = None
+        if musica_fondo:
+            fondo = str(tr / f"short-{i}-fondo.wav")
+            M.ff("-ss", f"{60 * i:.0f}", "-i", musica_fondo, "-t", "62", fondo)
         seg = M.short(imgs, str(tr / "voz" / f"short-{i}.mp3"), dicho["palabras"], s["gancho"], s["cierre"],
-                      tr / f"short-{i}", sal / f"short-{i}.mp4")
+                      tr / f"short-{i}", sal / f"short-{i}.mp4", fondo)
         shorts.append({"archivo": f"short-{i}.mp4", "seg": round(seg, 1), "titulo": s["gancho"][:90],
                        "descripcion": f'{s["texto"][:300]}\n\nLa historia completa: {ENLACE}\n\n#Shorts'})
     man = {"id": g["id"], "titulo": g["titulo"], "titulos_alt": g.get("titulos_alt", []), "canal": "genios-es", "idioma": "es",
            "largo": {"archivo": "largo.mp4", "seg": round(M.medir(sal / "largo.mp4")["seg"], 1), "subtitulos": "largo.srt",
-                     "miniatura": "miniatura.jpg", "descripcion": G.descripcion(g, marcas, creditos)},
-           "shorts": shorts, "creditos": len(creditos), "tarjetas": sum(1 for r in creditos if r.get("tarjeta")), "prueba": prueba}
+                     "miniatura": "miniatura.jpg", "descripcion": G.descripcion(g, marcas, creditos, musica)},
+           "shorts": shorts, "creditos": len(creditos), "imagenes": len([c for c in creditos if not c.get("tarjeta")]),
+           "musica": [m["titulo"] for m in musica], "tarjetas": sum(1 for r in creditos if r.get("tarjeta")), "prueba": prueba}
     (sal / "manifiesto.json").write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding="utf-8")
     return man
 

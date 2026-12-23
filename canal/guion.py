@@ -114,7 +114,7 @@ def revisar(g: dict, largo=(LARGO_MIN, LARGO_MAX)) -> list[str]:
     return mal
 
 
-def descripcion(g: dict, marcas: list[tuple[float, str]], creditos: list[dict]) -> str:
+def descripcion(g: dict, marcas: list[tuple[float, str]], creditos: list[dict], musica: list[dict] | None = None) -> str:
     """Descripción del video largo: frase del canal, resumen, capítulos con minuto, fuentes y créditos de imágenes."""
     def mmss(s):
         s = int(s)
@@ -124,6 +124,8 @@ def descripcion(g: dict, marcas: list[tuple[float, str]], creditos: list[dict]) 
     partes += ["", "Fuentes:"] + [f"- {f['autor']}, «{f['obra']}» ({f['anio']})" for f in g.get("fuentes", [])]
     if creditos:
         partes += ["", "Imágenes:"] + [f"- {c['titulo']} · {c['autor']} · {c['licencia']}" for c in creditos[:40]]
+    if musica:
+        partes += ["", "Música:"] + [f"- {m['titulo']} · {m['autor']} · {m['licencia']}" for m in musica[:8]]
     partes += ["", "Narración con voz sintética."]
     return "\n".join(partes)[:4900]
 
