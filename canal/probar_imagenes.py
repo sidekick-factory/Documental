@@ -24,8 +24,8 @@ print(f"Claves: Pexels {'sí' if os.environ.get('PEXELS_API_KEY') else 'no'} · 
 cuenta, vistas = collections.Counter(), set()
 with tempfile.TemporaryDirectory() as d:
     for k, t in enumerate(todas, 1):
-        if t["ver"] == "cita":
-            cuenta["cita"] += 1
+        if t["ver"] == "cita" or (os.environ.get("SOLO_REALES") and t["ver"] not in ("real", "frase")):
+            cuenta[t["ver"]] += 1
             continue
         rs = T.resolver(t, 1, Path(d), vistas, g.get("epoca", ""))
         de = rs[0].get("fuente", "real") if rs else "sin imagen"

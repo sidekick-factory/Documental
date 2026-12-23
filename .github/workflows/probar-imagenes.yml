@@ -5,11 +5,12 @@ on:
     inputs:
       guion: { description: "Guion en guiones/", required: true }
       sin_ia: { description: "1 = no gastar cupo de IA en la prueba", required: false, default: "1" }
+      solo_reales: { description: "1 = probar solo las tomas con imagen real", required: false, default: "" }
 permissions: { contents: read }
 jobs:
   probar:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 170
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q pillow requests
@@ -20,3 +21,4 @@ jobs:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           SIN_IA: ${{ inputs.sin_ia }}
+          SOLO_REALES: ${{ inputs.solo_reales }}
