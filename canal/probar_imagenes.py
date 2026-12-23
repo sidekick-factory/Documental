@@ -16,7 +16,7 @@ import fuentes as F  # noqa: E402
 import tomas as T  # noqa: E402
 
 g = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
-todas = T.lista_tomas(g["apertura"]) + [t for c in g["capitulos"] for t in T.lista_tomas(c)]
+todas = T.lista_tomas(g["apertura"]) + [t for c in g.get("capitulos", []) for t in T.lista_tomas(c)]
 if os.environ.get("SIN_IA") not in (None, "", "0"):
     os.environ.pop("CF_ACCOUNT_ID", None)
 print(f"Claves: Pexels {'sí' if os.environ.get('PEXELS_API_KEY') else 'no'} · Pixabay {'sí' if os.environ.get('PIXABAY_API_KEY') else 'no'}"
