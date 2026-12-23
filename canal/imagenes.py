@@ -88,13 +88,14 @@ def _paginas(busqueda: str) -> list[dict]:
                     "gsrnamespace": 6, "gsrlimit": 15, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 2600})
                 j = r.json()
                 if r.status_code == 429 or "error" in j:
-                    raise RuntimeError(str(r.status_code))
+                    err = j.get("error") or {}
+                    raise RuntimeError(f"{r.status_code} {err.get('code', '')} {str(err.get('info', ''))[:120]}")
                 paginas = sorted((j.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
                 break
             except Exception as e:
                 print(f"[imagenes] «{q}»: la búsqueda falló ({type(e).__name__} {e}), intento {vez + 1}", file=sys.stderr)
-                time.sleep(3 * (vez + 1))
-        time.sleep(0.4)
+                time.sleep(6 * (vez + 1) ** 2)
+        time.sleep(1.0)
         paginas = [p for p in paginas if not AJENAS.search(p.get("title", "")) and
                    ((p.get("imageinfo") or [{}])[0].get("mime", "image/jpeg") or "").startswith("image/") and
                    not (p.get("imageinfo") or [{}])[0].get("mime", "").endswith(("svg+xml", "gif"))]
