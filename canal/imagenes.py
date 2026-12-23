@@ -75,13 +75,14 @@ AJENAS = re.compile(r"\.(djvu|pdf)$|Kepler[- ]?\d|^PIA\d|NASA|[Cc]onfused|[Ff]al
 ANCHO_BUENO, ANCHO_MIN = 1500, 1000   # desde 1500 px se puede hacer zoom sin que se note; menos de 1000 se ve borroso
 
 
-def _paginas(busqueda: str) -> list[dict]:
+def _paginas(busqueda: str) -> tuple[list[dict], int]:
+    """Resultados de Wikimedia y en qué intento salieron (0 = la búsqueda completa; más = simplificada, menos fiable)."""
     import requests
     import sys
-    paginas = []
-    for q in intentos(busqueda):
+    paginas, nivel = [], 0
+    for nivel, q in enumerate(intentos(busqueda)):
         paginas = []
-        for vez in range(3):   # Wikimedia a veces corta por muchas consultas seguidas: se espera y se reintenta
+        for vez in range(4):   # Wikimedia a veces dice «búsqueda muy ocupada»: se espera cada vez más y se reintenta
             try:
                 r = requests.get(API, headers=AGENTE, timeout=30, params={
                     "action": "query", "format": "json", "generator": "search", "gsrsearch": q,
@@ -101,7 +102,7 @@ def _paginas(busqueda: str) -> list[dict]:
                    not (p.get("imageinfo") or [{}])[0].get("mime", "").endswith(("svg+xml", "gif"))]
         if paginas:
             break
-    return paginas
+    return paginas, nivel
 
 
 def elegir(paginas: list[dict], cuantas: int, evitar: set) -> tuple[list[dict], list[str]]:
@@ -134,8 +135,9 @@ def buscar_varias(busqueda: str, carpeta: Path, texto_tarjeta: str = "", cuantas
         return [tarjeta(texto_tarjeta or busqueda, carpeta / f"{base}.jpg")]
     import requests
     import sys
-    paginas = _paginas(busqueda)
-    elegidas, motivos = elegir(paginas, cuantas, evitar or set())
+    paginas, nivel = _paginas(busqueda)
+    # con la búsqueda simplificada los resultados se alejan del tema: solo se toma el primero
+    elegidas, motivos = elegir(paginas, cuantas if nivel <= 1 else 1, evitar or set())
     out = []
     for k, p in enumerate(elegidas):
         ii = (p.get("imageinfo") or [{}])[0]

@@ -24,9 +24,10 @@ AQUI = Path(__file__).resolve().parent
 LOCAL = AQUI.parent / "musica"   # pistas propias (mp3/ogg/wav) que se pongan a mano: tienen prioridad
 API = "https://commons.wikimedia.org/w/api.php"
 AGENTE = {"User-Agent": "fabrica-documental/1.2 (https://github.com/sidekick-factory/documental; videos educativos)"}
-BUSQUEDAS = ["Gymnopédie Satie", "Gnossienne Satie", "Chopin Nocturne", "Clair de lune Debussy", "Debussy Rêverie",
-             "Beethoven Moonlight Sonata", "Bach Air orchestral suite", "Chopin Prelude Raindrop", "Grieg Morning Mood",
-             "Schubert Ave Maria piano"]
+# piezas tranquilas o melancólicas: acompañan una historia sin pisarla (nada alegre de más, nada con voz)
+BUSQUEDAS = ["Gymnopédie Satie", "Gnossienne Satie", "Chopin Nocturne", "Chopin Prelude E minor", "Clair de lune Debussy",
+             "Beethoven Moonlight Sonata", "Bach Air orchestral suite", "Chopin Prelude Raindrop", "Debussy Rêverie",
+             "Satie Gymnopedie piano"]
 RATE = 44100
 
 

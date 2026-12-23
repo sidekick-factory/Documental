@@ -60,6 +60,9 @@ def planear(seg: float, info: list[dict], t0: float = 0.0, semilla: str = "", ba
         visitas[i] += 1
         zmax = max(1.0, im.get("zmax", 1.0))
         cx, cy = _foco(im, v)
+        if im.get("tarjeta"):   # tarjeta con texto: nunca se recorta, solo un acercamiento muy suave
+            tomas.append({"img": i, "seg": d, "tipo": "acercar", "a": (0.5, 0.5, 1.0), "b": (0.5, 0.5, 1.04)})
+            continue
         if v == 0 and im.get("ancha"):
             tipo, a, b = "entera", (0.5, 0.5, 1.0), (0.5, 0.5, 1.06)
         elif v == 0 and im.get("recorte") and PROFUNDIDAD:
@@ -77,7 +80,7 @@ def planear(seg: float, info: list[dict], t0: float = 0.0, semilla: str = "", ba
                     dx = rnd.choice([-1, 1]) * 0.5
                     a, b = (0.5 - dx, cy, z), (0.5 + dx, cy, z)
         elif v % 2 == 1:
-            z = min(zmax, 1.9)
+            z = min(zmax, 1.65)
             tipo, a, b = "detalle", (cx, cy, z * 0.92), (cx + rnd.uniform(-0.03, 0.03), cy, z)
         else:
             tipo, a, b = "alejar", (cx, cy, min(zmax, 1.55)), (0.5, 0.5, 1.02)
@@ -131,7 +134,8 @@ def _detalles(img: Image.Image) -> list[tuple[float, float, float]]:
     for cy in range(5):
         for cx in range(5):
             s = sum(px[x, y] for x in range(cx * 40, cx * 40 + 40, 2) for y in range(cy * 40, cy * 40 + 40, 2))
-            borde = 0.75 if cx in (0, 4) or cy in (0, 4) else 1.0   # los bordes suelen ser marco o texto
+            # los bordes suelen ser marco o texto impreso: pesan menos; el centro, más
+            borde = 0.6 if cx in (0, 4) or cy in (0, 4) else (1.15 if (cx, cy) == (2, 2) else 1.0)
             celdas.append((s * borde, (cx + 0.5) / 5, (cy + 0.5) / 5))
     celdas.sort(reverse=True)
     return [(x, y, 0.2) for _, x, y in celdas[:3]]
@@ -240,11 +244,11 @@ def render(toma: dict, fuente: Fuente, salida: Path, w: int = 1920, h: int = 108
         hueco = mascara.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(12))
         fondo = Image.composite(img.filter(ImageFilter.GaussianBlur(18)), img, hueco)
     cartel = rotulo_img(rotulo, w, h) if rotulo else None
-    vf = "eq=saturation=0.9:contrast=1.05,noise=alls=5:allf=t,vignette=PI/5,format=yuv420p,setsar=1"
+    vf = "eq=saturation=0.9:contrast=1.05,noise=alls=3:allf=t,vignette=PI/5,format=yuv420p,setsar=1"
     if fundido:
         vf = f"fade=in:0:10,fade=out:st={max(0.0, toma['seg'] - 0.35):.2f}:d=0.35," + vf
     p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}", "-r", str(FPS),
-                          "-i", "-", "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS),
+                          "-i", "-", "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-r", str(FPS),
                           "-an", str(salida)], stdin=subprocess.PIPE)
     try:
         for k in range(n):

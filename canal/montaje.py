@@ -97,6 +97,10 @@ def largo(plan: list[dict], trabajo: Path, salida: Path) -> tuple[list[tuple[flo
     """Arma el video largo. Devuelve las marcas de capítulo [(segundo, título)] y los créditos de la música."""
     trabajo.mkdir(parents=True, exist_ok=True)
     info = analizar_todo([r for b in plan for e in b["escenas"] for r in e["imagenes"]], 1920, 1080)
+    for b in plan:
+        for e in b["escenas"]:
+            for r in e.get("tarjetas", []):
+                info[r] = {**info[r], "tarjeta": True}
     vids, auds, marcas, eventos, trabajos, t = [], [], [], [], [], 0.0
     for k, b in enumerate(plan):
         if b.get("titulo"):
@@ -192,6 +196,9 @@ def short(imagenes: list[str], audio: str, palabras: list, gancho: str, cierre: 
     if seg > 59.5:
         raise ValueError(f"el Short dura {seg:.0f} s: tiene que quedar en menos de 60")
     info = analizar_todo(imagenes, 1080, 1920)
+    for r in imagenes:
+        if Path(r).name == "tarjeta.jpg":
+            info[r] = {**info[r], "tarjeta": True}
     tomas = C.planear(seg, [info[r] for r in imagenes], 0, salida.stem, base=2.1)
     trabajos, clips = [], []
     for n, toma in enumerate(tomas):

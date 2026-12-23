@@ -49,6 +49,19 @@ def rotulo(e: dict, m: int) -> str:
     return texto[:48] if re.search(r"\b1\d{3}\b", texto) and len(texto) <= 48 else ""
 
 
+def imagenes_short(imgs_cap: list[list[str]], k: int, carpeta: Path, gancho: str) -> list[str]:
+    """Imágenes reales para el Short: las de su capítulo y, si son pocas, las de los capítulos vecinos.
+    Si no hay ninguna, una tarjeta vertical con el gancho (nunca una tarjeta horizontal recortada)."""
+    k = k if 0 <= k < len(imgs_cap) else 0
+    out = list(imgs_cap[k])
+    for d in (1, -1, 2, -2):
+        if len(out) >= 6:
+            break
+        if 0 <= k + d < len(imgs_cap):
+            out += [r for r in imgs_cap[k + d] if r not in out]
+    return out[:12] or [I.tarjeta(gancho, carpeta / "tarjeta.jpg", 1080, 1920)["archivo"]]
+
+
 def producir(g: dict, sal: Path, prueba=False) -> dict:
     mal = G.revisar(g, largo=(0, G.LARGO_MAX) if prueba else (G.LARGO_MIN, G.LARGO_MAX))
     if mal:
@@ -62,7 +75,7 @@ def producir(g: dict, sal: Path, prueba=False) -> dict:
     caps = g["capitulos"]
     bloques = [{"titulo": None, "texto": g["apertura"]["texto"], "escenas": g["apertura"].get("escenas") or []}]
     bloques += [{"titulo": c["titulo"], "texto": (c["texto"] + " " + c.get("gancho", "")).strip(), "escenas": c["escenas"]} for c in caps]
-    creditos, vistos, imgs_cap, plan, t = [], set(), [], [], 0.0
+    creditos, vistos, imgs_cap, plan, t, primera = [], set(), [], [], 0.0, ""
     for k, b in enumerate(bloques):
         dicho = V.decir(b["texto"], tr / "voz" / f"b{k:03d}.mp3")
         escenas = b["escenas"] or [{"busqueda": "", "texto": b["titulo"] or g["titulo"]}]
@@ -77,8 +90,11 @@ def producir(g: dict, sal: Path, prueba=False) -> dict:
                     vistos.add(r["url"])
                     creditos.append(r)
             rutas = [r["archivo"] for r in rs]
-            rutas_cap += rutas
-            esc_plan.append({"imagenes": rutas, "seg": seg, "rotulo": rotulo(e, m)})
+            primera = primera or rutas[0]
+            rutas_cap += [r["archivo"] for r in rs if not r.get("tarjeta")]
+            esc_plan.append({"imagenes": rutas, "seg": seg, "rotulo": rotulo(e, m),
+                             "tarjetas": [r["archivo"] for r in rs if r.get("tarjeta")],
+                             "frase": e.get("texto") or b["titulo"] or g["titulo"]})
         imgs_cap.append(rutas_cap)
         if b["titulo"]:
             t += M.TARJETA_SEG
@@ -89,14 +105,14 @@ def producir(g: dict, sal: Path, prueba=False) -> dict:
     (sal / "largo.srt").write_text(srt(plan), encoding="utf-8")
     # miniatura: retrato de la persona (si se encuentra) o la primera imagen
     persona = (g.get("miniatura") or {}).get("persona", "")
-    foto = I.buscar(persona + " portrait", tr / "img" / "miniatura.jpg", persona) if persona else {"archivo": imgs_cap[0][0]}
+    foto = I.buscar(persona + " portrait", tr / "img" / "miniatura.jpg", persona) if persona else {"archivo": primera}
     M.miniatura(foto["archivo"], g["miniatura"]["palabras"], sal / "miniatura.jpg")
     shorts = []
     musica_fondo = str(tr / "largo" / "musica" / "fondo.wav") if musica else None
     for i, s in enumerate(g["shorts"], 1):
         texto = f'{s["gancho"]}. {s["texto"]} {s["cierre"]}'
         dicho = V.decir(texto, tr / "voz" / f"short-{i}.mp3")
-        imgs = imgs_cap[1 + s["capitulo"]] if 1 + s["capitulo"] < len(imgs_cap) else imgs_cap[0]
+        imgs = imagenes_short(imgs_cap, 1 + s["capitulo"], tr / f"short-{i}", s["gancho"])
         fondo = None
         if musica_fondo:
             fondo = str(tr / f"short-{i}-fondo.wav")

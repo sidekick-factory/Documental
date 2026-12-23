@@ -8,7 +8,7 @@ permissions: { contents: read }
 jobs:
   probar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q pillow requests
