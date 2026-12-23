@@ -1,0 +1,393 @@
+{
+ "id": "kepler-madre-bruja",
+ "tema": "Johannes Kepler y el juicio por brujería contra su madre",
+ "titulo": "Kepler descifró el cielo mientras su madre esperaba en cadenas un juicio por bruja",
+ "titulos_alt": [
+  "El genio que midió los planetas tuvo que salvar a su madre de la hoguera",
+  "Kepler escribió un sueño sobre la Luna… y lo usaron contra su madre"
+ ],
+ "miniatura": {
+  "palabras": [
+   "SU MADRE",
+   "¿BRUJA?"
+  ],
+  "persona": "Johannes Kepler"
+ },
+ "frase_canal": "Las historias que los grandes genios vivieron lejos de los libros",
+ "resumen": "Johannes Kepler descubrió las leyes que mueven a los planetas. Al mismo tiempo, su madre Katharina, una viuda que vendía hierbas, fue acusada de brujería, encerrada en cadenas durante catorce meses y llevada ante los instrumentos de tortura. Kepler dejó todo para defenderla. Esta es la historia de un hombre que buscaba a Dios en las matemáticas del cielo mientras el mundo a su alrededor se hundía en el miedo.",
+ "fuentes": [
+  {
+   "autor": "Ulinka Rublack",
+   "obra": "The Astronomer and the Witch: Johannes Kepler's Fight for His Mother",
+   "anio": 2015
+  },
+  {
+   "autor": "Max Caspar",
+   "obra": "Kepler",
+   "anio": 1948
+  },
+  {
+   "autor": "Johannes Kepler",
+   "obra": "Somnium (traducción y notas de Edward Rosen, 1967)",
+   "anio": 1634
+  },
+  {
+   "autor": "Johannes Kepler",
+   "obra": "Harmonices Mundi",
+   "anio": 1619
+  },
+  {
+   "autor": "Johannes Kepler",
+   "obra": "Astronomia Nova",
+   "anio": 1609
+  },
+  {
+   "autor": "Arthur Koestler",
+   "obra": "The Sleepwalkers",
+   "anio": 1959
+  }
+ ],
+ "apertura": {
+  "texto": "Ratisbona, noviembre de 1630. Un hombre de cincuenta y ocho años llega a caballo a una ciudad que no es la suya. Viene con fiebre. Y viene a cobrar un sueldo que el emperador le debe desde hace años. Muere pocos días después, lejos de su mujer y de sus hijos. Ese hombre había descubierto las tres leyes que gobiernan el movimiento de los planetas. Las mismas que, cuatro siglos después, todavía se usan para calcular órbitas. Se llamaba Johannes Kepler. Y su tumba no existe: la guerra la borró pocos años después. Pero eso no es lo más extraño de su vida. Diez años antes, mientras terminaba un libro sobre la música de los planetas, Kepler tuvo que dejarlo todo para defender a su madre. Katharina, una viuda que vendía hierbas, estaba encerrada y encadenada. La acusaban de bruja. Y un manuscrito que circulaba de mano en mano, una historia sobre un viaje a la Luna, lo había escrito él. Años después, el propio Kepler sospechó que aquel sueño había alimentado los rumores contra ella. Pero hay algo todavía más extraño. Antes de morir, Kepler escribió las palabras que quería sobre su tumba. ¿Qué escribe un hombre que midió el cielo cuando sabe que va a desaparecer bajo la tierra? Hoy vas a conocer la historia de Kepler y de su madre. Y al final quizá entiendas por qué, para él, buscar las leyes del cielo y buscar a Dios eran exactamente lo mismo.",
+  "escenas": [
+   {
+    "busqueda": "Regensburg engraving Merian",
+    "texto": "Ratisbona, 1630"
+   },
+   {
+    "busqueda": "Johannes Kepler portrait 1610",
+    "texto": "Johannes Kepler"
+   },
+   {
+    "busqueda": "Kepler planetary orbits diagram",
+    "texto": "Las leyes de los planetas"
+   },
+   {
+    "busqueda": "witch trial woodcut 17th century",
+    "texto": "La acusaban de bruja"
+   },
+   {
+    "busqueda": "Kepler Somnium 1634 title page",
+    "texto": "Un sueño sobre la Luna"
+   }
+  ]
+ },
+ "capitulos": [
+  {
+   "titulo": "El niño del cometa",
+   "texto": "Johannes Kepler nació el 27 de diciembre de 1571 en Weil der Stadt, un pueblo del sur de Alemania. Nació antes de tiempo, pequeño y débil. A los tres años sobrevivió a la viruela, pero la enfermedad le dejó la vista dañada para siempre. Piénsalo: el hombre que iba a descifrar el cielo apenas podía ver bien las estrellas. Su familia no ayudaba. Su padre, Heinrich, era un soldado a sueldo, violento, que se iba a pelear guerras ajenas y un día ya no volvió. Su madre, Katharina, era hija de un posadero. Tenía mal carácter, discutía con los vecinos y sabía de hierbas y remedios. Y sin embargo, fue ella quien le regaló el primer recuerdo del cielo. En 1577, cuando Johannes tenía seis años, lo subió a una colina para mostrarle un cometa enorme que cruzaba la noche. Kepler lo recordó toda su vida. Tres años después, su padre lo sacó de noche para ver un eclipse de Luna: la Luna se volvía roja, como si se apagara. Dos imágenes de infancia. Una madre señalando un cometa. Un padre mostrando la sombra de la Tierra sobre la Luna.",
+   "gancho": "Lo que nadie imaginaba es que ese niño enfermo iba a estudiar para ser pastor.",
+   "escenas": [
+    {
+     "busqueda": "Weil der Stadt Merian engraving",
+     "texto": "Weil der Stadt"
+    },
+    {
+     "busqueda": "Great Comet of 1577 woodcut",
+     "texto": "El cometa de 1577"
+    },
+    {
+     "busqueda": "lunar eclipse woodcut 16th century",
+     "texto": "Un eclipse de Luna"
+    }
+   ]
+  },
+  {
+   "titulo": "Iba a ser pastor",
+   "texto": "Era pobre, pero brillante. Gracias a una beca del duque de Württemberg, entró al seminario de Tubinga para estudiar teología. Su sueño era ser pastor luterano. Allí conoció a un profesor que le cambió la vida: Michael Maestlin. En público, Maestlin enseñaba el sistema de siempre, con la Tierra quieta en el centro. Pero a sus mejores alumnos les mostraba otra idea, la de Copérnico: que el Sol está en el centro y la Tierra gira a su alrededor. Kepler quedó fascinado. Para él no era solo una teoría. Era una forma más bella de entender lo que Dios había creado. En 1594, a punto de terminar teología, le llegó una noticia que no esperaba. En Graz, en Austria, necesitaban un profesor de matemáticas, y sus superiores lo eligieron a él. Kepler no quería ir. Sentía que lo alejaban de su vocación. Pero fue. Y en Graz, además de dar clases a muy pocos alumnos, tenía que preparar calendarios con predicciones para el año. En su primer calendario anunció un invierno muy frío y una invasión turca. Las dos cosas ocurrieron, y su fama creció.",
+   "gancho": "Pero la verdadera revelación le llegó en medio de una clase.",
+   "escenas": [
+    {
+     "busqueda": "Tübingen Merian engraving",
+     "texto": "Tubinga"
+    },
+    {
+     "busqueda": "Michael Maestlin portrait",
+     "texto": "Michael Maestlin"
+    },
+    {
+     "busqueda": "Copernicus heliocentric diagram De revolutionibus",
+     "texto": "El Sol en el centro"
+    },
+    {
+     "busqueda": "Graz Merian engraving",
+     "texto": "Graz, 1594"
+    }
+   ]
+  },
+  {
+   "titulo": "El secreto del universo",
+   "texto": "Un día de julio de 1595, mientras dibujaba figuras en la pizarra para sus alumnos, Kepler creyó ver algo. Una idea que le pareció enviada desde arriba. En su tiempo se conocían seis planetas. ¿Por qué seis, y no siete, o veinte? ¿Y por qué estaban a esas distancias del Sol y no a otras? Kepler pensó en los cinco sólidos perfectos de la geometría: el cubo, la pirámide, y otros tres cuerpos de caras iguales. Y se imaginó que Dios los había colocado uno dentro de otro, como cajas, y que entre ellos giraban las órbitas de los planetas. Cinco espacios, seis planetas. Lo publicó en 1596 en un libro que tituló, sin modestia, El misterio del cosmos. Hoy sabemos que esa idea era falsa. Pero lo importante es lo que encendió en él. Poco antes, en una carta a su maestro Maestlin, había escrito: quería ser teólogo y estuve inquieto mucho tiempo, pero ahora mira cómo, a través de mi trabajo, Dios es glorificado también en la astronomía. Kepler no había dejado de ser un hombre de fe. Solo había cambiado de templo. Su templo ahora era el cielo.",
+   "gancho": "Pero en la tierra, las cosas estaban a punto de ponerse peligrosas.",
+   "escenas": [
+    {
+     "busqueda": "Mysterium Cosmographicum platonic solids model",
+     "texto": "El modelo de los sólidos perfectos"
+    },
+    {
+     "busqueda": "Mysterium Cosmographicum title page 1596",
+     "texto": "El misterio del cosmos, 1596"
+    },
+    {
+     "busqueda": "platonic solids Kepler",
+     "texto": "Cinco sólidos, seis planetas"
+    }
+   ]
+  },
+  {
+   "titulo": "Expulsado por su fe",
+   "texto": "Europa estaba partida en dos por la religión. Católicos y protestantes se acusaban, se perseguían y, muy pronto, se matarían en una guerra de treinta años. En Graz, el archiduque católico decidió que los protestantes debían convertirse o irse. Kepler era luterano. Le ofrecieron quedarse si cambiaba de fe. Se negó. En 1600 tuvo que abandonar la ciudad con su esposa, Barbara, y su hijastra, perdiendo buena parte de lo que tenían. Fue a Praga. Allí vivía el astrónomo más famoso de Europa, el danés Tycho Brahe, un noble excéntrico que había perdido parte de la nariz en un duelo y que tenía los datos del cielo más precisos del mundo. Tycho necesitaba la mente de Kepler. Kepler necesitaba los números de Tycho. Pero desconfiaban el uno del otro, y Tycho le mostraba los datos con cuentagotas. En octubre de 1601, Tycho enfermó y murió en pocos días. Según contaron quienes estaban con él, repetía una frase en su delirio: que no parezca que he vivido en vano. Kepler heredó su puesto de matemático del emperador Rodolfo Segundo. Y heredó algo más valioso: treinta años de observaciones de Marte.",
+   "gancho": "Lo que iba a encontrar en esos números le costaría años de lucha.",
+   "escenas": [
+    {
+     "busqueda": "Prague castle engraving 17th century",
+     "texto": "Praga"
+    },
+    {
+     "busqueda": "Tycho Brahe portrait",
+     "texto": "Tycho Brahe"
+    },
+    {
+     "busqueda": "Uraniborg engraving Blaeu",
+     "texto": "El observatorio de Tycho"
+    },
+    {
+     "busqueda": "Rudolf II portrait Hans von Aachen",
+     "texto": "El emperador Rodolfo Segundo"
+    }
+   ]
+  },
+  {
+   "titulo": "La guerra con Marte",
+   "texto": "Kepler la llamó su guerra con Marte. Durante años intentó que la órbita del planeta encajara en un círculo perfecto, como todos creían desde la antigüedad. Hizo miles de cálculos a mano, páginas y páginas, sin máquinas de ningún tipo. Y casi lo logró. Su mejor círculo se equivocaba apenas ocho minutos de arco. Para que te hagas una idea: ocho minutos de arco es más o menos un cuarto del ancho de la Luna llena. Cualquier otro habría dicho: está bien, es un error de medición. Pero Kepler confiaba en los datos de Tycho. Y escribió una de las frases más importantes de la historia de la ciencia: que esos ocho minutos, por sí solos, abrían el camino para reformar toda la astronomía. Tiró su círculo a la basura y probó otra forma. Una elipse, un círculo un poco aplastado, con el Sol no en el centro, sino en uno de sus focos. Y todo encajó. Los planetas no giran en círculos. Giran en elipses, y van más rápido cuando están cerca del Sol. Lo publicó en 1609 en su Astronomía nueva. Acababa de cambiar para siempre la forma de entender el cielo.",
+   "gancho": "Pero el cielo que se ordenaba ante sus ojos contrastaba con una vida que estaba a punto de romperse.",
+   "escenas": [
+    {
+     "busqueda": "Mars orbit diagram Astronomia Nova",
+     "texto": "La órbita de Marte"
+    },
+    {
+     "busqueda": "Astronomia Nova 1609 title page",
+     "texto": "Astronomía nueva, 1609"
+    },
+    {
+     "busqueda": "full moon drawing 17th century",
+     "texto": "Un cuarto del ancho de la Luna"
+    },
+    {
+     "busqueda": "ellipse Kepler first law diagram",
+     "texto": "Una elipse"
+    }
+   ]
+  },
+  {
+   "titulo": "1611, el año en que todo se rompió",
+   "texto": "Antes de la tormenta, Praga le dio a Kepler un último año de luz. En 1610, Galileo apuntó un telescopio al cielo y anunció que Júpiter tenía lunas. Muchos sabios se burlaron o ni siquiera quisieron mirar. Kepler fue de los primeros en apoyarlo públicamente, con una carta abierta que publicó ese mismo año. Y cuando consiguió un telescopio, lo estudió tan a fondo que escribió un libro explicando cómo funcionan las lentes. Galileo casi no le respondió. Kepler siguió defendiéndolo igual. En 1611, Praga se llenó de soldados. El emperador Rodolfo, su protector, fue obligado por su propio hermano a ceder el poder, y murió al año siguiente. Con la guerra llegaron las enfermedades. El hijo favorito de Kepler, Friedrich, de seis años, murió de viruela, la misma enfermedad que a él le había dañado los ojos. Pocos meses después murió su esposa, Barbara. Kepler quedó solo con dos hijos pequeños, sin protector y sin sueldo seguro. Se mudó a Linz, en Austria, como profesor. Y un tiempo después hizo algo muy suyo: para elegir una nueva esposa, analizó a once candidatas, una por una, en una larga carta a un amigo, con sus virtudes y defectos, como quien compara órbitas. Eligió a Susanna, una joven huérfana y humilde. Fue un buen matrimonio. Pero los años no le dieron respiro: varios de los hijos que tuvieron murieron siendo muy pequeños. Kepler seguía calculando. Era su forma de no hundirse. Mientras afuera todo se desordenaba, en el cielo encontraba un orden que no fallaba.",
+   "gancho": "Entonces llegó la carta que nadie quiere recibir.",
+   "escenas": [
+    {
+     "busqueda": "Prague 1611 engraving",
+     "texto": "Praga, 1611"
+    },
+    {
+     "busqueda": "Linz Merian engraving",
+     "texto": "Linz"
+    },
+    {
+     "busqueda": "17th century family mourning engraving",
+     "texto": "Lo que perdió en 1611"
+    }
+   ]
+  },
+  {
+   "titulo": "La acusación",
+   "texto": "En 1615, en Leonberg, el pueblo donde vivía la madre de Kepler, una vecina llamada Ursula Reinbold empezó a decir que Katharina la había envenenado con una bebida. Katharina tenía unos sesenta y ocho años. Era viuda, curaba con hierbas, hablaba de más y se peleaba con medio pueblo. Justo el tipo de mujer que, en aquella Europa, terminaba señalada. Pronto se sumaron otras voces. Que un niño se había enfermado después de que ella lo tocara. Que unos animales habían muerto. Que entraba a las casas cerradas. Cada desgracia del pueblo empezó a tener un culpable. Y para empeorar las cosas, según cuentan los historiadores que estudiaron las actas, Katharina intentó arreglar el asunto ofreciéndole una copa de plata al funcionario local. Eso solo la hundió más. En esos años, en el sur de Alemania, miles de personas fueron juzgadas por brujería, y muchas terminaron en la hoguera. Kepler, el matemático del emperador, recibió la noticia lejos, en Linz. Sabía lo que podía pasar.",
+   "gancho": "Y sabía otra cosa: que algo escrito por él mismo podía estar en manos de los acusadores.",
+   "escenas": [
+    {
+     "busqueda": "Leonberg Merian engraving",
+     "texto": "Leonberg"
+    },
+    {
+     "busqueda": "witch trial woodcut 17th century",
+     "texto": "Una acusación de brujería"
+    },
+    {
+     "busqueda": "medicinal herbs woodcut 16th century",
+     "texto": "Hierbas y remedios"
+    },
+    {
+     "busqueda": "witch burning engraving 17th century",
+     "texto": "La hoguera"
+    }
+   ]
+  },
+  {
+   "titulo": "El sueño de la Luna",
+   "texto": "Años antes, hacia 1608, Kepler había escrito una historia extraña. La llamó Sueño. En ella, un joven llamado Duracoto vive con su madre, Fiolxhilde, una mujer sabia que vende hierbas y que puede llamar a un espíritu. Ese espíritu los lleva de viaje a la Luna, y desde allí el joven describe cómo se vería la Tierra girando en el cielo. Era, en realidad, un argumento científico disfrazado de cuento: una manera de explicar que la Tierra se mueve, mirándola desde otro mundo. Hoy muchos lo consideran uno de los primeros relatos de ciencia ficción de la historia. Kepler nunca lo publicó en vida. Pero copias del manuscrito circularon. Y piénsalo un momento: un hijo que escribe sobre una madre que sabe de hierbas y habla con espíritus, mientras su madre real, que sabe de hierbas, es acusada de hechicera. Años más tarde, en las notas que agregó al texto, Kepler sospechó que su sueño había dado munición a quienes hablaban contra ella. No sabemos si fue así. Pero él lo cargó como una culpa.",
+   "gancho": "Mientras tanto, la acusación se convirtió en un proceso. Y el proceso, en una celda.",
+   "escenas": [
+    {
+     "busqueda": "Kepler Somnium 1634 title page",
+     "texto": "Sueño, publicado en 1634"
+    },
+    {
+     "busqueda": "Galileo Sidereus Nuncius moon drawings",
+     "texto": "La Luna"
+    },
+    {
+     "busqueda": "Earth from the moon engraving 17th century",
+     "texto": "La Tierra vista desde la Luna"
+    }
+   ]
+  },
+  {
+   "titulo": "En cadenas",
+   "texto": "En agosto de 1620, Katharina fue arrestada. La llevaron a Güglingen y la encerraron encadenada. Tenía más de setenta años. Estuvo así catorce meses, y su familia tuvo que pagar incluso a los guardias que la vigilaban. Kepler podría haberse quedado lejos, cuidando su nombre y su puesto. No lo hizo. Dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes para defenderla. Leyó cada acusación. Respondió cada testimonio. Escribió, con la paciencia con la que había calculado la órbita de Marte, una defensa larga y minuciosa, punto por punto, para mostrar que cada desgracia del pueblo tenía una explicación natural. El hombre que había demostrado que el cielo obedece leyes intentaba demostrar, ahora, que la tierra también. Que un niño enfermo es un niño enfermo. Que una vaca muerta es una vaca muerta. Que el miedo no es una prueba. El caso no se decidió en el pueblo. Los papeles del proceso, con la defensa que había preparado Kepler, fueron enviados a los juristas de la Universidad de Tubinga, la misma universidad donde él había estudiado para ser pastor. Ellos tendrían la última palabra. Y su decisión fue a la vez un alivio y una amenaza.",
+   "gancho": "Y lo más asombroso es lo que publicó justo en medio de esa pesadilla.",
+   "escenas": [
+    {
+     "busqueda": "17th century prison engraving",
+     "texto": "Güglingen, 1620"
+    },
+    {
+     "busqueda": "Württemberg map 17th century",
+     "texto": "Württemberg"
+    },
+    {
+     "busqueda": "17th century manuscript legal document",
+     "texto": "La defensa"
+    }
+   ]
+  },
+  {
+   "titulo": "La música de los planetas",
+   "texto": "Para entender la tercera ley no hacen falta fórmulas. Mercurio, el planeta más cercano al Sol, da una vuelta completa en unos ochenta y ocho días. La Tierra tarda un año. Saturno, el más lejano que se conocía, tarda casi treinta años. Kepler encontró la regla exacta que une esos tiempos con esas distancias. Una sola regla, para todos los planetas. Como si el universo entero hubiera sido afinado con el mismo diapasón. En 1619, con el proceso contra su madre en marcha, Kepler publicó La armonía del mundo. Allí está su tercera ley, la que encontró en mayo de 1618: el tiempo que tarda un planeta en dar la vuelta al Sol está unido, con una regla exacta, a su distancia. Cuanto más lejos, más lento, siempre en la misma proporción. Pero ese libro no habla solo de números. Kepler estaba convencido de que el universo era una gran pieza de música. Que cada planeta, al acelerar y frenar en su elipse, cantaba una melodía que nadie oye pero que se puede calcular. Y escribió las notas de cada uno. Saturno, grave. Mercurio, agudo y veloz. ¿Y la Tierra? Kepler escribió que la Tierra canta mi, fa, mi. Y añadió que, por esas sílabas, se podía adivinar que en nuestro hogar reinan la miseria y el hambre. Mi de miseria. Fa de fames, hambre en latín. Lo escribió un hombre con su madre encadenada, en un continente que empezaba a arder en guerra.",
+   "gancho": "Unos meses después, a su madre la llevaron frente al verdugo.",
+   "escenas": [
+    {
+     "busqueda": "Harmonices Mundi planet melodies",
+     "texto": "Las melodías de los planetas"
+    },
+    {
+     "busqueda": "Harmonices Mundi 1619 title page",
+     "texto": "La armonía del mundo, 1619"
+    },
+    {
+     "busqueda": "solar system orbits diagram 17th century",
+     "texto": "Cuanto más lejos, más lento"
+    }
+   ]
+  },
+  {
+   "titulo": "Frente a los instrumentos",
+   "texto": "En septiembre de 1621, el tribunal decidió un último paso. No la torturarían, pero la llevarían ante el verdugo para que viera los instrumentos de tortura y le explicarían, uno por uno, para qué servían. Era una forma de quebrar a los acusados por el miedo. Muchos confesaban ahí mismo cualquier cosa. Katharina tenía setenta y cuatro años. Según las actas del proceso, respondió que podían hacer con ella lo que quisieran, que aunque le arrancaran las venas una por una, no tenía nada que confesar. Y se puso a rezar el Padrenuestro. No confesó. En octubre de 1621, después de catorce meses encadenada, fue liberada. Su hijo había ganado. Pero no pudo volver tranquila a su pueblo, donde algunos todavía querían verla muerta. Murió en abril de 1622, seis meses después de salir libre. Piénsalo. En aquellos años, miles de mujeres como Katharina, viudas, pobres, con mal carácter o con fama de curanderas, pasaron por procesos así. La mayoría no tenía a nadie que leyera las acusaciones una por una ni que escribiera su defensa. Katharina tuvo a un hijo que había aprendido a desconfiar de cualquier conclusión que no estuviera respaldada por los datos. Ese hijo no cambió el mundo de los juicios por brujería. Pero salvó a su madre.",
+   "gancho": "Kepler había salvado a su madre de la hoguera. Pero su propia iglesia le tenía reservada otra herida.",
+   "escenas": [
+    {
+     "busqueda": "torture instruments engraving 17th century",
+     "texto": "Los instrumentos"
+    },
+    {
+     "busqueda": "old woman praying engraving",
+     "texto": "Rezó el Padrenuestro"
+    },
+    {
+     "busqueda": "17th century village engraving Germany",
+     "texto": "La vuelta al pueblo"
+    }
+   ]
+  },
+  {
+   "titulo": "Excluido de su propia iglesia",
+   "texto": "Kepler había perdido su casa en Graz por negarse a dejar de ser luterano. Y sin embargo, en Linz, el pastor de su propia iglesia le negó la comunión. ¿El motivo? Kepler no aceptaba firmar un documento que todos los luteranos debían aceptar, porque tenía dudas sinceras sobre un punto de la doctrina. No quería mentir sobre lo que creía. Los católicos lo habían echado por ser protestante. Los protestantes lo apartaron por pensar demasiado. Y aun así, nunca dejó de creer. Se le atribuye una frase que resume su vida entera: Dios mío, estoy pensando tus pensamientos después de ti. Para Kepler, cada ley que descubría no era un golpe contra la fe. Era una página más del libro que Dios había escrito con números. La geometría, decía, existía antes de la creación, y era eterna como la mente de Dios. Kepler tampoco era un hombre sin contradicciones. Para ganarse la vida hacía horóscopos para nobles y emperadores, aunque desconfiaba de casi todo lo que la astrología prometía. Se le atribuye una frase sobre eso: que la astrología es la hija tonta de la astronomía, pero que la madre sabia no podría vivir sin ella. Era su manera de decir que de las predicciones salía el pan, y del cielo verdadero salía la verdad.",
+   "gancho": "Pero la gran guerra ya había empezado, y no iba a dejarle terminar en paz su última obra.",
+   "escenas": [
+    {
+     "busqueda": "Lutheran church interior 17th century engraving",
+     "texto": "Su propia iglesia"
+    },
+    {
+     "busqueda": "Johannes Kepler portrait 1620",
+     "texto": "Kepler"
+    },
+    {
+     "busqueda": "God as geometer medieval manuscript",
+     "texto": "Dios geómetra"
+    }
+   ]
+  },
+  {
+   "titulo": "Las tablas y la guerra",
+   "texto": "Desde 1618 Europa ardía en la que después se llamaría la Guerra de los Treinta Años. Kepler trabajaba en su obra más útil: las Tablas Rudolfinas, con las que cualquier astrónomo podría calcular dónde estaría cada planeta en cualquier fecha. En 1626, en Linz, la ciudad fue sitiada durante un levantamiento de campesinos, y el taller donde imprimía su obra se quemó. Kepler tuvo que irse otra vez. Terminó de imprimir las tablas en Ulm, en 1627. Con ellas predijo que Mercurio pasaría por delante del Sol en noviembre de 1631. Y así fue: el astrónomo francés Pierre Gassendi lo observó desde París, exactamente como Kepler había anunciado. Pero Kepler no llegó a verlo. Para entonces llevaba un año muerto. Sin el emperador que lo protegía y con el sueldo siempre atrasado, en 1628 Kepler aceptó trabajar para Wallenstein, el general más poderoso del ejército imperial, que lo instaló en Sagan, en Silesia. Wallenstein quería horóscopos. Kepler quería tiempo y una imprenta para seguir trabajando. Pero el dinero prometido tampoco llegó.",
+   "gancho": "Su último viaje empezó por una deuda.",
+   "escenas": [
+    {
+     "busqueda": "Tabulae Rudolphinae frontispiece 1627",
+     "texto": "Las Tablas Rudolfinas"
+    },
+    {
+     "busqueda": "Thirty Years War Callot Miseries of War",
+     "texto": "La Guerra de los Treinta Años"
+    },
+    {
+     "busqueda": "Ulm Merian engraving",
+     "texto": "Ulm, 1627"
+    },
+    {
+     "busqueda": "Gassendi transit of Mercury 1631",
+     "texto": "Mercurio frente al Sol"
+    }
+   ]
+  },
+  {
+   "titulo": "Las sombras de la tierra",
+   "texto": "En el otoño de 1630, Kepler salió a caballo hacia Ratisbona, donde estaba reunida la corte imperial. Iba a reclamar los sueldos que le debían desde hacía años. Necesitaba ese dinero para su familia. Llegó enfermo, con fiebre, y murió el 15 de noviembre. Lo enterraron en un cementerio de la ciudad. Pocos años después, la guerra arrasó ese lugar, y nadie volvió a saber dónde estaban sus restos. Pero quedaron las palabras que él mismo había preparado para su tumba. Decían: medí los cielos, ahora mido las sombras de la tierra. Mi mente era del cielo, la sombra de mi cuerpo yace aquí. ¿Te acuerdas de la pregunta del principio? Qué escribe un hombre que midió el cielo cuando sabe que va a desaparecer bajo la tierra. Kepler respondió con calma. Su cuerpo era sombra. Su mente pertenecía al cielo que había pasado la vida entendiendo. Un niño casi ciego que vio un cometa de la mano de su madre. Un hombre que, años después, soltó todo para ir a sacarla de la celda. Para Kepler, buscar las leyes del cielo y buscar a Dios nunca fueron dos caminos. Era el mismo, y lo recorrió hasta el final. Si esta historia te dejó pensando, quédate: en este canal contamos lo que los genios vivieron lejos de los libros.",
+   "gancho": "",
+   "escenas": [
+    {
+     "busqueda": "Regensburg Merian engraving",
+     "texto": "Ratisbona, noviembre de 1630"
+    },
+    {
+     "busqueda": "Kepler monument Regensburg",
+     "texto": "Su tumba perdida"
+    },
+    {
+     "busqueda": "Johannes Kepler portrait",
+     "texto": "Medí los cielos"
+    },
+    {
+     "busqueda": "starry night engraving 17th century",
+     "texto": "Ahora mido las sombras de la tierra"
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "gancho": "Su madre fue acusada de bruja",
+   "capitulo": 6,
+   "cierre": "La historia completa está en el video del canal.",
+   "texto": "Johannes Kepler descubrió cómo se mueven los planetas. Y mientras lo hacía, su madre fue acusada de bruja. Se llamaba Katharina, era viuda, curaba con hierbas y se peleaba con medio pueblo. En 1615 una vecina dijo que la había envenenado. Después llegaron más voces: un niño enfermo, animales muertos. En 1620 la arrestaron y la tuvieron encadenada catorce meses. Kepler, el matemático del emperador, dejó todo, estudió leyes y escribió su defensa punto por punto. Quería demostrar que el miedo no es una prueba."
+  },
+  {
+   "gancho": "La Tierra canta miseria y hambre",
+   "capitulo": 9,
+   "cierre": "La historia completa está en el video del canal.",
+   "texto": "Johannes Kepler creía que cada planeta canta una melodía mientras gira alrededor del Sol. Una música que nadie oye, pero que se puede calcular. En 1619 escribió las notas de cada uno. ¿Y la Tierra? Según Kepler, la Tierra canta mi, fa, mi. Y explicó por qué: mi de miseria, fa de fames, que en latín es hambre. Lo escribió mientras su propia madre estaba acusada de bruja y Europa empezaba la guerra más larga de su siglo. En ese mismo libro dejó una de las leyes que todavía se usan para calcular órbitas."
+  },
+  {
+   "gancho": "Le mostraron los instrumentos de tortura",
+   "capitulo": 10,
+   "cierre": "La historia completa está en el video del canal.",
+   "texto": "Septiembre de 1621. Una anciana de setenta y cuatro años es llevada frente al verdugo. No la van a torturar todavía. Solo le van a mostrar los instrumentos, uno por uno, y explicarle para qué sirven. Muchos confesaban ahí mismo. Ella no. Según las actas, dijo que aunque le arrancaran las venas una por una, no tenía nada que confesar. Y rezó el Padrenuestro. Era Katharina, la madre de Johannes Kepler, el hombre que descubrió las leyes de los planetas. Su hijo llevaba un año defendiéndola."
+  },
+  {
+   "gancho": "Escribió su epitafio y su tumba desapareció",
+   "capitulo": 13,
+   "cierre": "La historia completa está en el video del canal.",
+   "texto": "En 1630 Johannes Kepler murió en Ratisbona, enfermo, mientras intentaba cobrar años de sueldo que le debían. Pocos años después, la guerra arrasó el cementerio y nadie volvió a encontrar su tumba. Pero quedaron las palabras que él mismo había escrito para ella: medí los cielos, ahora mido las sombras de la tierra. Mi mente era del cielo, la sombra de mi cuerpo yace aquí. Lo escribió el hombre que descubrió cómo se mueven los planetas, y que antes había salvado a su madre de un juicio por brujería."
+  }
+ ]
+}
