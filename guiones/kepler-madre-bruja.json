@@ -68,7 +68,7 @@
  ],
  "miniatura": {
   "persona": "Johannes Kepler",
-  "busca": "Johannes Kepler 1610",
+  "busca": "Johannes Kepler 1620",
   "versiones": [
    [
     "SALVÓ A SU MADRE",
@@ -128,7 +128,7 @@
    {
     "dice": "Y su hijo es el hombre que descubrió las tres leyes que gobiernan el movimiento de los planetas,",
     "ver": "real",
-    "busca": "Johannes Kepler 1610 portrait",
+    "busca": "Johannes Kepler 1620",
     "como": "copia"
    },
    {
@@ -141,7 +141,7 @@
     "dice": "Se llama Johannes Kepler.",
     "ver": "frase",
     "texto": "SE LLAMA JOHANNES KEPLER",
-    "busca": "Johannes Kepler 1627 portrait"
+    "busca": "Kepler 1627 portrait"
    },
    {
     "dice": "Para defenderla, dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes.",
@@ -224,7 +224,7 @@
      "dice": "Piénsalo: el hombre que iba a descifrar el cielo apenas podía ver bien las estrellas.",
      "ver": "frase",
      "texto": "APENAS PODÍA VER LAS ESTRELLAS",
-     "busca": "Johannes Kepler 1610 portrait"
+     "busca": "Johannes Kepler 1620"
     },
     {
      "dice": "Su familia no ayudaba.",
@@ -472,7 +472,7 @@
     {
      "dice": "Kepler no había dejado de ser un hombre de fe.",
      "ver": "real",
-     "busca": "Johannes Kepler portrait 1620",
+     "busca": "Johannes Kepler 1620",
      "como": "copia"
     },
     {
@@ -679,7 +679,7 @@
     {
      "dice": "Lo publicó en 1609 en su Astronomía nueva.",
      "ver": "real",
-     "busca": "Astronomia nova title page 1609",
+     "busca": "Astronomia nova 1609",
      "como": "copia",
      "rotulo": "1609 · Astronomía nueva"
     },
@@ -903,7 +903,7 @@
     {
      "dice": "Kepler, el matemático del emperador, recibió la noticia lejos, en Linz.",
      "ver": "real",
-     "busca": "Johannes Kepler 1620 portrait",
+     "busca": "Johannes Kepler 1620",
      "como": "copia",
      "rotulo": "Linz"
     },
@@ -1045,7 +1045,7 @@
      "dice": "No lo hizo.",
      "ver": "frase",
      "texto": "NO LO HIZO",
-     "busca": "Johannes Kepler 1627 portrait"
+     "busca": "Kepler 1627 portrait"
     },
     {
      "dice": "Dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes para defenderla.",
@@ -1074,7 +1074,7 @@
      "dice": "El hombre que había demostrado que el cielo obedece leyes intentaba demostrar, ahora, que la tierra también.",
      "ver": "frase",
      "texto": "EL CIELO OBEDECE LEYES. LA TIERRA TAMBIÉN",
-     "busca": "Astronomia nova title page 1609"
+     "busca": "Astronomia nova 1609"
     },
     {
      "dice": "Que un niño enfermo es un niño enfermo.",
@@ -1296,7 +1296,7 @@
      "dice": "Su hijo había ganado.",
      "ver": "frase",
      "texto": "SU HIJO HABÍA GANADO",
-     "busca": "Johannes Kepler 1627 portrait"
+     "busca": "Kepler 1627 portrait"
     },
     {
      "dice": "Pero no pudo volver tranquila a su pueblo, donde algunos todavía querían verla muerta.",
@@ -1339,7 +1339,7 @@
      "dice": "Pero salvó a su madre.",
      "ver": "frase",
      "texto": "PERO SALVÓ A SU MADRE",
-     "busca": "Johannes Kepler 1610 portrait"
+     "busca": "Johannes Kepler 1620"
     }
    ],
    "gancho": {
@@ -1378,7 +1378,7 @@
      "dice": "Los católicos lo habían echado por ser protestante. Los protestantes lo apartaron por pensar demasiado.",
      "ver": "frase",
      "texto": "APARTADO POR PENSAR DEMASIADO",
-     "busca": "Johannes Kepler portrait 1620"
+     "busca": "Johannes Kepler 1620"
     },
     {
      "dice": "Y aun así, nunca dejó de creer.",
@@ -1411,7 +1411,7 @@
     {
      "dice": "Kepler tampoco era un hombre sin contradicciones.",
      "ver": "real",
-     "busca": "Johannes Kepler 1627 portrait",
+     "busca": "Kepler 1627 portrait",
      "como": "copia"
     },
     {
@@ -1616,7 +1616,7 @@
     {
      "dice": "Si esta historia te dejó pensando, quédate: en este canal contamos lo que los genios vivieron lejos de los libros.",
      "ver": "real",
-     "busca": "Johannes Kepler 1610 portrait",
+     "busca": "Johannes Kepler 1620",
      "como": "copia"
     }
    ]

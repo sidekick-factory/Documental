@@ -3,7 +3,7 @@
  "titulo": "Muestra de 1 minuto: Kepler descifró el cielo mientras su madre esperaba en cadenas un juicio por bruja",
  "miniatura": {
   "persona": "Johannes Kepler",
-  "busca": "Johannes Kepler 1610",
+  "busca": "Johannes Kepler 1620",
   "versiones": [
    [
     "SALVÓ A SU MADRE",
@@ -76,20 +76,19 @@
    {
     "dice": "Se llama Katharina.",
     "ver": "frase",
-    "texto": "SE LLAMA KATHARINA",
-    "busca": "Leonberg Merian"
+    "texto": "SE LLAMA KATHARINA"
    },
    {
     "dice": "Y su hijo es el hombre que descubrió las leyes que mueven a los planetas.",
     "ver": "real",
-    "busca": "Johannes Kepler 1610 portrait",
+    "busca": "Johannes Kepler 1620",
     "como": "copia"
    },
    {
     "dice": "Se llama Johannes Kepler.",
     "ver": "frase",
     "texto": "SE LLAMA JOHANNES KEPLER",
-    "busca": "Johannes Kepler 1627 portrait"
+    "busca": "Kepler 1627 portrait"
    },
    {
     "dice": "Para salvarla, dejó sus libros y viajó a defenderla.",
@@ -99,9 +98,8 @@
    },
    {
     "dice": "Y escribió su defensa punto por punto.",
-    "ver": "real",
-    "busca": "Astronomia nova title page 1609",
-    "como": "copia"
+    "ver": "escena",
+    "pide": "a long handwritten legal defense document with numbered points on a wooden desk, a quill resting on it, candlelight, 1620"
    },
    {
     "dice": "Frente a los instrumentos de tortura, según las actas, ella respondió que aunque le arrancaran las venas una por una, no tenía nada que confesar.",
