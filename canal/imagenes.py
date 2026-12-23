@@ -68,7 +68,7 @@ def intentos(busqueda: str) -> list[str]:
     return list(dict.fromkeys(out))
 
 
-AJENAS = re.compile(r"^PIA\d|NASA|exoplanet|Kepler[- ]?(space|telescope|mission)|\d{4}-\d\d-\d\d", re.I)   # el telescopio Kepler y fotos actuales
+AJENAS = re.compile(r"^PIA\d|NASA|[Cc]onfused|[Ff]alsely|[Mm]isidentified|exoplanet|Kepler[- ]?(space|telescope|mission)|\d{4}-\d\d-\d\d", re.I)   # el telescopio Kepler y fotos actuales
 
 
 def buscar(busqueda: str, destino: Path, texto_tarjeta: str = "") -> dict:

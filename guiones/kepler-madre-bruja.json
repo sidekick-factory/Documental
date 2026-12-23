@@ -55,7 +55,7 @@
     "texto": "Ratisbona, 1630"
    },
    {
-    "busqueda": "Johannes Kepler 1610",
+    "busqueda": "Johannes Kepler 1627",
     "texto": "Johannes Kepler"
    },
    {
@@ -63,11 +63,11 @@
     "texto": "Las leyes de los planetas"
    },
    {
-    "busqueda": "Hexenverbrennung",
+    "busqueda": "Derenburg 1555",
     "texto": "La acusaban de bruja"
    },
    {
-    "busqueda": "Somnium Kepler",
+    "busqueda": "Hevelius Selenographia",
     "texto": "Un sueño sobre la Luna"
    }
   ]
@@ -79,7 +79,7 @@
    "gancho": "Lo que nadie imaginaba es que ese niño enfermo iba a estudiar para ser pastor.",
    "escenas": [
     {
-     "busqueda": "Weil der Stadt Merian",
+     "busqueda": "Weil der Stadt",
      "texto": "Weil der Stadt"
     },
     {
@@ -87,7 +87,7 @@
      "texto": "El cometa de 1577"
     },
     {
-     "busqueda": "Mondfinsternis",
+     "busqueda": "lunar eclipse 1580",
      "texto": "Un eclipse de Luna"
     }
    ]
@@ -110,7 +110,7 @@
      "texto": "El Sol en el centro"
     },
     {
-     "busqueda": "Graz Merian",
+     "busqueda": "Graz 1635",
      "texto": "Graz, 1594"
     }
    ]
@@ -121,7 +121,7 @@
    "gancho": "Pero en la tierra, las cosas estaban a punto de ponerse peligrosas.",
    "escenas": [
     {
-     "busqueda": "Kepler Platonic solids",
+     "busqueda": "Kepler solar system",
      "texto": "El modelo de los sólidos perfectos"
     },
     {
@@ -148,7 +148,7 @@
      "texto": "Tycho Brahe"
     },
     {
-     "busqueda": "Uraniborg",
+     "busqueda": "Uranienborg",
      "texto": "El observatorio de Tycho"
     },
     {
@@ -209,7 +209,7 @@
      "texto": "Leonberg"
     },
     {
-     "busqueda": "Hexenverbrennung",
+     "busqueda": "Derenburg 1555",
      "texto": "Una acusación de brujería"
     },
     {
@@ -217,7 +217,7 @@
      "texto": "Hierbas y remedios"
     },
     {
-     "busqueda": "Hexen Holzschnitt",
+     "busqueda": "Hexen 1555",
      "texto": "La hoguera"
     }
    ]
@@ -228,15 +228,15 @@
    "gancho": "Mientras tanto, la acusación se convirtió en un proceso. Y el proceso, en una celda.",
    "escenas": [
     {
-     "busqueda": "Somnium Kepler",
+     "busqueda": "Hevelius Selenographia",
      "texto": "Sueño, publicado en 1634"
     },
     {
-     "busqueda": "Sidereus Nuncius",
+     "busqueda": "Galileo moon sketches",
      "texto": "La Luna"
     },
     {
-     "busqueda": "Selenographia Hevelius",
+     "busqueda": "Hevelius moon",
      "texto": "La Tierra vista desde la Luna"
     }
    ]
@@ -247,7 +247,7 @@
    "gancho": "Y lo más asombroso es lo que publicó justo en medio de esa pesadilla.",
    "escenas": [
     {
-     "busqueda": "Kerker Kupferstich",
+     "busqueda": "dungeon engraving",
      "texto": "Güglingen, 1620"
     },
     {
@@ -266,7 +266,7 @@
    "gancho": "Unos meses después, a su madre la llevaron frente al verdugo.",
    "escenas": [
     {
-     "busqueda": "Harmonices Mundi",
+     "busqueda": "Harmonice mundi Kepler",
      "texto": "Las melodías de los planetas"
     },
     {
@@ -274,7 +274,7 @@
      "texto": "La armonía del mundo, 1619"
     },
     {
-     "busqueda": "Harmonia Macrocosmica Cellarius",
+     "busqueda": "Cellarius Harmonia",
      "texto": "Cuanto más lejos, más lento"
     }
    ]
@@ -293,7 +293,7 @@
      "texto": "Rezó el Padrenuestro"
     },
     {
-     "busqueda": "Dorf Merian",
+     "busqueda": "Güglingen",
      "texto": "La vuelta al pueblo"
     }
    ]
@@ -304,7 +304,7 @@
    "gancho": "Pero la gran guerra ya había empezado, y no iba a dejarle terminar en paz su última obra.",
    "escenas": [
     {
-     "busqueda": "Lutherische Kirche Kupferstich",
+     "busqueda": "Linz Landhaus",
      "texto": "Su propia iglesia"
     },
     {
@@ -331,7 +331,7 @@
      "texto": "La Guerra de los Treinta Años"
     },
     {
-     "busqueda": "Ulm Merian",
+     "busqueda": "Ulm 1643",
      "texto": "Ulm, 1627"
     },
     {
@@ -358,7 +358,7 @@
      "texto": "Medí los cielos"
     },
     {
-     "busqueda": "Harmonia Macrocosmica",
+     "busqueda": "Cellarius Harmonia Macrocosmica",
      "texto": "Ahora mido las sombras de la tierra"
     }
    ]
