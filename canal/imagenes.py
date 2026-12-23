@@ -15,7 +15,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 API = "https://commons.wikimedia.org/w/api.php"
-AGENTE = {"User-Agent": "fabrica-documental/1.0 (bot de videos educativos)"}
+AGENTE = {"User-Agent": "fabrica-documental/1.1 (https://github.com/sidekick-factory/documental; videos educativos)"}
 LIBRES = re.compile(r"public domain|^pd\b|cc0", re.I)   # solo dominio público y CC0: sin condiciones para un video
 FUENTE = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 
@@ -62,22 +62,31 @@ def buscar(busqueda: str, destino: Path, texto_tarjeta: str = "") -> dict:
     if os.environ.get("IMAGENES") == "prueba" or not busqueda:
         return tarjeta(texto_tarjeta or busqueda, destino)
     import requests
+    import sys
     try:
         r = requests.get(API, headers=AGENTE, timeout=30, params={
             "action": "query", "format": "json", "generator": "search", "gsrsearch": busqueda + " filetype:bitmap",
             "gsrnamespace": 6, "gsrlimit": 12, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 2200})
         paginas = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
-    except Exception:
+    except Exception as e:
+        print(f"[imagenes] «{busqueda}»: la búsqueda falló ({type(e).__name__} {getattr(locals().get('r'), 'status_code', '')})", file=sys.stderr)
         paginas = []
+    motivos = []
     for p in paginas:
         ii = (p.get("imageinfo") or [{}])[0]
         meta = ii.get("extmetadata") or {}
-        if not es_libre(meta) or ii.get("width", 0) < 800:
+        if not es_libre(meta):
+            motivos.append("licencia " + (meta.get("LicenseShortName") or {}).get("value", "?")[:20])
+            continue
+        if ii.get("width", 0) < 800:
+            motivos.append("chica")
             continue
         try:
-            datos = requests.get(ii.get("thumburl") or ii["url"], headers=AGENTE, timeout=60).content
-            img = Image.open(io.BytesIO(datos)).convert("RGB")
-        except Exception:
+            rr = requests.get(ii.get("thumburl") or ii["url"], headers=AGENTE, timeout=60)
+            rr.raise_for_status()
+            img = Image.open(io.BytesIO(rr.content)).convert("RGB")
+        except Exception as e:
+            motivos.append(f"bajada {type(e).__name__} {getattr(locals().get('rr'), 'status_code', '')}")
             continue
         img.thumbnail((2400, 2400))
         destino.parent.mkdir(parents=True, exist_ok=True)
@@ -86,6 +95,7 @@ def buscar(busqueda: str, destino: Path, texto_tarjeta: str = "") -> dict:
                 "autor": limpiar((meta.get("Artist") or {}).get("value")),
                 "licencia": (meta.get("LicenseShortName") or {}).get("value", "Dominio público"),
                 "url": ii.get("descriptionurl", "")}
+    print(f"[imagenes] «{busqueda}»: {len(paginas)} resultados, ninguno sirvió: {', '.join(motivos[:6]) or 'sin resultados'}", file=sys.stderr)
     return tarjeta(texto_tarjeta or busqueda, destino)
 
 

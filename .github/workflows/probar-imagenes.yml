@@ -1,0 +1,15 @@
+# Prueba rápida: busca las imágenes de un guion y dice cuántas salen reales. No arma video ni publica nada.
+name: Probar imágenes
+on:
+  workflow_dispatch:
+    inputs:
+      guion: { description: "Guion en guiones/", required: true }
+permissions: { contents: read }
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow requests
+      - run: python canal/probar_imagenes.py "${{ inputs.guion }}"
