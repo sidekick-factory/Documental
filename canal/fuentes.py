@@ -1,0 +1,149 @@
+"""Las otras fuentes de imágenes, además de Wikimedia (imagenes.py). Todas gratis:
+
+    stock(busqueda, carpeta, cuantas, evitar)  fotos libres de Pexels (y de Pixabay si hay clave): velas, plumas,
+                                               cielos, manos, libros… lo genérico que no tiene foto histórica.
+    ia(pedido, destino, estilo)                una escena recreada con IA (FLUX.1 schnell en Cloudflare Workers AI),
+                                               solo para lo que no tiene ninguna imagen real. Cupo gratis por día.
+
+Las claves las pone Stephano como secretos del repositorio (nunca en el código):
+    PEXELS_API_KEY, PIXABAY_API_KEY (opcional), CF_ACCOUNT_ID, CF_API_TOKEN
+Sin clave, cada fuente devuelve [] / None y la escena usa la siguiente opción. IA_MAX limita las escenas con IA de una
+producción (el cupo gratis de Cloudflare alcanza para unas 170 por día).
+"""
+from __future__ import annotations
+
+import base64
+import hashlib
+import io
+import os
+import re
+import sys
+import time
+from pathlib import Path
+
+from PIL import Image, ImageFilter
+
+AGENTE = {"User-Agent": "fabrica-documental/2.0 (https://github.com/sidekick-factory/documental; videos educativos)"}
+MODELO_IA = "@cf/black-forest-labs/flux-1-schnell"
+ESTILO_IA = ("sepia-toned vintage photograph, cinematic, dramatic natural light, film grain, realistic, historically "
+             "accurate clothing and setting, no text, no letters, no watermark, wide shot with the subject in the middle band")
+_ia = {"hechas": 0, "apagada": False, "motivo": ""}
+
+
+def _hash(s: str) -> str:
+    return hashlib.sha1(s.encode()).hexdigest()[:12]
+
+
+def _guardar(datos: bytes, destino: Path, lado=2800) -> Path:
+    img = Image.open(io.BytesIO(datos)).convert("RGB")
+    img.thumbnail((lado, lado))
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    img.save(destino, quality=93)
+    return destino
+
+
+# ------------------------------------------------------------------ fotos libres
+def _pexels(q: str, n: int) -> list[dict]:
+    import requests
+    r = requests.get("https://api.pexels.com/v1/search", timeout=30, headers={**AGENTE, "Authorization": os.environ["PEXELS_API_KEY"]},
+                     params={"query": q, "per_page": max(n * 3, 8), "orientation": "landscape"})
+    r.raise_for_status()
+    out = []
+    for f in r.json().get("photos", []):
+        if f.get("width", 0) < 1600:
+            continue
+        out.append({"bajar": f["src"]["original"] + "?auto=compress&cs=tinysrgb&w=2600",
+                    "titulo": f"Foto de {f.get('photographer', 'autor')} en Pexels", "autor": f.get("photographer", ""),
+                    "licencia": "Licencia de Pexels", "url": f.get("url", ""), "banco": "Pexels"})
+    return out
+
+
+def _pixabay(q: str, n: int) -> list[dict]:
+    import requests
+    r = requests.get("https://pixabay.com/api/", timeout=30, headers=AGENTE,
+                     params={"key": os.environ["PIXABAY_API_KEY"], "q": q[:100], "image_type": "photo", "orientation": "horizontal",
+                             "min_width": 1600, "safesearch": "true", "per_page": max(n * 3, 8)})
+    r.raise_for_status()
+    return [{"bajar": h.get("largeImageURL"), "titulo": f"Imagen de {h.get('user', 'autor')} en Pixabay", "autor": h.get("user", ""),
+             "licencia": "Licencia de Pixabay", "url": h.get("pageURL", ""), "banco": "Pixabay"} for h in r.json().get("hits", [])]
+
+
+def stock(busqueda: str, carpeta: Path, cuantas: int = 1, evitar: set | None = None) -> list[dict]:
+    """Hasta `cuantas` fotos libres para una búsqueda en inglés. [] si no hay clave o no hay resultados."""
+    if not busqueda or os.environ.get("IMAGENES") == "prueba":
+        return []
+    import requests
+    evitar = evitar if evitar is not None else set()
+    candidatas = []
+    for clave, f in (("PEXELS_API_KEY", _pexels), ("PIXABAY_API_KEY", _pixabay)):
+        if not os.environ.get(clave) or len(candidatas) >= cuantas:
+            continue
+        try:
+            candidatas += [c for c in f(busqueda, cuantas) if c["url"] not in evitar]
+        except Exception as e:
+            print(f"[stock] «{busqueda}»: {f.__name__[1:]} falló ({type(e).__name__} {str(e)[:100]})", file=sys.stderr)
+    out = []
+    for c in candidatas:
+        if len(out) >= cuantas:
+            break
+        try:
+            rr = requests.get(c["bajar"], headers=AGENTE, timeout=60)
+            rr.raise_for_status()
+            c["archivo"] = str(_guardar(rr.content, carpeta / f"s-{_hash(c['url'])}.jpg"))
+        except Exception as e:
+            print(f"[stock] no se pudo bajar {c['url']} ({type(e).__name__})", file=sys.stderr)
+            continue
+        evitar.add(c["url"])
+        out.append(c)
+    return out
+
+
+# ------------------------------------------------------------------ escenas recreadas con IA
+def ia_disponible() -> bool:
+    return bool(os.environ.get("CF_ACCOUNT_ID") and os.environ.get("CF_API_TOKEN")) and not _ia["apagada"] \
+        and os.environ.get("IMAGENES") != "prueba" and _ia["hechas"] < int(os.environ.get("IA_MAX", "150"))
+
+
+def encuadrar(img: Image.Image, ar: float = 16 / 9, ancho: int = 1920) -> Image.Image:
+    """La imagen cuadrada de la IA a 16:9: la franja del medio, agrandada con cuidado (pura salvo Pillow)."""
+    w, h = img.size
+    ch = min(h, round(w / ar))
+    y = round((h - ch) * 0.45)
+    franja = img.crop((0, y, w, y + ch))
+    grande = franja.resize((ancho, round(ancho / ar)), Image.LANCZOS)
+    return grande.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+
+
+def ia(pedido: str, destino: Path, estilo: str = "") -> dict | None:
+    """Una escena recreada con IA. None si no hay claves, se acabó el cupo del día o falla (la escena sigue sin IA)."""
+    if not pedido or not ia_disponible():
+        return None
+    import requests
+    url = f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CF_ACCOUNT_ID']}/ai/run/{MODELO_IA}"
+    texto = f"{pedido}. {estilo or ''} {ESTILO_IA}".strip()[:2000]
+    for vez in range(3):
+        try:
+            r = requests.post(url, timeout=120, headers={"Authorization": f"Bearer {os.environ['CF_API_TOKEN']}"},
+                              json={"prompt": texto, "steps": 4, "seed": int(_hash(pedido)[:6], 16)})
+            if r.status_code in (401, 403):
+                _ia.update(apagada=True, motivo="la clave de Cloudflare no sirve o no tiene permiso de Workers AI")
+            elif r.status_code == 429 or (r.status_code >= 400 and re.search(r"neuron|daily|quota|limit", r.text, re.I)):
+                _ia.update(apagada=True, motivo="se terminó el cupo gratis del día de Cloudflare")
+            if _ia["apagada"]:
+                print(f"[ia] apagada: {_ia['motivo']} ({r.status_code})", file=sys.stderr)
+                return None
+            r.raise_for_status()
+            img = Image.open(io.BytesIO(base64.b64decode(r.json()["result"]["image"]))).convert("RGB")
+            destino.parent.mkdir(parents=True, exist_ok=True)
+            encuadrar(img).save(destino, quality=93)
+            _ia["hechas"] += 1
+            return {"archivo": str(destino), "titulo": "Escena recreada con IA", "autor": "FLUX.1 schnell (Cloudflare Workers AI)",
+                    "licencia": "Apache-2.0", "url": "", "ia": True}
+        except Exception as e:
+            print(f"[ia] «{pedido[:60]}»: falló ({type(e).__name__} {str(e)[:120]}), intento {vez + 1}", file=sys.stderr)
+            time.sleep(4 * (vez + 1))
+    return None
+
+
+def estado_ia() -> dict:
+    return dict(_ia)

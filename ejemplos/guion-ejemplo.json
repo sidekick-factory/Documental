@@ -7,11 +7,17 @@
   "EJEMPLO: Lo que el inventor no contó"
  ],
  "miniatura": {
-  "palabras": [
-   "LA CARTA",
-   "OCULTA"
-  ],
-  "persona": ""
+  "persona": "",
+  "versiones": [
+   [
+    "LA CARTA",
+    "OCULTA"
+   ],
+   [
+    "OTRA",
+    "VERSIÓN"
+   ]
+  ]
  },
  "frase_canal": "Cada semana, lo que los grandes genios escribieron en secreto",
  "resumen": "Guion de ejemplo para probar la fábrica. No es una historia real.",
@@ -33,170 +39,262 @@
   }
  ],
  "apertura": {
-  "texto": "Viena, 1938. EJEMPLO de apertura: un inventor imaginario guarda una carta que nadie leyó durante cincuenta años. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.. Pero hay algo todavía más extraño. ¿Qué harías tú si supieras lo que él sabía? Hoy vas a conocer su historia, y al final quizá entiendas por qué la escondió.",
-  "escenas": [
+  "tomas": [
    {
-    "busqueda": "",
-    "texto": "Viena, 1938"
+    "dice": "Viena, 1938.",
+    "ver": "real",
+    "busca": "old map"
    },
    {
-    "busqueda": "",
-    "texto": "Una carta guardada"
+    "dice": "EJEMPLO de apertura: un inventor imaginario guarda una carta que nadie leyó durante cincuenta años.",
+    "ver": "cita",
+    "texto": "Una *cita de ejemplo* con fuente.",
+    "autor": "Autor de ejemplo, 1900"
    },
    {
-    "busqueda": "",
-    "texto": "¿Qué harías tú?"
+    "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.",
+    "ver": "escena",
+    "pide": "a scholar writing by candlelight at night",
+    "busca": "old book pages"
+   },
+   {
+    "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.",
+    "ver": "real",
+    "busca": "old map"
+   },
+   {
+    "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.",
+    "ver": "stock",
+    "busca": "candle flame dark"
+   },
+   {
+    "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.",
+    "ver": "escena",
+    "pide": "a scholar writing by candlelight at night",
+    "busca": "old book pages"
+   },
+   {
+    "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.",
+    "ver": "real",
+    "busca": "old map"
+   },
+   {
+    "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada..",
+    "ver": "stock",
+    "busca": "candle flame dark"
+   },
+   {
+    "dice": "Pero hay algo todavía más extraño.",
+    "ver": "escena",
+    "pide": "a scholar writing by candlelight at night",
+    "busca": "old book pages"
+   },
+   {
+    "dice": "¿Qué harías tú si supieras lo que él sabía?",
+    "ver": "real",
+    "busca": "old map"
+   },
+   {
+    "dice": "Hoy vas a conocer su historia, y al final quizá entiendas por qué la escondió.",
+    "ver": "stock",
+    "busca": "candle flame dark"
    }
   ]
  },
  "capitulos": [
   {
    "titulo": "Capítulo de ejemplo 1",
-   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
-   "gancho": "Pero eso no fue lo peor.",
-   "escenas": [
+   "gancho": {
+    "dice": "Pero eso no fue lo peor.",
+    "ver": "frase",
+    "texto": "Una frase clave"
+   },
+   "tomas": [
     {
-     "busqueda": "",
-     "texto": "Escena 1.1"
+     "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.",
+     "ver": "real",
+     "busca": "old map"
     },
     {
-     "busqueda": "",
-     "texto": "Escena 1.2"
+     "dice": "Esta es.",
+     "ver": "stock",
+     "busca": "candle flame dark"
     }
    ]
   },
   {
    "titulo": "Capítulo de ejemplo 2",
-   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
-   "gancho": "Pero eso no fue lo peor.",
-   "escenas": [
+   "gancho": {
+    "dice": "Pero eso no fue lo peor.",
+    "ver": "frase",
+    "texto": "Una frase clave"
+   },
+   "tomas": [
     {
-     "busqueda": "",
-     "texto": "Escena 2.1"
+     "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.",
+     "ver": "real",
+     "busca": "old map"
     },
     {
-     "busqueda": "",
-     "texto": "Escena 2.2"
+     "dice": "Esta es.",
+     "ver": "stock",
+     "busca": "candle flame dark"
     }
    ]
   },
   {
    "titulo": "Capítulo de ejemplo 3",
-   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
-   "gancho": "Pero eso no fue lo peor.",
-   "escenas": [
+   "gancho": {
+    "dice": "Pero eso no fue lo peor.",
+    "ver": "frase",
+    "texto": "Una frase clave"
+   },
+   "tomas": [
     {
-     "busqueda": "",
-     "texto": "Escena 3.1"
+     "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.",
+     "ver": "real",
+     "busca": "old map"
     },
     {
-     "busqueda": "",
-     "texto": "Escena 3.2"
+     "dice": "Esta es.",
+     "ver": "stock",
+     "busca": "candle flame dark"
     }
    ]
   },
   {
    "titulo": "Capítulo de ejemplo 4",
-   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
-   "gancho": "Pero eso no fue lo peor.",
-   "escenas": [
+   "gancho": {
+    "dice": "Pero eso no fue lo peor.",
+    "ver": "frase",
+    "texto": "Una frase clave"
+   },
+   "tomas": [
     {
-     "busqueda": "",
-     "texto": "Escena 4.1"
+     "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.",
+     "ver": "real",
+     "busca": "old map"
     },
     {
-     "busqueda": "",
-     "texto": "Escena 4.2"
+     "dice": "Esta es.",
+     "ver": "stock",
+     "busca": "candle flame dark"
     }
    ]
   },
   {
    "titulo": "Capítulo de ejemplo 5",
-   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
-   "gancho": "Pero eso no fue lo peor.",
-   "escenas": [
+   "gancho": {
+    "dice": "Pero eso no fue lo peor.",
+    "ver": "frase",
+    "texto": "Una frase clave"
+   },
+   "tomas": [
     {
-     "busqueda": "",
-     "texto": "Escena 5.1"
+     "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.",
+     "ver": "real",
+     "busca": "old map"
     },
     {
-     "busqueda": "",
-     "texto": "Escena 5.2"
+     "dice": "Esta es.",
+     "ver": "stock",
+     "busca": "candle flame dark"
     }
    ]
   },
   {
    "titulo": "Capítulo de ejemplo 6",
-   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
-   "gancho": "Pero eso no fue lo peor.",
-   "escenas": [
+   "gancho": {
+    "dice": "Pero eso no fue lo peor.",
+    "ver": "frase",
+    "texto": "Una frase clave"
+   },
+   "tomas": [
     {
-     "busqueda": "",
-     "texto": "Escena 6.1"
+     "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.",
+     "ver": "real",
+     "busca": "old map"
     },
     {
-     "busqueda": "",
-     "texto": "Escena 6.2"
+     "dice": "Esta es.",
+     "ver": "stock",
+     "busca": "candle flame dark"
     }
    ]
   },
   {
    "titulo": "Capítulo de ejemplo 7",
-   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
-   "gancho": "Pero eso no fue lo peor.",
-   "escenas": [
+   "gancho": {
+    "dice": "Pero eso no fue lo peor.",
+    "ver": "frase",
+    "texto": "Una frase clave"
+   },
+   "tomas": [
     {
-     "busqueda": "",
-     "texto": "Escena 7.1"
+     "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.",
+     "ver": "real",
+     "busca": "old map"
     },
     {
-     "busqueda": "",
-     "texto": "Escena 7.2"
+     "dice": "Esta es.",
+     "ver": "stock",
+     "busca": "candle flame dark"
     }
    ]
   },
   {
    "titulo": "Capítulo de ejemplo 8",
-   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
-   "gancho": "Pero eso no fue lo peor.",
-   "escenas": [
+   "gancho": {
+    "dice": "Pero eso no fue lo peor.",
+    "ver": "frase",
+    "texto": "Una frase clave"
+   },
+   "tomas": [
     {
-     "busqueda": "",
-     "texto": "Escena 8.1"
+     "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.",
+     "ver": "real",
+     "busca": "old map"
     },
     {
-     "busqueda": "",
-     "texto": "Escena 8.2"
+     "dice": "Esta es.",
+     "ver": "stock",
+     "busca": "candle flame dark"
     }
    ]
   },
   {
    "titulo": "Capítulo de ejemplo 9",
-   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
-   "gancho": "Pero eso no fue lo peor.",
-   "escenas": [
+   "gancho": {
+    "dice": "Pero eso no fue lo peor.",
+    "ver": "frase",
+    "texto": "Una frase clave"
+   },
+   "tomas": [
     {
-     "busqueda": "",
-     "texto": "Escena 9.1"
+     "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.",
+     "ver": "real",
+     "busca": "old map"
     },
     {
-     "busqueda": "",
-     "texto": "Escena 9.2"
+     "dice": "Esta es.",
+     "ver": "stock",
+     "busca": "candle flame dark"
     }
    ]
   },
   {
    "titulo": "Capítulo de ejemplo 10",
-   "texto": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada. Esta es.",
    "gancho": "",
-   "escenas": [
+   "tomas": [
     {
-     "busqueda": "",
-     "texto": "Escena 10.1"
+     "dice": "Esta es una frase de ejemplo para probar la cadena de la fábrica sin usar la red ni gastar nada.",
+     "ver": "real",
+     "busca": "old map"
     },
     {
-     "busqueda": "",
-     "texto": "Escena 10.2"
+     "dice": "Esta es.",
+     "ver": "stock",
+     "busca": "candle flame dark"
     }
    ]
   }
@@ -220,5 +318,6 @@
    "capitulo": 9,
    "cierre": "La historia completa está en el video del canal."
   }
- ]
+ ],
+ "epoca": "early 20th century Europe"
 }

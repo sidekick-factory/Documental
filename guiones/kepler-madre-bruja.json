@@ -6,13 +6,6 @@
   "El genio que midió los planetas tuvo que salvar a su madre de la hoguera",
   "Kepler escribió un sueño sobre la Luna… y lo usaron contra su madre"
  ],
- "miniatura": {
-  "palabras": [
-   "SU MADRE",
-   "¿BRUJA?"
-  ],
-  "persona": "Johannes Kepler"
- },
  "frase_canal": "Las historias que los grandes genios vivieron lejos de los libros",
  "resumen": "Johannes Kepler descubrió las leyes que mueven a los planetas. Al mismo tiempo, su madre Katharina, una viuda que vendía hierbas, fue acusada de brujería, encerrada en cadenas durante catorce meses y llevada ante los instrumentos de tortura. Kepler dejó todo para defenderla. Esta es la historia de un hombre que buscaba a Dios en las matemáticas del cielo mientras el mundo a su alrededor se hundía en el miedo.",
  "fuentes": [
@@ -47,328 +40,6 @@
    "anio": 1959
   }
  ],
- "apertura": {
-  "texto": "Güglingen, en el sur de Alemania, septiembre de 1621. Una viuda de setenta y cuatro años lleva más de un año encerrada y encadenada. Hoy la llevan ante el verdugo. Le muestran los instrumentos de tortura, uno por uno, y le explican para qué sirve cada uno. La acusan de bruja. Y en esos años, en el sur de Alemania, muchas mujeres acusadas como ella terminaron en la hoguera. Se llama Katharina. Y su hijo es el hombre que descubrió las tres leyes que gobiernan el movimiento de los planetas, las mismas que, cuatro siglos después, todavía se usan para calcular órbitas. Se llama Johannes Kepler. Para defenderla, dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes. Pero hay algo que vuelve esta historia todavía más extraña. Un manuscrito que circulaba de mano en mano, una historia sobre un viaje a la Luna, lo había escrito él. Años después, el propio Kepler sospechó que aquel sueño había alimentado los rumores contra su madre. ¿Qué respondió Katharina frente al verdugo? ¿Y qué palabras quiso Kepler sobre su propia tumba, una tumba que la guerra iba a borrar? Hoy vas a conocer la historia de Kepler y de su madre. Y al final quizá entiendas por qué, para él, buscar las leyes del cielo y buscar a Dios eran exactamente lo mismo.",
-  "escenas": [
-   {
-    "busqueda": "Folterinstrumente",
-    "texto": "Frente al verdugo",
-    "rotulo": "Güglingen · septiembre de 1621"
-   },
-   {
-    "busqueda": "Hexen 1555",
-    "texto": "La acusaban de bruja"
-   },
-   {
-    "busqueda": "Johannes Kepler 1627",
-    "texto": "Johannes Kepler"
-   },
-   {
-    "busqueda": "Mysterium Cosmographicum",
-    "texto": "Las leyes de los planetas"
-   },
-   {
-    "busqueda": "Hevelius Selenographia",
-    "texto": "Un sueño sobre la Luna"
-   },
-   {
-    "busqueda": "Regensburg Merian",
-    "texto": "Una tumba que la guerra borró"
-   }
-  ]
- },
- "capitulos": [
-  {
-   "titulo": "El niño del cometa",
-   "texto": "Johannes Kepler nació el 27 de diciembre de 1571 en Weil der Stadt, un pueblo del sur de Alemania. Nació antes de tiempo, pequeño y débil. A los tres años sobrevivió a la viruela, pero la enfermedad le dejó la vista dañada para siempre. Piénsalo: el hombre que iba a descifrar el cielo apenas podía ver bien las estrellas. Su familia no ayudaba. Su padre, Heinrich, era un soldado a sueldo, violento, que se iba a pelear guerras ajenas y un día ya no volvió. Su madre, Katharina, era hija de un posadero. Tenía mal carácter, discutía con los vecinos y sabía de hierbas y remedios. Y sin embargo, fue ella quien le regaló el primer recuerdo del cielo. En 1577, cuando Johannes tenía seis años, lo subió a una colina para mostrarle un cometa enorme que cruzaba la noche. Kepler lo recordó toda su vida. Tres años después, su padre lo sacó de noche para ver un eclipse de Luna: la Luna se volvía roja, como si se apagara. Dos imágenes de infancia. Una madre señalando un cometa. Un padre mostrando la sombra de la Tierra sobre la Luna.",
-   "gancho": "Lo que nadie imaginaba es que ese niño enfermo iba a estudiar para ser pastor.",
-   "escenas": [
-    {
-     "busqueda": "Weil der Stadt",
-     "texto": "Weil der Stadt"
-    },
-    {
-     "busqueda": "Great Comet of 1577 woodcut",
-     "texto": "El cometa de 1577"
-    },
-    {
-     "busqueda": "Mondfinsternis Holzschnitt",
-     "texto": "Un eclipse de Luna"
-    }
-   ]
-  },
-  {
-   "titulo": "Iba a ser pastor",
-   "texto": "Era pobre, pero brillante. Gracias a una beca del duque de Württemberg, entró al seminario de Tubinga para estudiar teología. Su sueño era ser pastor luterano. Allí conoció a un profesor que le cambió la vida: Michael Maestlin. En público, Maestlin enseñaba el sistema de siempre, con la Tierra quieta en el centro. Pero a sus mejores alumnos les mostraba otra idea, la de Copérnico: que el Sol está en el centro y la Tierra gira a su alrededor. Kepler quedó fascinado. Para él no era solo una teoría. Era una forma más bella de entender lo que Dios había creado. En 1594, a punto de terminar teología, le llegó una noticia que no esperaba. En Graz, en Austria, necesitaban un profesor de matemáticas, y sus superiores lo eligieron a él. Kepler no quería ir. Sentía que lo alejaban de su vocación. Pero fue. Y en Graz, además de dar clases a muy pocos alumnos, tenía que preparar calendarios con predicciones para el año. En su primer calendario anunció un invierno muy frío y una invasión turca. Las dos cosas ocurrieron, y su fama creció.",
-   "gancho": "Pero la verdadera revelación le llegó en medio de una clase.",
-   "escenas": [
-    {
-     "busqueda": "Tübingen Merian",
-     "texto": "Tubinga"
-    },
-    {
-     "busqueda": "Michael Maestlin",
-     "texto": "Michael Maestlin"
-    },
-    {
-     "busqueda": "De revolutionibus orbium coelestium",
-     "texto": "El Sol en el centro"
-    },
-    {
-     "busqueda": "Graz 1635",
-     "texto": "Graz, 1594"
-    }
-   ]
-  },
-  {
-   "titulo": "El secreto del universo",
-   "texto": "Un día de julio de 1595, mientras dibujaba figuras en la pizarra para sus alumnos, Kepler creyó ver algo. Una idea que le pareció enviada desde arriba. En su tiempo se conocían seis planetas. ¿Por qué seis, y no siete, o veinte? ¿Y por qué estaban a esas distancias del Sol y no a otras? Kepler pensó en los cinco sólidos perfectos de la geometría: el cubo, la pirámide, y otros tres cuerpos de caras iguales. Y se imaginó que Dios los había colocado uno dentro de otro, como cajas, y que entre ellos giraban las órbitas de los planetas. Cinco espacios, seis planetas. Lo publicó en 1596 en un libro que tituló, sin modestia, El misterio del cosmos. Hoy sabemos que esa idea era falsa. Pero lo importante es lo que encendió en él. Poco antes, en una carta a su maestro Maestlin, había escrito: quería ser teólogo y estuve inquieto mucho tiempo, pero ahora mira cómo, a través de mi trabajo, Dios es glorificado también en la astronomía. Kepler no había dejado de ser un hombre de fe. Solo había cambiado de templo. Su templo ahora era el cielo.",
-   "gancho": "Pero en la tierra, las cosas estaban a punto de ponerse peligrosas.",
-   "escenas": [
-    {
-     "busqueda": "Mysterium Cosmographicum model",
-     "texto": "El modelo de los sólidos perfectos"
-    },
-    {
-     "busqueda": "Mysterium Cosmographicum title page 1596",
-     "texto": "El misterio del cosmos, 1596"
-    },
-    {
-     "busqueda": "Harmonices Mundi solids",
-     "texto": "Cinco sólidos, seis planetas"
-    }
-   ]
-  },
-  {
-   "titulo": "Expulsado por su fe",
-   "texto": "Europa estaba partida en dos por la religión. Católicos y protestantes se acusaban, se perseguían y, muy pronto, se matarían en una guerra de treinta años. En Graz, el archiduque católico decidió que los protestantes debían convertirse o irse. Kepler era luterano. Le ofrecieron quedarse si cambiaba de fe. Se negó. En 1600 tuvo que abandonar la ciudad con su esposa, Barbara, y su hijastra, perdiendo buena parte de lo que tenían. Fue a Praga. Allí vivía el astrónomo más famoso de Europa, el danés Tycho Brahe, un noble excéntrico que había perdido parte de la nariz en un duelo y que tenía los datos del cielo más precisos del mundo. Tycho necesitaba la mente de Kepler. Kepler necesitaba los números de Tycho. Pero desconfiaban el uno del otro, y Tycho le mostraba los datos con cuentagotas. En octubre de 1601, Tycho enfermó y murió en pocos días. Según contaron quienes estaban con él, repetía una frase en su delirio: que no parezca que he vivido en vano. Kepler heredó su puesto de matemático del emperador Rodolfo Segundo. Y heredó algo más valioso: treinta años de observaciones de Marte.",
-   "gancho": "Lo que iba a encontrar en esos números le costaría años de lucha.",
-   "escenas": [
-    {
-     "busqueda": "Prag Merian",
-     "texto": "Praga"
-    },
-    {
-     "busqueda": "Tycho Brahe",
-     "texto": "Tycho Brahe"
-    },
-    {
-     "busqueda": "Uranienborg",
-     "texto": "El observatorio de Tycho"
-    },
-    {
-     "busqueda": "Rudolf II Hans von Aachen",
-     "texto": "El emperador Rodolfo Segundo"
-    }
-   ]
-  },
-  {
-   "titulo": "La guerra con Marte",
-   "texto": "Kepler la llamó su guerra con Marte. Durante años intentó que la órbita del planeta encajara en un círculo perfecto, como todos creían desde la antigüedad. Hizo miles de cálculos a mano, páginas y páginas, sin máquinas de ningún tipo. Y casi lo logró. Su mejor círculo se equivocaba apenas ocho minutos de arco. Para que te hagas una idea: ocho minutos de arco es más o menos un cuarto del ancho de la Luna llena. Cualquier otro habría dicho: está bien, es un error de medición. Pero Kepler confiaba en los datos de Tycho. Y escribió una de las frases más importantes de la historia de la ciencia: que esos ocho minutos, por sí solos, abrían el camino para reformar toda la astronomía. Tiró su círculo a la basura y probó otra forma. Una elipse, un círculo un poco aplastado, con el Sol no en el centro, sino en uno de sus focos. Y todo encajó. Los planetas no giran en círculos. Giran en elipses, y van más rápido cuando están cerca del Sol. Lo publicó en 1609 en su Astronomía nueva. Acababa de cambiar para siempre la forma de entender el cielo.",
-   "gancho": "Pero el cielo que se ordenaba ante sus ojos contrastaba con una vida que estaba a punto de romperse.",
-   "escenas": [
-    {
-     "busqueda": "Astronomia nova Kepler",
-     "texto": "La órbita de Marte"
-    },
-    {
-     "busqueda": "Astronomia nova 1609",
-     "texto": "Astronomía nueva, 1609"
-    },
-    {
-     "busqueda": "full moon drawing 17th century",
-     "texto": "Un cuarto del ancho de la Luna"
-    },
-    {
-     "busqueda": "Kepler ellipse",
-     "texto": "Una elipse"
-    }
-   ]
-  },
-  {
-   "titulo": "1611, el año en que todo se rompió",
-   "texto": "Antes de la tormenta, Praga le dio a Kepler un último año de luz. En 1610, Galileo apuntó un telescopio al cielo y anunció que Júpiter tenía lunas. Muchos sabios se burlaron o ni siquiera quisieron mirar. Kepler fue de los primeros en apoyarlo públicamente, con una carta abierta que publicó ese mismo año. Y cuando consiguió un telescopio, lo estudió tan a fondo que escribió un libro explicando cómo funcionan las lentes. Galileo casi no le respondió. Kepler siguió defendiéndolo igual. En 1611, Praga se llenó de soldados. El emperador Rodolfo, su protector, fue obligado por su propio hermano a ceder el poder, y murió al año siguiente. Con la guerra llegaron las enfermedades. El hijo favorito de Kepler, Friedrich, de seis años, murió de viruela, la misma enfermedad que a él le había dañado los ojos. Pocos meses después murió su esposa, Barbara. Kepler quedó solo con dos hijos pequeños, sin protector y sin sueldo seguro. Se mudó a Linz, en Austria, como profesor. Y un tiempo después hizo algo muy suyo: para elegir una nueva esposa, analizó a once candidatas, una por una, en una larga carta a un amigo, con sus virtudes y defectos, como quien compara órbitas. Eligió a Susanna, una joven huérfana y humilde. Fue un buen matrimonio. Pero los años no le dieron respiro: varios de los hijos que tuvieron murieron siendo muy pequeños. Kepler seguía calculando. Era su forma de no hundirse. Mientras afuera todo se desordenaba, en el cielo encontraba un orden que no fallaba.",
-   "gancho": "Entonces llegó la carta que nadie quiere recibir.",
-   "escenas": [
-    {
-     "busqueda": "Prague 1611",
-     "texto": "Praga, 1611"
-    },
-    {
-     "busqueda": "Linz Merian engraving",
-     "texto": "Linz"
-    },
-    {
-     "busqueda": "Totentanz",
-     "texto": "Lo que perdió en 1611"
-    }
-   ]
-  },
-  {
-   "titulo": "La acusación",
-   "texto": "En 1615, en Leonberg, el pueblo donde vivía la madre de Kepler, una vecina llamada Ursula Reinbold empezó a decir que Katharina la había envenenado con una bebida. Katharina tenía unos sesenta y ocho años. Era viuda, curaba con hierbas, hablaba de más y se peleaba con medio pueblo. Justo el tipo de mujer que, en aquella Europa, terminaba señalada. Pronto se sumaron otras voces. Que un niño se había enfermado después de que ella lo tocara. Que unos animales habían muerto. Que entraba a las casas cerradas. Cada desgracia del pueblo empezó a tener un culpable. Y para empeorar las cosas, según cuentan los historiadores que estudiaron las actas, Katharina intentó arreglar el asunto ofreciéndole una copa de plata al funcionario local. Eso solo la hundió más. En esos años, en el sur de Alemania, miles de personas fueron juzgadas por brujería, y muchas terminaron en la hoguera. Kepler, el matemático del emperador, recibió la noticia lejos, en Linz. Sabía lo que podía pasar.",
-   "gancho": "Y sabía otra cosa: que algo escrito por él mismo podía estar en manos de los acusadores.",
-   "escenas": [
-    {
-     "busqueda": "Leonberg Merian",
-     "texto": "Leonberg"
-    },
-    {
-     "busqueda": "Derenburg 1555",
-     "texto": "Una acusación de brujería"
-    },
-    {
-     "busqueda": "Kräuterbuch",
-     "texto": "Hierbas y remedios"
-    },
-    {
-     "busqueda": "Hexen 1555",
-     "texto": "La hoguera"
-    }
-   ]
-  },
-  {
-   "titulo": "El sueño de la Luna",
-   "texto": "Años antes, hacia 1608, Kepler había escrito una historia extraña. La llamó Sueño. En ella, un joven llamado Duracoto vive con su madre, Fiolxhilde, una mujer sabia que vende hierbas y que puede llamar a un espíritu. Ese espíritu los lleva de viaje a la Luna, y desde allí el joven describe cómo se vería la Tierra girando en el cielo. Era, en realidad, un argumento científico disfrazado de cuento: una manera de explicar que la Tierra se mueve, mirándola desde otro mundo. Hoy muchos lo consideran uno de los primeros relatos de ciencia ficción de la historia. Kepler nunca lo publicó en vida. Pero copias del manuscrito circularon. Y piénsalo un momento: un hijo que escribe sobre una madre que sabe de hierbas y habla con espíritus, mientras su madre real, que sabe de hierbas, es acusada de hechicera. Años más tarde, en las notas que agregó al texto, Kepler sospechó que su sueño había dado munición a quienes hablaban contra ella. No sabemos si fue así. Pero él lo cargó como una culpa.",
-   "gancho": "Mientras tanto, la acusación se convirtió en un proceso. Y el proceso, en una celda.",
-   "escenas": [
-    {
-     "busqueda": "Hevelius Selenographia",
-     "texto": "Sueño, publicado en 1634"
-    },
-    {
-     "busqueda": "Galileo moon sketches",
-     "texto": "La Luna"
-    },
-    {
-     "busqueda": "",
-     "texto": "La Tierra vista desde la Luna"
-    }
-   ]
-  },
-  {
-   "titulo": "En cadenas",
-   "texto": "En agosto de 1620, Katharina fue arrestada. La llevaron a Güglingen y la encerraron encadenada. Tenía más de setenta años. Estuvo así catorce meses, y su familia tuvo que pagar incluso a los guardias que la vigilaban. Kepler podría haberse quedado lejos, cuidando su nombre y su puesto. No lo hizo. Dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes para defenderla. Leyó cada acusación. Respondió cada testimonio. Escribió, con la paciencia con la que había calculado la órbita de Marte, una defensa larga y minuciosa, punto por punto, para mostrar que cada desgracia del pueblo tenía una explicación natural. El hombre que había demostrado que el cielo obedece leyes intentaba demostrar, ahora, que la tierra también. Que un niño enfermo es un niño enfermo. Que una vaca muerta es una vaca muerta. Que el miedo no es una prueba. El caso no se decidió en el pueblo. Los papeles del proceso, con la defensa que había preparado Kepler, fueron enviados a los juristas de la Universidad de Tubinga, la misma universidad donde él había estudiado para ser pastor. Ellos tendrían la última palabra. Y su decisión fue a la vez un alivio y una amenaza.",
-   "gancho": "Y lo más asombroso es lo que publicó justo en medio de esa pesadilla.",
-   "escenas": [
-    {
-     "busqueda": "",
-     "texto": "Güglingen, 1620"
-    },
-    {
-     "busqueda": "Württemberg Karte 1600",
-     "texto": "Württemberg"
-    },
-    {
-     "busqueda": "Kepler manuscript",
-     "texto": "La defensa"
-    }
-   ]
-  },
-  {
-   "titulo": "La música de los planetas",
-   "texto": "Para entender la tercera ley no hacen falta fórmulas. Mercurio, el planeta más cercano al Sol, da una vuelta completa en unos ochenta y ocho días. La Tierra tarda un año. Saturno, el más lejano que se conocía, tarda casi treinta años. Kepler encontró la regla exacta que une esos tiempos con esas distancias. Una sola regla, para todos los planetas. Como si el universo entero hubiera sido afinado con el mismo diapasón. En 1619, con el proceso contra su madre en marcha, Kepler publicó La armonía del mundo. Allí está su tercera ley, la que encontró en mayo de 1618: el tiempo que tarda un planeta en dar la vuelta al Sol está unido, con una regla exacta, a su distancia. Cuanto más lejos, más lento, siempre en la misma proporción. Pero ese libro no habla solo de números. Kepler estaba convencido de que el universo era una gran pieza de música. Que cada planeta, al acelerar y frenar en su elipse, cantaba una melodía que nadie oye pero que se puede calcular. Y escribió las notas de cada uno. Saturno, grave. Mercurio, agudo y veloz. ¿Y la Tierra? Kepler escribió que la Tierra canta mi, fa, mi. Y añadió que, por esas sílabas, se podía adivinar que en nuestro hogar reinan la miseria y el hambre. Mi de miseria. Fa de fames, hambre en latín. Lo escribió un hombre con su madre encadenada, en un continente que empezaba a arder en guerra.",
-   "gancho": "Unos meses después, a su madre la llevaron frente al verdugo.",
-   "escenas": [
-    {
-     "busqueda": "Harmonice mundi Kepler",
-     "texto": "Las melodías de los planetas"
-    },
-    {
-     "busqueda": "Harmonices Mundi 1619",
-     "texto": "La armonía del mundo, 1619"
-    },
-    {
-     "busqueda": "Cellarius Harmonia",
-     "texto": "Cuanto más lejos, más lento"
-    }
-   ]
-  },
-  {
-   "titulo": "Frente a los instrumentos",
-   "texto": "En septiembre de 1621, el tribunal decidió un último paso. No la torturarían, pero la llevarían ante el verdugo para que viera los instrumentos de tortura y le explicarían, uno por uno, para qué servían. Era una forma de quebrar a los acusados por el miedo. Muchos confesaban ahí mismo cualquier cosa. Katharina tenía setenta y cuatro años. Según las actas del proceso, respondió que podían hacer con ella lo que quisieran, que aunque le arrancaran las venas una por una, no tenía nada que confesar. Y se puso a rezar el Padrenuestro. No confesó. En octubre de 1621, después de catorce meses encadenada, fue liberada. Su hijo había ganado. Pero no pudo volver tranquila a su pueblo, donde algunos todavía querían verla muerta. Murió en abril de 1622, seis meses después de salir libre. Piénsalo. En aquellos años, miles de mujeres como Katharina, viudas, pobres, con mal carácter o con fama de curanderas, pasaron por procesos así. La mayoría no tenía a nadie que leyera las acusaciones una por una ni que escribiera su defensa. Katharina tuvo a un hijo que había aprendido a desconfiar de cualquier conclusión que no estuviera respaldada por los datos. Ese hijo no cambió el mundo de los juicios por brujería. Pero salvó a su madre.",
-   "gancho": "Kepler había salvado a su madre de la hoguera. Pero su propia iglesia le tenía reservada otra herida.",
-   "escenas": [
-    {
-     "busqueda": "Folterinstrumente",
-     "texto": "Los instrumentos"
-    },
-    {
-     "busqueda": "betende Frau Dürer",
-     "texto": "Rezó el Padrenuestro"
-    },
-    {
-     "busqueda": "Güglingen",
-     "texto": "La vuelta al pueblo"
-    }
-   ]
-  },
-  {
-   "titulo": "Excluido de su propia iglesia",
-   "texto": "Kepler había perdido su casa en Graz por negarse a dejar de ser luterano. Y sin embargo, en Linz, el pastor de su propia iglesia le negó la comunión. ¿El motivo? Kepler no aceptaba firmar un documento que todos los luteranos debían aceptar, porque tenía dudas sinceras sobre un punto de la doctrina. No quería mentir sobre lo que creía. Los católicos lo habían echado por ser protestante. Los protestantes lo apartaron por pensar demasiado. Y aun así, nunca dejó de creer. Se le atribuye una frase que resume su vida entera: Dios mío, estoy pensando tus pensamientos después de ti. Para Kepler, cada ley que descubría no era un golpe contra la fe. Era una página más del libro que Dios había escrito con números. La geometría, decía, existía antes de la creación, y era eterna como la mente de Dios. Kepler tampoco era un hombre sin contradicciones. Para ganarse la vida hacía horóscopos para nobles y emperadores, aunque desconfiaba de casi todo lo que la astrología prometía. Se le atribuye una frase sobre eso: que la astrología es la hija tonta de la astronomía, pero que la madre sabia no podría vivir sin ella. Era su manera de decir que de las predicciones salía el pan, y del cielo verdadero salía la verdad.",
-   "gancho": "Pero la gran guerra ya había empezado, y no iba a dejarle terminar en paz su última obra.",
-   "escenas": [
-    {
-     "busqueda": "Linz Landhaus",
-     "texto": "Su propia iglesia"
-    },
-    {
-     "busqueda": "Johannes Kepler 1620",
-     "texto": "Kepler"
-    },
-    {
-     "busqueda": "God as architect Bible moralisee",
-     "texto": "Dios geómetra"
-    }
-   ]
-  },
-  {
-   "titulo": "Las tablas y la guerra",
-   "texto": "Desde 1618 Europa ardía en la que después se llamaría la Guerra de los Treinta Años. Kepler trabajaba en su obra más útil: las Tablas Rudolfinas, con las que cualquier astrónomo podría calcular dónde estaría cada planeta en cualquier fecha. En 1626, en Linz, la ciudad fue sitiada durante un levantamiento de campesinos, y el taller donde imprimía su obra se quemó. Kepler tuvo que irse otra vez. Terminó de imprimir las tablas en Ulm, en 1627. Con ellas predijo que Mercurio pasaría por delante del Sol en noviembre de 1631. Y así fue: el astrónomo francés Pierre Gassendi lo observó desde París, exactamente como Kepler había anunciado. Pero Kepler no llegó a verlo. Para entonces llevaba un año muerto. Sin el emperador que lo protegía y con el sueldo siempre atrasado, en 1628 Kepler aceptó trabajar para Wallenstein, el general más poderoso del ejército imperial, que lo instaló en Sagan, en Silesia. Wallenstein quería horóscopos. Kepler quería tiempo y una imprenta para seguir trabajando. Pero el dinero prometido tampoco llegó.",
-   "gancho": "Su último viaje empezó por una deuda.",
-   "escenas": [
-    {
-     "busqueda": "Tabulae Rudolphinae",
-     "texto": "Las Tablas Rudolfinas"
-    },
-    {
-     "busqueda": "Callot Misères de la guerre",
-     "texto": "La Guerra de los Treinta Años"
-    },
-    {
-     "busqueda": "Ulm 1643",
-     "texto": "Ulm, 1627"
-    },
-    {
-     "busqueda": "Pierre Gassendi",
-     "texto": "Mercurio frente al Sol"
-    }
-   ]
-  },
-  {
-   "titulo": "Las sombras de la tierra",
-   "texto": "En el otoño de 1630, Kepler salió a caballo hacia Ratisbona, donde estaba reunida la corte imperial. Iba a reclamar los sueldos que le debían desde hacía años. Necesitaba ese dinero para su familia. Llegó enfermo, con fiebre, y murió el 15 de noviembre. Lo enterraron en un cementerio de la ciudad. Pocos años después, la guerra arrasó ese lugar, y nadie volvió a saber dónde estaban sus restos. Pero quedaron las palabras que él mismo había preparado para su tumba. Decían: medí los cielos, ahora mido las sombras de la tierra. Mi mente era del cielo, la sombra de mi cuerpo yace aquí. ¿Te acuerdas de la pregunta del principio? Qué escribe un hombre que midió el cielo cuando sabe que va a desaparecer bajo la tierra. Kepler respondió con calma. Su cuerpo era sombra. Su mente pertenecía al cielo que había pasado la vida entendiendo. Un niño casi ciego que vio un cometa de la mano de su madre. Un hombre que, años después, soltó todo para ir a sacarla de la celda. Para Kepler, buscar las leyes del cielo y buscar a Dios nunca fueron dos caminos. Era el mismo, y lo recorrió hasta el final. Si esta historia te dejó pensando, quédate: en este canal contamos lo que los genios vivieron lejos de los libros.",
-   "gancho": "",
-   "escenas": [
-    {
-     "busqueda": "Regensburg Merian 1644",
-     "texto": "Ratisbona, noviembre de 1630"
-    },
-    {
-     "busqueda": "Keplerdenkmal Regensburg",
-     "texto": "Su tumba perdida"
-    },
-    {
-     "busqueda": "Johannes Kepler",
-     "texto": "Medí los cielos"
-    },
-    {
-     "busqueda": "Cellarius Harmonia Macrocosmica",
-     "texto": "Ahora mido las sombras de la tierra"
-    }
-   ]
-  }
- ],
  "shorts": [
   {
    "gancho": "Su madre fue acusada de bruja",
@@ -393,6 +64,1562 @@
    "capitulo": 13,
    "cierre": "La historia completa está en el video del canal.",
    "texto": "En 1630 Johannes Kepler murió en Ratisbona, enfermo, mientras intentaba cobrar años de sueldo que le debían. Pocos años después, la guerra arrasó el cementerio y nadie volvió a encontrar su tumba. Pero quedaron las palabras que él mismo había escrito para ella: medí los cielos, ahora mido las sombras de la tierra. Mi mente era del cielo, la sombra de mi cuerpo yace aquí. Lo escribió el hombre que descubrió cómo se mueven los planetas, y que antes había salvado a su madre de un juicio por brujería."
+  }
+ ],
+ "miniatura": {
+  "persona": "Johannes Kepler",
+  "busca": "Johannes Kepler 1610",
+  "versiones": [
+   [
+    "SALVÓ A SU MADRE",
+    "DE LA HOGUERA"
+   ],
+   [
+    "SU MADRE",
+    "¿BRUJA?"
+   ]
+  ]
+ },
+ "epoca": "early 17th century southern Germany and Bohemia",
+ "apertura": {
+  "tomas": [
+   {
+    "dice": "Güglingen, en el sur de Alemania, septiembre de 1621.",
+    "ver": "escena",
+    "pide": "a small walled German town at dawn, half-timbered houses, church tower, mist, 1621",
+    "busca": "old german village fog",
+    "rotulo": "Güglingen · septiembre de 1621"
+   },
+   {
+    "dice": "Una viuda de setenta y cuatro años lleva más de un año encerrada y encadenada.",
+    "ver": "escena",
+    "pide": "an elderly peasant woman sitting on straw in a dark stone cell, iron chain on her ankle, faint light from a small window",
+    "busca": "old chains dark"
+   },
+   {
+    "dice": "Hoy la llevan ante el verdugo.",
+    "ver": "escena",
+    "pide": "two guards leading an old woman in a headscarf down a dark stone corridor lit by a torch, seen from behind",
+    "busca": "dark stone corridor torch"
+   },
+   {
+    "dice": "Le muestran los instrumentos de tortura, uno por uno, y le explican para qué sirve cada uno.",
+    "ver": "real",
+    "busca": "Folterinstrumente Holzschnitt",
+    "alt": "medieval torture instruments museum"
+   },
+   {
+    "dice": "La acusan de bruja.",
+    "ver": "real",
+    "busca": "Hexenverbrennung Derenburg 1555"
+   },
+   {
+    "dice": "Y en esos años, en el sur de Alemania, muchas mujeres acusadas como ella terminaron en la hoguera.",
+    "ver": "real",
+    "busca": "witch burning woodcut 16th century",
+    "alt": "fire flames dark"
+   },
+   {
+    "dice": "Se llama Katharina.",
+    "ver": "frase",
+    "texto": "SE LLAMA KATHARINA",
+    "busca": "Leonberg Merian"
+   },
+   {
+    "dice": "Y su hijo es el hombre que descubrió las tres leyes que gobiernan el movimiento de los planetas,",
+    "ver": "real",
+    "busca": "Johannes Kepler 1610 portrait",
+    "como": "copia"
+   },
+   {
+    "dice": "las mismas que, cuatro siglos después, todavía se usan para calcular órbitas.",
+    "ver": "stock",
+    "busca": "planets solar system orbit",
+    "pide": "an orrery of brass planets on a dark wooden table, candlelight"
+   },
+   {
+    "dice": "Se llama Johannes Kepler.",
+    "ver": "frase",
+    "texto": "SE LLAMA JOHANNES KEPLER",
+    "busca": "Johannes Kepler 1627 portrait"
+   },
+   {
+    "dice": "Para defenderla, dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes.",
+    "ver": "escena",
+    "pide": "a man in a black 17th century coat riding a horse along a muddy country road under grey clouds, seen from behind",
+    "busca": "horse rider country road"
+   },
+   {
+    "dice": "Pero hay algo que vuelve esta historia todavía más extraña.",
+    "ver": "real",
+    "busca": "Kepler Somnium 1634 title page",
+    "como": "copia"
+   },
+   {
+    "dice": "Un manuscrito que circulaba de mano en mano, una historia sobre un viaje a la Luna,",
+    "ver": "stock",
+    "busca": "full moon night sky",
+    "pide": "an old handwritten manuscript about the moon on a desk lit by moonlight"
+   },
+   {
+    "dice": "lo había escrito él.",
+    "ver": "frase",
+    "texto": "LO HABÍA ESCRITO ÉL",
+    "busca": "Kepler Somnium"
+   },
+   {
+    "dice": "Años después, el propio Kepler sospechó que aquel sueño había alimentado los rumores contra su madre.",
+    "ver": "real",
+    "busca": "Hevelius Selenographia moon map",
+    "como": "copia"
+   },
+   {
+    "dice": "¿Qué respondió Katharina frente al verdugo?",
+    "ver": "escena",
+    "pide": "an old woman's hands clasped in prayer in a dark room, a single candle, close-up",
+    "busca": "praying hands candle"
+   },
+   {
+    "dice": "¿Y qué palabras quiso Kepler sobre su propia tumba, una tumba que la guerra iba a borrar?",
+    "ver": "real",
+    "busca": "Regensburg Merian 1644",
+    "rotulo": "Ratisbona"
+   },
+   {
+    "dice": "Hoy vas a conocer la historia de Kepler y de su madre.",
+    "ver": "stock",
+    "busca": "old book pages candle"
+   },
+   {
+    "dice": "Y al final quizá entiendas por qué, para él, buscar las leyes del cielo y buscar a Dios eran exactamente lo mismo.",
+    "ver": "stock",
+    "busca": "starry night sky milky way"
+   }
+  ]
+ },
+ "capitulos": [
+  {
+   "titulo": "El niño del cometa",
+   "tomas": [
+    {
+     "dice": "Johannes Kepler nació el 27 de diciembre de 1571 en Weil der Stadt, un pueblo del sur de Alemania.",
+     "ver": "real",
+     "busca": "Weil der Stadt Merian",
+     "rotulo": "Weil der Stadt · 1571",
+     "alt": "old german town square"
+    },
+    {
+     "dice": "Nació antes de tiempo, pequeño y débil.",
+     "ver": "escena",
+     "pide": "a tiny newborn wrapped in linen in a wooden cradle by a fireplace, 16th century German house",
+     "busca": "wooden cradle"
+    },
+    {
+     "dice": "A los tres años sobrevivió a la viruela, pero la enfermedad le dejó la vista dañada para siempre.",
+     "ver": "escena",
+     "pide": "a sick small boy lying in a simple bed, a mother's hand on his forehead, candlelight",
+     "busca": "candle dark room"
+    },
+    {
+     "dice": "Piénsalo: el hombre que iba a descifrar el cielo apenas podía ver bien las estrellas.",
+     "ver": "frase",
+     "texto": "APENAS PODÍA VER LAS ESTRELLAS",
+     "busca": "Johannes Kepler 1610 portrait"
+    },
+    {
+     "dice": "Su familia no ayudaba.",
+     "ver": "stock",
+     "busca": "old wooden door dark",
+     "pide": "a poor half-timbered house in a small German town at dusk"
+    },
+    {
+     "dice": "Su padre, Heinrich, era un soldado a sueldo, violento, que se iba a pelear guerras ajenas y un día ya no volvió.",
+     "ver": "real",
+     "busca": "Landsknechte Holzschnitt",
+     "alt": "old sword armor"
+    },
+    {
+     "dice": "Su madre, Katharina, era hija de un posadero.",
+     "ver": "escena",
+     "pide": "the interior of a 16th century German village inn, wooden tables, a woman in an apron, firelight",
+     "busca": "old tavern interior"
+    },
+    {
+     "dice": "Tenía mal carácter, discutía con los vecinos y sabía de hierbas y remedios.",
+     "ver": "stock",
+     "busca": "dried herbs mortar pestle"
+    },
+    {
+     "dice": "Y sin embargo, fue ella quien le regaló el primer recuerdo del cielo.",
+     "ver": "stock",
+     "busca": "night sky stars hill"
+    },
+    {
+     "dice": "En 1577, cuando Johannes tenía seis años, lo subió a una colina para mostrarle un cometa enorme que cruzaba la noche.",
+     "ver": "escena",
+     "pide": "a woman and a six-year-old boy standing on a hill at night, seen from behind, pointing at a huge bright comet with a long tail",
+     "busca": "comet night sky",
+     "rotulo": "1577 · el gran cometa"
+    },
+    {
+     "dice": "Kepler lo recordó toda su vida.",
+     "ver": "real",
+     "busca": "Great Comet of 1577 woodcut",
+     "como": "copia"
+    },
+    {
+     "dice": "Tres años después, su padre lo sacó de noche para ver un eclipse de Luna:",
+     "ver": "escena",
+     "pide": "a man and a small boy outside a farmhouse at night looking up at the moon, seen from behind",
+     "busca": "lunar eclipse"
+    },
+    {
+     "dice": "la Luna se volvía roja, como si se apagara.",
+     "ver": "stock",
+     "busca": "blood moon lunar eclipse"
+    },
+    {
+     "dice": "Dos imágenes de infancia.",
+     "ver": "stock",
+     "busca": "old photographs vintage"
+    },
+    {
+     "dice": "Una madre señalando un cometa.",
+     "ver": "stock",
+     "busca": "comet night"
+    },
+    {
+     "dice": "Un padre mostrando la sombra de la Tierra sobre la Luna.",
+     "ver": "stock",
+     "busca": "moon shadow eclipse"
+    }
+   ],
+   "gancho": {
+    "dice": "Lo que nadie imaginaba es que ese niño enfermo iba a estudiar para ser pastor.",
+    "ver": "stock",
+    "busca": "old bible church candle"
+   }
+  },
+  {
+   "titulo": "Iba a ser pastor",
+   "tomas": [
+    {
+     "dice": "Era pobre, pero brillante.",
+     "ver": "stock",
+     "busca": "old books stack"
+    },
+    {
+     "dice": "Gracias a una beca del duque de Württemberg, entró al seminario de Tubinga para estudiar teología.",
+     "ver": "real",
+     "busca": "Tübingen Merian",
+     "rotulo": "Tubinga · 1589"
+    },
+    {
+     "dice": "Su sueño era ser pastor luterano.",
+     "ver": "real",
+     "busca": "Tübinger Stift"
+    },
+    {
+     "dice": "Allí conoció a un profesor que le cambió la vida: Michael Maestlin.",
+     "ver": "real",
+     "busca": "Michael Maestlin",
+     "como": "copia"
+    },
+    {
+     "dice": "En público, Maestlin enseñaba el sistema de siempre, con la Tierra quieta en el centro.",
+     "ver": "real",
+     "busca": "Ptolemaic geocentric system Cellarius",
+     "como": "pantalla"
+    },
+    {
+     "dice": "Pero a sus mejores alumnos les mostraba otra idea, la de Copérnico:",
+     "ver": "real",
+     "busca": "Nicolaus Copernicus portrait Torun",
+     "como": "copia"
+    },
+    {
+     "dice": "que el Sol está en el centro y la Tierra gira a su alrededor.",
+     "ver": "real",
+     "busca": "De revolutionibus heliocentric diagram",
+     "como": "copia"
+    },
+    {
+     "dice": "Kepler quedó fascinado.",
+     "ver": "escena",
+     "pide": "a young student in a 16th century seminary library reading by a window, seen from the side, face in shadow",
+     "busca": "old library window light"
+    },
+    {
+     "dice": "Para él no era solo una teoría. Era una forma más bella de entender lo que Dios había creado.",
+     "ver": "frase",
+     "texto": "UNA FORMA MÁS BELLA DE ENTENDER LA CREACIÓN",
+     "busca": "Cellarius Harmonia Macrocosmica Copernican"
+    },
+    {
+     "dice": "En 1594, a punto de terminar teología, le llegó una noticia que no esperaba.",
+     "ver": "real",
+     "busca": "Graz Merian",
+     "rotulo": "Graz · 1594"
+    },
+    {
+     "dice": "En Graz, en Austria, necesitaban un profesor de matemáticas, y sus superiores lo eligieron a él.",
+     "ver": "real",
+     "busca": "Graz 1635 Vischer",
+     "alt": "old austrian city"
+    },
+    {
+     "dice": "Kepler no quería ir. Sentía que lo alejaban de su vocación.",
+     "ver": "escena",
+     "pide": "a young man in a black coat looking out of a small window at a rainy town, seen from behind",
+     "busca": "rain window"
+    },
+    {
+     "dice": "Pero fue.",
+     "ver": "stock",
+     "busca": "old road horse carriage"
+    },
+    {
+     "dice": "Y en Graz, además de dar clases a muy pocos alumnos, tenía que preparar calendarios con predicciones para el año.",
+     "ver": "escena",
+     "pide": "a 16th century printed almanac and astrological chart on a wooden desk with a quill and ink",
+     "busca": "old calendar paper quill"
+    },
+    {
+     "dice": "En su primer calendario anunció un invierno muy frío y una invasión turca.",
+     "ver": "escena",
+     "pide": "a snowy alpine village under a heavy winter sky, 1595",
+     "busca": "snow winter village"
+    },
+    {
+     "dice": "Las dos cosas ocurrieron, y su fama creció.",
+     "ver": "stock",
+     "busca": "snow storm winter"
+    }
+   ],
+   "gancho": {
+    "dice": "Pero la verdadera revelación le llegó en medio de una clase.",
+    "ver": "real",
+    "busca": "Mysterium Cosmographicum Kepler",
+    "como": "copia"
+   }
+  },
+  {
+   "titulo": "El secreto del universo",
+   "tomas": [
+    {
+     "dice": "Un día de julio de 1595, mientras dibujaba figuras en la pizarra para sus alumnos, Kepler creyó ver algo.",
+     "ver": "escena",
+     "pide": "a teacher in 16th century clothes drawing circles and triangles on a dark board in a small classroom, seen from behind",
+     "busca": "geometry chalk board",
+     "rotulo": "Graz · julio de 1595"
+    },
+    {
+     "dice": "Una idea que le pareció enviada desde arriba.",
+     "ver": "stock",
+     "busca": "light rays clouds sky"
+    },
+    {
+     "dice": "En su tiempo se conocían seis planetas. ¿Por qué seis, y no siete, o veinte?",
+     "ver": "stock",
+     "busca": "planets night sky"
+    },
+    {
+     "dice": "¿Y por qué estaban a esas distancias del Sol y no a otras?",
+     "ver": "stock",
+     "busca": "sun rays dark"
+    },
+    {
+     "dice": "Kepler pensó en los cinco sólidos perfectos de la geometría: el cubo, la pirámide, y otros tres cuerpos de caras iguales.",
+     "ver": "real",
+     "busca": "Kepler platonic solids Harmonices Mundi",
+     "como": "copia"
+    },
+    {
+     "dice": "Y se imaginó que Dios los había colocado uno dentro de otro, como cajas, y que entre ellos giraban las órbitas de los planetas.",
+     "ver": "real",
+     "busca": "Kepler Platonic solid model of the Solar system",
+     "como": "copia"
+    },
+    {
+     "dice": "Cinco espacios, seis planetas.",
+     "ver": "frase",
+     "texto": "CINCO ESPACIOS, SEIS PLANETAS",
+     "busca": "Mysterium Cosmographicum model"
+    },
+    {
+     "dice": "Lo publicó en 1596 en un libro que tituló, sin modestia, El misterio del cosmos.",
+     "ver": "real",
+     "busca": "Mysterium Cosmographicum title page 1596",
+     "como": "copia",
+     "rotulo": "1596 · El misterio del cosmos"
+    },
+    {
+     "dice": "Hoy sabemos que esa idea era falsa. Pero lo importante es lo que encendió en él.",
+     "ver": "stock",
+     "busca": "candle flame dark"
+    },
+    {
+     "dice": "Poco antes, en una carta a su maestro Maestlin, había escrito:",
+     "ver": "stock",
+     "busca": "quill pen writing letter"
+    },
+    {
+     "dice": "quería ser teólogo y estuve inquieto mucho tiempo, pero ahora mira cómo, a través de mi trabajo, Dios es glorificado también en la astronomía.",
+     "ver": "cita",
+     "texto": "Quería ser teólogo y estuve inquieto mucho tiempo. Pero ahora mira cómo, a través de mi trabajo, *Dios es glorificado también en la astronomía*.",
+     "autor": "Johannes Kepler, carta a Maestlin, 1595"
+    },
+    {
+     "dice": "Kepler no había dejado de ser un hombre de fe.",
+     "ver": "real",
+     "busca": "Johannes Kepler portrait 1620",
+     "como": "copia"
+    },
+    {
+     "dice": "Solo había cambiado de templo.",
+     "ver": "stock",
+     "busca": "church interior light old"
+    },
+    {
+     "dice": "Su templo ahora era el cielo.",
+     "ver": "stock",
+     "busca": "starry sky milky way"
+    }
+   ],
+   "gancho": {
+    "dice": "Pero en la tierra, las cosas estaban a punto de ponerse peligrosas.",
+    "ver": "escena",
+    "pide": "soldiers with pikes marching through a muddy town street, late 16th century, smoke in the air",
+    "busca": "old soldiers armor"
+   }
+  },
+  {
+   "titulo": "Expulsado por su fe",
+   "tomas": [
+    {
+     "dice": "Europa estaba partida en dos por la religión.",
+     "ver": "real",
+     "busca": "Reformation woodcut 16th century"
+    },
+    {
+     "dice": "Católicos y protestantes se acusaban, se perseguían y, muy pronto, se matarían en una guerra de treinta años.",
+     "ver": "real",
+     "busca": "Callot Misères de la guerre"
+    },
+    {
+     "dice": "En Graz, el archiduque católico decidió que los protestantes debían convertirse o irse.",
+     "ver": "real",
+     "busca": "Ferdinand II Holy Roman Emperor portrait",
+     "como": "copia"
+    },
+    {
+     "dice": "Kepler era luterano.",
+     "ver": "stock",
+     "busca": "old bible open"
+    },
+    {
+     "dice": "Le ofrecieron quedarse si cambiaba de fe. Se negó.",
+     "ver": "escena",
+     "pide": "a man in a black coat standing before officials at a long table in a candlelit hall, seen from behind",
+     "busca": "old hall candles"
+    },
+    {
+     "dice": "En 1600 tuvo que abandonar la ciudad con su esposa, Barbara, y su hijastra, perdiendo buena parte de lo que tenían.",
+     "ver": "escena",
+     "pide": "a family with a loaded horse cart leaving through a city gate on a cold morning, 1600, seen from behind",
+     "busca": "horse cart road",
+     "rotulo": "Graz · 1600"
+    },
+    {
+     "dice": "Fue a Praga.",
+     "ver": "real",
+     "busca": "Prague Merian",
+     "rotulo": "Praga · 1600"
+    },
+    {
+     "dice": "Allí vivía el astrónomo más famoso de Europa, el danés Tycho Brahe,",
+     "ver": "real",
+     "busca": "Tycho Brahe portrait",
+     "como": "copia"
+    },
+    {
+     "dice": "un noble excéntrico que había perdido parte de la nariz en un duelo",
+     "ver": "real",
+     "busca": "Tycho Brahe 1596",
+     "como": "copia"
+    },
+    {
+     "dice": "y que tenía los datos del cielo más precisos del mundo.",
+     "ver": "real",
+     "busca": "Tycho Brahe mural quadrant",
+     "como": "copia"
+    },
+    {
+     "dice": "Tycho necesitaba la mente de Kepler. Kepler necesitaba los números de Tycho.",
+     "ver": "frase",
+     "texto": "LA MENTE Y LOS NÚMEROS",
+     "busca": "Uraniborg"
+    },
+    {
+     "dice": "Pero desconfiaban el uno del otro, y Tycho le mostraba los datos con cuentagotas.",
+     "ver": "stock",
+     "busca": "old papers locked box"
+    },
+    {
+     "dice": "En octubre de 1601, Tycho enfermó y murió en pocos días.",
+     "ver": "escena",
+     "pide": "a dying nobleman in a canopy bed in a dark 1601 room, people standing around with candles",
+     "busca": "candles dark room",
+     "rotulo": "Praga · octubre de 1601"
+    },
+    {
+     "dice": "Según contaron quienes estaban con él, repetía una frase en su delirio: que no parezca que he vivido en vano.",
+     "ver": "cita",
+     "texto": "Que no parezca que he *vivido en vano*.",
+     "autor": "Tycho Brahe, 1601"
+    },
+    {
+     "dice": "Kepler heredó su puesto de matemático del emperador Rodolfo Segundo.",
+     "ver": "real",
+     "busca": "Rudolf II Hans von Aachen",
+     "como": "copia"
+    },
+    {
+     "dice": "Y heredó algo más valioso: treinta años de observaciones de Marte.",
+     "ver": "real",
+     "busca": "Tycho Brahe observations manuscript",
+     "como": "copia",
+     "alt": "old handwritten numbers"
+    }
+   ],
+   "gancho": {
+    "dice": "Lo que iba a encontrar en esos números le costaría años de lucha.",
+    "ver": "stock",
+    "busca": "red planet mars"
+   }
+  },
+  {
+   "titulo": "La guerra con Marte",
+   "tomas": [
+    {
+     "dice": "Kepler la llamó su guerra con Marte.",
+     "ver": "stock",
+     "busca": "mars planet"
+    },
+    {
+     "dice": "Durante años intentó que la órbita del planeta encajara en un círculo perfecto, como todos creían desde la antigüedad.",
+     "ver": "real",
+     "busca": "Astronomia nova Mars orbit diagram",
+     "como": "copia"
+    },
+    {
+     "dice": "Hizo miles de cálculos a mano, páginas y páginas, sin máquinas de ningún tipo.",
+     "ver": "escena",
+     "pide": "a desk covered in stacks of handwritten pages full of numbers, an ink pot and quill, candle burning low at night",
+     "busca": "handwritten numbers paper"
+    },
+    {
+     "dice": "Y casi lo logró.",
+     "ver": "escena",
+     "pide": "a man's hand holding a quill over a page of calculations, candlelight, close-up",
+     "busca": "quill ink close up"
+    },
+    {
+     "dice": "Su mejor círculo se equivocaba apenas ocho minutos de arco.",
+     "ver": "frase",
+     "texto": "OCHO MINUTOS DE ARCO",
+     "busca": "Astronomia nova Kepler"
+    },
+    {
+     "dice": "Para que te hagas una idea: ocho minutos de arco es más o menos un cuarto del ancho de la Luna llena.",
+     "ver": "stock",
+     "busca": "full moon"
+    },
+    {
+     "dice": "Cualquier otro habría dicho: está bien, es un error de medición.",
+     "ver": "stock",
+     "busca": "old measuring instrument brass"
+    },
+    {
+     "dice": "Pero Kepler confiaba en los datos de Tycho.",
+     "ver": "real",
+     "busca": "Tycho Brahe Astronomiae instauratae mechanica",
+     "como": "copia"
+    },
+    {
+     "dice": "Y escribió una de las frases más importantes de la historia de la ciencia: que esos ocho minutos, por sí solos, abrían el camino para reformar toda la astronomía.",
+     "ver": "cita",
+     "texto": "Estos *ocho minutos*, por sí solos, abrieron el camino para *reformar toda la astronomía*.",
+     "autor": "Johannes Kepler, Astronomía nueva, 1609"
+    },
+    {
+     "dice": "Tiró su círculo a la basura y probó otra forma.",
+     "ver": "escena",
+     "pide": "crumpled paper with drawn circles on a wooden floor beside a desk, candlelight",
+     "busca": "crumpled paper"
+    },
+    {
+     "dice": "Una elipse, un círculo un poco aplastado, con el Sol no en el centro, sino en uno de sus focos.",
+     "ver": "real",
+     "busca": "Kepler first law ellipse diagram",
+     "como": "copia",
+     "alt": "ellipse orbit diagram"
+    },
+    {
+     "dice": "Y todo encajó.",
+     "ver": "frase",
+     "texto": "Y TODO ENCAJÓ",
+     "busca": "Astronomia nova 1609"
+    },
+    {
+     "dice": "Los planetas no giran en círculos. Giran en elipses, y van más rápido cuando están cerca del Sol.",
+     "ver": "stock",
+     "busca": "planets orbit sun space"
+    },
+    {
+     "dice": "Lo publicó en 1609 en su Astronomía nueva.",
+     "ver": "real",
+     "busca": "Astronomia nova title page 1609",
+     "como": "copia",
+     "rotulo": "1609 · Astronomía nueva"
+    },
+    {
+     "dice": "Acababa de cambiar para siempre la forma de entender el cielo.",
+     "ver": "stock",
+     "busca": "night sky stars time lapse"
+    }
+   ],
+   "gancho": {
+    "dice": "Pero el cielo que se ordenaba ante sus ojos contrastaba con una vida que estaba a punto de romperse.",
+    "ver": "escena",
+    "pide": "a lonely man standing at a window at night looking at the stars, a dark room behind him, seen from behind",
+    "busca": "window night stars"
+   }
+  },
+  {
+   "titulo": "1611, el año en que todo se rompió",
+   "tomas": [
+    {
+     "dice": "Antes de la tormenta, Praga le dio a Kepler un último año de luz.",
+     "ver": "real",
+     "busca": "Prague Castle Sadeler",
+     "rotulo": "Praga · 1610"
+    },
+    {
+     "dice": "En 1610, Galileo apuntó un telescopio al cielo y anunció que Júpiter tenía lunas.",
+     "ver": "real",
+     "busca": "Sidereus Nuncius Jupiter moons",
+     "como": "copia"
+    },
+    {
+     "dice": "Muchos sabios se burlaron o ni siquiera quisieron mirar.",
+     "ver": "real",
+     "busca": "Galileo Galilei portrait Sustermans",
+     "como": "copia"
+    },
+    {
+     "dice": "Kepler fue de los primeros en apoyarlo públicamente, con una carta abierta que publicó ese mismo año.",
+     "ver": "real",
+     "busca": "Dissertatio cum Nuncio Sidereo",
+     "como": "copia",
+     "alt": "old letter seal"
+    },
+    {
+     "dice": "Y cuando consiguió un telescopio, lo estudió tan a fondo que escribió un libro explicando cómo funcionan las lentes.",
+     "ver": "real",
+     "busca": "Kepler Dioptrice 1611",
+     "como": "copia",
+     "alt": "antique telescope brass"
+    },
+    {
+     "dice": "Galileo casi no le respondió. Kepler siguió defendiéndolo igual.",
+     "ver": "stock",
+     "busca": "old letters envelopes"
+    },
+    {
+     "dice": "En 1611, Praga se llenó de soldados.",
+     "ver": "escena",
+     "pide": "soldiers with muskets and pikes filling a cobbled square of an old city, smoke, 1611",
+     "busca": "old city square",
+     "rotulo": "Praga · 1611"
+    },
+    {
+     "dice": "El emperador Rodolfo, su protector, fue obligado por su propio hermano a ceder el poder, y murió al año siguiente.",
+     "ver": "real",
+     "busca": "Matthias Holy Roman Emperor portrait",
+     "como": "copia"
+    },
+    {
+     "dice": "Con la guerra llegaron las enfermedades.",
+     "ver": "escena",
+     "pide": "a dim sickroom in 1611 with a small bed and a burning candle, a woman sitting in sorrow",
+     "busca": "candle sad"
+    },
+    {
+     "dice": "El hijo favorito de Kepler, Friedrich, de seis años, murió de viruela, la misma enfermedad que a él le había dañado los ojos.",
+     "ver": "escena",
+     "pide": "a small wooden toy horse on the floor of an empty dark room, candlelight",
+     "busca": "wooden toy"
+    },
+    {
+     "dice": "Pocos meses después murió su esposa, Barbara.",
+     "ver": "escena",
+     "pide": "a funeral procession of a few mourners in black walking through a snowy churchyard, 1611",
+     "busca": "cemetery fog"
+    },
+    {
+     "dice": "Kepler quedó solo con dos hijos pequeños, sin protector y sin sueldo seguro.",
+     "ver": "stock",
+     "busca": "empty chair window"
+    },
+    {
+     "dice": "Se mudó a Linz, en Austria, como profesor.",
+     "ver": "real",
+     "busca": "Linz Merian",
+     "rotulo": "Linz · 1612"
+    },
+    {
+     "dice": "Y un tiempo después hizo algo muy suyo: para elegir una nueva esposa, analizó a once candidatas, una por una, en una larga carta a un amigo,",
+     "ver": "escena",
+     "pide": "a long handwritten letter with a numbered list on a desk, a quill and inkpot, warm candlelight",
+     "busca": "old letter handwriting"
+    },
+    {
+     "dice": "con sus virtudes y defectos, como quien compara órbitas.",
+     "ver": "stock",
+     "busca": "old scale balance"
+    },
+    {
+     "dice": "Eligió a Susanna, una joven huérfana y humilde. Fue un buen matrimonio.",
+     "ver": "escena",
+     "pide": "a modest 17th century wedding in a small church, a young bride and groom seen from behind",
+     "busca": "old church wedding"
+    },
+    {
+     "dice": "Pero los años no le dieron respiro: varios de los hijos que tuvieron murieron siendo muy pequeños.",
+     "ver": "stock",
+     "busca": "candle extinguished smoke"
+    },
+    {
+     "dice": "Kepler seguía calculando. Era su forma de no hundirse.",
+     "ver": "escena",
+     "pide": "a tired man writing at a cluttered desk late at night, face hidden in shadow, papers everywhere",
+     "busca": "desk candle night"
+    },
+    {
+     "dice": "Mientras afuera todo se desordenaba, en el cielo encontraba un orden que no fallaba.",
+     "ver": "stock",
+     "busca": "star trails night sky"
+    }
+   ],
+   "gancho": {
+    "dice": "Entonces llegó la carta que nadie quiere recibir.",
+    "ver": "escena",
+    "pide": "a sealed letter with a red wax seal on a dark wooden table, candlelight",
+    "busca": "wax seal letter"
+   }
+  },
+  {
+   "titulo": "La acusación",
+   "tomas": [
+    {
+     "dice": "En 1615, en Leonberg, el pueblo donde vivía la madre de Kepler,",
+     "ver": "real",
+     "busca": "Leonberg Merian",
+     "rotulo": "Leonberg · 1615"
+    },
+    {
+     "dice": "una vecina llamada Ursula Reinbold empezó a decir que Katharina la había envenenado con una bebida.",
+     "ver": "escena",
+     "pide": "two women arguing in a narrow street of a German village, one pointing an accusing finger, 1615",
+     "busca": "village street old"
+    },
+    {
+     "dice": "Katharina tenía unos sesenta y ocho años.",
+     "ver": "escena",
+     "pide": "an old peasant woman in a headscarf sitting alone by a hearth, face partly in shadow",
+     "busca": "old woman hands"
+    },
+    {
+     "dice": "Era viuda, curaba con hierbas, hablaba de más y se peleaba con medio pueblo.",
+     "ver": "stock",
+     "busca": "dried herbs bundles"
+    },
+    {
+     "dice": "Justo el tipo de mujer que, en aquella Europa, terminaba señalada.",
+     "ver": "real",
+     "busca": "Hexen Holzschnitt 1555"
+    },
+    {
+     "dice": "Pronto se sumaron otras voces.",
+     "ver": "escena",
+     "pide": "villagers whispering in a group in the square of a German village, suspicious looks, 1615",
+     "busca": "crowd shadows"
+    },
+    {
+     "dice": "Que un niño se había enfermado después de que ella lo tocara.",
+     "ver": "escena",
+     "pide": "a sick child in a small bed in a peasant house, candlelight",
+     "busca": "sick child bed old"
+    },
+    {
+     "dice": "Que unos animales habían muerto.",
+     "ver": "escena",
+     "pide": "a dead cow lying in a muddy barnyard under a grey sky",
+     "busca": "barn old"
+    },
+    {
+     "dice": "Que entraba a las casas cerradas.",
+     "ver": "stock",
+     "busca": "old wooden door lock"
+    },
+    {
+     "dice": "Cada desgracia del pueblo empezó a tener un culpable.",
+     "ver": "stock",
+     "busca": "shadows dark alley"
+    },
+    {
+     "dice": "Y para empeorar las cosas, según cuentan los historiadores que estudiaron las actas,",
+     "ver": "stock",
+     "busca": "old documents archive"
+    },
+    {
+     "dice": "Katharina intentó arreglar el asunto ofreciéndole una copa de plata al funcionario local.",
+     "ver": "escena",
+     "pide": "an old woman offering a silver goblet to a stern official sitting at a desk, 17th century office",
+     "busca": "silver goblet"
+    },
+    {
+     "dice": "Eso solo la hundió más.",
+     "ver": "stock",
+     "busca": "rain dark"
+    },
+    {
+     "dice": "En esos años, en el sur de Alemania, miles de personas fueron juzgadas por brujería, y muchas terminaron en la hoguera.",
+     "ver": "real",
+     "busca": "Hexenprozess Holzschnitt",
+     "alt": "fire flames dark"
+    },
+    {
+     "dice": "Kepler, el matemático del emperador, recibió la noticia lejos, en Linz.",
+     "ver": "real",
+     "busca": "Johannes Kepler 1620 portrait",
+     "como": "copia",
+     "rotulo": "Linz"
+    },
+    {
+     "dice": "Sabía lo que podía pasar.",
+     "ver": "stock",
+     "busca": "burning fire dark"
+    }
+   ],
+   "gancho": {
+    "dice": "Y sabía otra cosa: que algo escrito por él mismo podía estar en manos de los acusadores.",
+    "ver": "real",
+    "busca": "Kepler Somnium",
+    "como": "copia"
+   }
+  },
+  {
+   "titulo": "El sueño de la Luna",
+   "tomas": [
+    {
+     "dice": "Años antes, hacia 1608, Kepler había escrito una historia extraña. La llamó Sueño.",
+     "ver": "real",
+     "busca": "Somnium Kepler 1634",
+     "como": "copia",
+     "rotulo": "1608 · Sueño"
+    },
+    {
+     "dice": "En ella, un joven llamado Duracoto vive con su madre, Fiolxhilde, una mujer sabia que vende hierbas y que puede llamar a un espíritu.",
+     "ver": "escena",
+     "pide": "an old wise woman with herbs in a stone hut on a cold northern island, a young man beside her, firelight",
+     "busca": "herbs fire hut"
+    },
+    {
+     "dice": "Ese espíritu los lleva de viaje a la Luna,",
+     "ver": "escena",
+     "pide": "a vast moonlit sky over a dark sea, the full moon huge on the horizon, dreamlike",
+     "busca": "moon over sea"
+    },
+    {
+     "dice": "y desde allí el joven describe cómo se vería la Tierra girando en el cielo.",
+     "ver": "real",
+     "busca": "Galileo Sidereus Nuncius moon drawings",
+     "como": "copia"
+    },
+    {
+     "dice": "Era, en realidad, un argumento científico disfrazado de cuento: una manera de explicar que la Tierra se mueve, mirándola desde otro mundo.",
+     "ver": "stock",
+     "busca": "earth from moon"
+    },
+    {
+     "dice": "Hoy muchos lo consideran uno de los primeros relatos de ciencia ficción de la historia.",
+     "ver": "frase",
+     "texto": "UNO DE LOS PRIMEROS RELATOS DE CIENCIA FICCIÓN",
+     "busca": "Kepler Somnium"
+    },
+    {
+     "dice": "Kepler nunca lo publicó en vida.",
+     "ver": "stock",
+     "busca": "old manuscript pages"
+    },
+    {
+     "dice": "Pero copias del manuscrito circularon.",
+     "ver": "escena",
+     "pide": "hands passing a bundle of handwritten pages in a dim tavern, 17th century",
+     "busca": "old manuscript hands"
+    },
+    {
+     "dice": "Y piénsalo un momento:",
+     "ver": "stock",
+     "busca": "candle flame dark"
+    },
+    {
+     "dice": "un hijo que escribe sobre una madre que sabe de hierbas y habla con espíritus,",
+     "ver": "escena",
+     "pide": "an old woman grinding herbs in a mortar by a window, seen from behind",
+     "busca": "mortar pestle herbs"
+    },
+    {
+     "dice": "mientras su madre real, que sabe de hierbas, es acusada de hechicera.",
+     "ver": "escena",
+     "pide": "villagers pointing at an old woman standing alone in a muddy street, 1615",
+     "busca": "old woman alone"
+    },
+    {
+     "dice": "Años más tarde, en las notas que agregó al texto, Kepler sospechó que su sueño había dado munición a quienes hablaban contra ella.",
+     "ver": "real",
+     "busca": "Kepler Somnium notes 1634",
+     "como": "copia",
+     "alt": "old book notes margin"
+    },
+    {
+     "dice": "No sabemos si fue así. Pero él lo cargó como una culpa.",
+     "ver": "stock",
+     "busca": "rain window night"
+    }
+   ],
+   "gancho": {
+    "dice": "Mientras tanto, la acusación se convirtió en un proceso. Y el proceso, en una celda.",
+    "ver": "escena",
+    "pide": "a heavy iron-bound wooden prison door in a stone wall, a torch beside it",
+    "busca": "prison door old"
+   }
+  },
+  {
+   "titulo": "En cadenas",
+   "tomas": [
+    {
+     "dice": "En agosto de 1620, Katharina fue arrestada.",
+     "ver": "escena",
+     "pide": "armed bailiffs at the door of a small half-timbered house at dawn, an old woman being taken away, seen from behind",
+     "busca": "old house door",
+     "rotulo": "Leonberg · agosto de 1620"
+    },
+    {
+     "dice": "La llevaron a Güglingen y la encerraron encadenada.",
+     "ver": "real",
+     "busca": "Güglingen Merian",
+     "rotulo": "Güglingen",
+     "alt": "old village tower"
+    },
+    {
+     "dice": "Tenía más de setenta años.",
+     "ver": "escena",
+     "pide": "an old woman's wrinkled hands with an iron shackle on the wrist, straw floor, close-up",
+     "busca": "rusty chains"
+    },
+    {
+     "dice": "Estuvo así catorce meses, y su familia tuvo que pagar incluso a los guardias que la vigilaban.",
+     "ver": "escena",
+     "pide": "two guards playing dice at a table beside a prison cell door, candlelight, 1620",
+     "busca": "old coins table"
+    },
+    {
+     "dice": "Kepler podría haberse quedado lejos, cuidando su nombre y su puesto.",
+     "ver": "stock",
+     "busca": "old road fog"
+    },
+    {
+     "dice": "No lo hizo.",
+     "ver": "frase",
+     "texto": "NO LO HIZO",
+     "busca": "Johannes Kepler 1627 portrait"
+    },
+    {
+     "dice": "Dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes para defenderla.",
+     "ver": "escena",
+     "pide": "a man on horseback crossing a wooden bridge over a river at dusk, 1620, seen from behind",
+     "busca": "horse bridge"
+    },
+    {
+     "dice": "Leyó cada acusación. Respondió cada testimonio.",
+     "ver": "escena",
+     "pide": "stacks of legal documents tied with string on a table, a man's hand turning a page, candlelight",
+     "busca": "old legal documents"
+    },
+    {
+     "dice": "Escribió, con la paciencia con la que había calculado la órbita de Marte, una defensa larga y minuciosa, punto por punto,",
+     "ver": "escena",
+     "pide": "a long handwritten defense document with numbered points, quill resting on it, candle",
+     "busca": "handwriting quill"
+    },
+    {
+     "dice": "para mostrar que cada desgracia del pueblo tenía una explicación natural.",
+     "ver": "stock",
+     "busca": "old book light"
+    },
+    {
+     "dice": "El hombre que había demostrado que el cielo obedece leyes intentaba demostrar, ahora, que la tierra también.",
+     "ver": "frase",
+     "texto": "EL CIELO OBEDECE LEYES. LA TIERRA TAMBIÉN",
+     "busca": "Astronomia nova title page 1609"
+    },
+    {
+     "dice": "Que un niño enfermo es un niño enfermo.",
+     "ver": "stock",
+     "busca": "child hand bed"
+    },
+    {
+     "dice": "Que una vaca muerta es una vaca muerta.",
+     "ver": "stock",
+     "busca": "cow field fog"
+    },
+    {
+     "dice": "Que el miedo no es una prueba.",
+     "ver": "frase",
+     "texto": "EL MIEDO NO ES UNA PRUEBA"
+    },
+    {
+     "dice": "El caso no se decidió en el pueblo.",
+     "ver": "stock",
+     "busca": "old documents wax seal"
+    },
+    {
+     "dice": "Los papeles del proceso, con la defensa que había preparado Kepler, fueron enviados a los juristas de la Universidad de Tubinga,",
+     "ver": "real",
+     "busca": "Tübingen Merian",
+     "rotulo": "Tubinga"
+    },
+    {
+     "dice": "la misma universidad donde él había estudiado para ser pastor.",
+     "ver": "real",
+     "busca": "Tübinger Stift"
+    },
+    {
+     "dice": "Ellos tendrían la última palabra. Y su decisión fue a la vez un alivio y una amenaza.",
+     "ver": "stock",
+     "busca": "scales of justice old"
+    }
+   ],
+   "gancho": {
+    "dice": "Y lo más asombroso es lo que publicó justo en medio de esa pesadilla.",
+    "ver": "real",
+    "busca": "Harmonices Mundi 1619 title page",
+    "como": "copia"
+   }
+  },
+  {
+   "titulo": "La música de los planetas",
+   "tomas": [
+    {
+     "dice": "Para entender la tercera ley no hacen falta fórmulas.",
+     "ver": "stock",
+     "busca": "planets solar system"
+    },
+    {
+     "dice": "Mercurio, el planeta más cercano al Sol, da una vuelta completa en unos ochenta y ocho días.",
+     "ver": "stock",
+     "busca": "mercury planet sun"
+    },
+    {
+     "dice": "La Tierra tarda un año.",
+     "ver": "stock",
+     "busca": "earth from space"
+    },
+    {
+     "dice": "Saturno, el más lejano que se conocía, tarda casi treinta años.",
+     "ver": "stock",
+     "busca": "saturn planet"
+    },
+    {
+     "dice": "Kepler encontró la regla exacta que une esos tiempos con esas distancias. Una sola regla, para todos los planetas.",
+     "ver": "stock",
+     "busca": "orbits diagram"
+    },
+    {
+     "dice": "Como si el universo entero hubiera sido afinado con el mismo diapasón.",
+     "ver": "stock",
+     "busca": "tuning fork"
+    },
+    {
+     "dice": "En 1619, con el proceso contra su madre en marcha, Kepler publicó La armonía del mundo.",
+     "ver": "real",
+     "busca": "Harmonices Mundi 1619",
+     "como": "copia",
+     "rotulo": "1619 · La armonía del mundo"
+    },
+    {
+     "dice": "Allí está su tercera ley, la que encontró en mayo de 1618:",
+     "ver": "real",
+     "busca": "Harmonices mundi third law page",
+     "como": "copia",
+     "alt": "old book page numbers"
+    },
+    {
+     "dice": "el tiempo que tarda un planeta en dar la vuelta al Sol está unido, con una regla exacta, a su distancia.",
+     "ver": "frase",
+     "texto": "UNA SOLA REGLA PARA TODOS LOS PLANETAS",
+     "busca": "Harmonices Mundi"
+    },
+    {
+     "dice": "Cuanto más lejos, más lento, siempre en la misma proporción.",
+     "ver": "stock",
+     "busca": "planets orbit"
+    },
+    {
+     "dice": "Pero ese libro no habla solo de números.",
+     "ver": "stock",
+     "busca": "old music sheet"
+    },
+    {
+     "dice": "Kepler estaba convencido de que el universo era una gran pieza de música.",
+     "ver": "escena",
+     "pide": "a starry night sky above an old organ in a dark cathedral, dreamlike, 17th century",
+     "busca": "cathedral organ"
+    },
+    {
+     "dice": "Que cada planeta, al acelerar y frenar en su elipse, cantaba una melodía que nadie oye pero que se puede calcular.",
+     "ver": "stock",
+     "busca": "night sky stars"
+    },
+    {
+     "dice": "Y escribió las notas de cada uno.",
+     "ver": "real",
+     "busca": "Harmonices Mundi planetary melodies",
+     "como": "copia",
+     "alt": "old sheet music"
+    },
+    {
+     "dice": "Saturno, grave. Mercurio, agudo y veloz.",
+     "ver": "stock",
+     "busca": "piano keys dark"
+    },
+    {
+     "dice": "¿Y la Tierra? Kepler escribió que la Tierra canta mi, fa, mi.",
+     "ver": "cita",
+     "texto": "La Tierra canta *mi, fa, mi*.",
+     "autor": "Johannes Kepler, La armonía del mundo, 1619"
+    },
+    {
+     "dice": "Y añadió que, por esas sílabas, se podía adivinar que en nuestro hogar reinan la miseria y el hambre.",
+     "ver": "stock",
+     "busca": "earth night"
+    },
+    {
+     "dice": "Mi de miseria. Fa de fames, hambre en latín.",
+     "ver": "frase",
+     "texto": "MI DE MISERIA. FA DE FAMES"
+    },
+    {
+     "dice": "Lo escribió un hombre con su madre encadenada, en un continente que empezaba a arder en guerra.",
+     "ver": "escena",
+     "pide": "a burning village on the horizon at dusk, smoke over fields, 1619",
+     "busca": "fire smoke field"
+    }
+   ],
+   "gancho": {
+    "dice": "Unos meses después, a su madre la llevaron frente al verdugo.",
+    "ver": "escena",
+    "pide": "an executioner in a dark hood standing in a stone room lit by a brazier, seen from a distance",
+    "busca": "dark room fire"
+   }
+  },
+  {
+   "titulo": "Frente a los instrumentos",
+   "tomas": [
+    {
+     "dice": "En septiembre de 1621, el tribunal decidió un último paso.",
+     "ver": "real",
+     "busca": "Güglingen Merian",
+     "rotulo": "Güglingen · septiembre de 1621",
+     "alt": "old court room"
+    },
+    {
+     "dice": "No la torturarían, pero la llevarían ante el verdugo para que viera los instrumentos de tortura y le explicarían, uno por uno, para qué servían.",
+     "ver": "escena",
+     "pide": "iron torture tools laid out on a wooden table in a dark cellar, a single torch",
+     "busca": "old iron tools"
+    },
+    {
+     "dice": "Era una forma de quebrar a los acusados por el miedo.",
+     "ver": "real",
+     "busca": "Daumenschraube",
+     "alt": "rusty iron chains"
+    },
+    {
+     "dice": "Muchos confesaban ahí mismo cualquier cosa.",
+     "ver": "stock",
+     "busca": "dark shadows"
+    },
+    {
+     "dice": "Katharina tenía setenta y cuatro años.",
+     "ver": "escena",
+     "pide": "an old woman in a plain dress standing in a dark stone room facing a hooded man, seen from behind",
+     "busca": "old woman shadow"
+    },
+    {
+     "dice": "Según las actas del proceso, respondió que podían hacer con ella lo que quisieran, que aunque le arrancaran las venas una por una, no tenía nada que confesar.",
+     "ver": "cita",
+     "texto": "Hagan conmigo lo que quieran. Aunque me *arranquen las venas una por una*, no tengo *nada que confesar*.",
+     "autor": "Katharina Kepler, 1621"
+    },
+    {
+     "dice": "Y se puso a rezar el Padrenuestro.",
+     "ver": "escena",
+     "pide": "an old woman's hands clasped in prayer, close-up, candlelight",
+     "busca": "praying hands"
+    },
+    {
+     "dice": "No confesó.",
+     "ver": "frase",
+     "texto": "NO CONFESÓ"
+    },
+    {
+     "dice": "En octubre de 1621, después de catorce meses encadenada, fue liberada.",
+     "ver": "escena",
+     "pide": "an old woman walking out of a dark stone doorway into morning light, seen from behind",
+     "busca": "door light"
+    },
+    {
+     "dice": "Su hijo había ganado.",
+     "ver": "frase",
+     "texto": "SU HIJO HABÍA GANADO",
+     "busca": "Johannes Kepler 1627 portrait"
+    },
+    {
+     "dice": "Pero no pudo volver tranquila a su pueblo, donde algunos todavía querían verla muerta.",
+     "ver": "escena",
+     "pide": "a German village street at dusk with people watching from windows and doorways",
+     "busca": "village dusk"
+    },
+    {
+     "dice": "Murió en abril de 1622, seis meses después de salir libre.",
+     "ver": "stock",
+     "busca": "candle extinguished"
+    },
+    {
+     "dice": "Piénsalo.",
+     "ver": "stock",
+     "busca": "candle flame"
+    },
+    {
+     "dice": "En aquellos años, miles de mujeres como Katharina, viudas, pobres, con mal carácter o con fama de curanderas, pasaron por procesos así.",
+     "ver": "real",
+     "busca": "Hexenverbrennung Holzschnitt"
+    },
+    {
+     "dice": "La mayoría no tenía a nadie que leyera las acusaciones una por una ni que escribiera su defensa.",
+     "ver": "stock",
+     "busca": "old documents"
+    },
+    {
+     "dice": "Katharina tuvo a un hijo que había aprendido a desconfiar de cualquier conclusión que no estuviera respaldada por los datos.",
+     "ver": "escena",
+     "pide": "a man reading documents by candlelight, his face hidden in shadow, papers covered in notes",
+     "busca": "reading candlelight"
+    },
+    {
+     "dice": "Ese hijo no cambió el mundo de los juicios por brujería.",
+     "ver": "stock",
+     "busca": "fire embers"
+    },
+    {
+     "dice": "Pero salvó a su madre.",
+     "ver": "frase",
+     "texto": "PERO SALVÓ A SU MADRE",
+     "busca": "Johannes Kepler 1610 portrait"
+    }
+   ],
+   "gancho": {
+    "dice": "Kepler había salvado a su madre de la hoguera. Pero su propia iglesia le tenía reservada otra herida.",
+    "ver": "stock",
+    "busca": "church interior dark"
+   }
+  },
+  {
+   "titulo": "Excluido de su propia iglesia",
+   "tomas": [
+    {
+     "dice": "Kepler había perdido su casa en Graz por negarse a dejar de ser luterano.",
+     "ver": "stock",
+     "busca": "old house ruins"
+    },
+    {
+     "dice": "Y sin embargo, en Linz, el pastor de su propia iglesia le negó la comunión.",
+     "ver": "real",
+     "busca": "Linz Merian",
+     "rotulo": "Linz"
+    },
+    {
+     "dice": "¿El motivo? Kepler no aceptaba firmar un documento que todos los luteranos debían aceptar,",
+     "ver": "real",
+     "busca": "Formula of Concord 1580 title page",
+     "como": "copia",
+     "alt": "old document signature"
+    },
+    {
+     "dice": "porque tenía dudas sinceras sobre un punto de la doctrina. No quería mentir sobre lo que creía.",
+     "ver": "stock",
+     "busca": "old bible"
+    },
+    {
+     "dice": "Los católicos lo habían echado por ser protestante. Los protestantes lo apartaron por pensar demasiado.",
+     "ver": "frase",
+     "texto": "APARTADO POR PENSAR DEMASIADO",
+     "busca": "Johannes Kepler portrait 1620"
+    },
+    {
+     "dice": "Y aun así, nunca dejó de creer.",
+     "ver": "stock",
+     "busca": "church light rays"
+    },
+    {
+     "dice": "Se le atribuye una frase que resume su vida entera: Dios mío, estoy pensando tus pensamientos después de ti.",
+     "ver": "frase",
+     "texto": "PENSANDO TUS PENSAMIENTOS DESPUÉS DE TI"
+    },
+    {
+     "dice": "Para Kepler, cada ley que descubría no era un golpe contra la fe.",
+     "ver": "real",
+     "busca": "God as architect Bible moralisee",
+     "como": "copia"
+    },
+    {
+     "dice": "Era una página más del libro que Dios había escrito con números.",
+     "ver": "stock",
+     "busca": "old book pages"
+    },
+    {
+     "dice": "La geometría, decía, existía antes de la creación, y era eterna como la mente de Dios.",
+     "ver": "real",
+     "busca": "Harmonices Mundi geometric figures",
+     "como": "copia",
+     "alt": "geometry drawing compass"
+    },
+    {
+     "dice": "Kepler tampoco era un hombre sin contradicciones.",
+     "ver": "real",
+     "busca": "Johannes Kepler 1627 portrait",
+     "como": "copia"
+    },
+    {
+     "dice": "Para ganarse la vida hacía horóscopos para nobles y emperadores, aunque desconfiaba de casi todo lo que la astrología prometía.",
+     "ver": "real",
+     "busca": "Kepler horoscope Wallenstein",
+     "como": "copia",
+     "alt": "zodiac old"
+    },
+    {
+     "dice": "Se le atribuye una frase sobre eso: que la astrología es la hija tonta de la astronomía, pero que la madre sabia no podría vivir sin ella.",
+     "ver": "frase",
+     "texto": "LA HIJA TONTA DE LA ASTRONOMÍA"
+    },
+    {
+     "dice": "Era su manera de decir que de las predicciones salía el pan, y del cielo verdadero salía la verdad.",
+     "ver": "stock",
+     "busca": "bread table old"
+    }
+   ],
+   "gancho": {
+    "dice": "Pero la gran guerra ya había empezado, y no iba a dejarle terminar en paz su última obra.",
+    "ver": "real",
+    "busca": "Callot Les Grandes Misères de la guerre"
+   }
+  },
+  {
+   "titulo": "Las tablas y la guerra",
+   "tomas": [
+    {
+     "dice": "Desde 1618 Europa ardía en la que después se llamaría la Guerra de los Treinta Años.",
+     "ver": "real",
+     "busca": "Thirty Years War battle engraving",
+     "rotulo": "1618 · Guerra de los Treinta Años"
+    },
+    {
+     "dice": "Kepler trabajaba en su obra más útil: las Tablas Rudolfinas,",
+     "ver": "real",
+     "busca": "Tabulae Rudolphinae frontispiece",
+     "como": "copia"
+    },
+    {
+     "dice": "con las que cualquier astrónomo podría calcular dónde estaría cada planeta en cualquier fecha.",
+     "ver": "real",
+     "busca": "Tabulae Rudolphinae table page",
+     "como": "copia",
+     "alt": "old table numbers"
+    },
+    {
+     "dice": "En 1626, en Linz, la ciudad fue sitiada durante un levantamiento de campesinos, y el taller donde imprimía su obra se quemó.",
+     "ver": "escena",
+     "pide": "a burning printing workshop at night in an old town, wooden press in flames, 1626",
+     "busca": "fire night",
+     "rotulo": "Linz · 1626"
+    },
+    {
+     "dice": "Kepler tuvo que irse otra vez.",
+     "ver": "stock",
+     "busca": "old road fog"
+    },
+    {
+     "dice": "Terminó de imprimir las tablas en Ulm, en 1627.",
+     "ver": "real",
+     "busca": "Ulm Merian",
+     "rotulo": "Ulm · 1627"
+    },
+    {
+     "dice": "Con ellas predijo que Mercurio pasaría por delante del Sol en noviembre de 1631.",
+     "ver": "real",
+     "busca": "transit of Mercury",
+     "alt": "sun dark"
+    },
+    {
+     "dice": "Y así fue: el astrónomo francés Pierre Gassendi lo observó desde París, exactamente como Kepler había anunciado.",
+     "ver": "real",
+     "busca": "Pierre Gassendi portrait",
+     "como": "copia",
+     "rotulo": "París · 1631"
+    },
+    {
+     "dice": "Pero Kepler no llegó a verlo. Para entonces llevaba un año muerto.",
+     "ver": "frase",
+     "texto": "NO LLEGÓ A VERLO"
+    },
+    {
+     "dice": "Sin el emperador que lo protegía y con el sueldo siempre atrasado,",
+     "ver": "stock",
+     "busca": "old coins"
+    },
+    {
+     "dice": "en 1628 Kepler aceptó trabajar para Wallenstein, el general más poderoso del ejército imperial,",
+     "ver": "real",
+     "busca": "Wallenstein portrait van Dyck",
+     "como": "copia"
+    },
+    {
+     "dice": "que lo instaló en Sagan, en Silesia.",
+     "ver": "real",
+     "busca": "Sagan Merian",
+     "rotulo": "Sagan · 1628",
+     "alt": "old castle"
+    },
+    {
+     "dice": "Wallenstein quería horóscopos.",
+     "ver": "stock",
+     "busca": "zodiac astrology old"
+    },
+    {
+     "dice": "Kepler quería tiempo y una imprenta para seguir trabajando.",
+     "ver": "escena",
+     "pide": "a wooden printing press in a dim workshop with freshly printed pages hanging to dry, 17th century",
+     "busca": "old printing press"
+    },
+    {
+     "dice": "Pero el dinero prometido tampoco llegó.",
+     "ver": "stock",
+     "busca": "empty purse coins"
+    }
+   ],
+   "gancho": {
+    "dice": "Su último viaje empezó por una deuda.",
+    "ver": "escena",
+    "pide": "an old man on a thin horse riding alone along a cold road in late autumn, bare trees, 1630, seen from behind",
+    "busca": "autumn road"
+   }
+  },
+  {
+   "titulo": "Las sombras de la tierra",
+   "tomas": [
+    {
+     "dice": "En el otoño de 1630, Kepler salió a caballo hacia Ratisbona, donde estaba reunida la corte imperial.",
+     "ver": "escena",
+     "pide": "a lone rider approaching a walled city with a stone bridge over a wide river, autumn 1630",
+     "busca": "old stone bridge river",
+     "rotulo": "Ratisbona · 1630"
+    },
+    {
+     "dice": "Iba a reclamar los sueldos que le debían desde hacía años. Necesitaba ese dinero para su familia.",
+     "ver": "stock",
+     "busca": "old letters"
+    },
+    {
+     "dice": "Llegó enfermo, con fiebre, y murió el 15 de noviembre.",
+     "ver": "escena",
+     "pide": "a sickbed in a rented room, a candle burning down, an empty chair, November 1630",
+     "busca": "candle burning down"
+    },
+    {
+     "dice": "Lo enterraron en un cementerio de la ciudad.",
+     "ver": "real",
+     "busca": "Regensburg Merian 1644"
+    },
+    {
+     "dice": "Pocos años después, la guerra arrasó ese lugar, y nadie volvió a saber dónde estaban sus restos.",
+     "ver": "real",
+     "busca": "Callot Misères de la guerre"
+    },
+    {
+     "dice": "Pero quedaron las palabras que él mismo había preparado para su tumba. Decían:",
+     "ver": "stock",
+     "busca": "old stone inscription"
+    },
+    {
+     "dice": "medí los cielos, ahora mido las sombras de la tierra. Mi mente era del cielo, la sombra de mi cuerpo yace aquí.",
+     "ver": "cita",
+     "texto": "Medí los cielos, ahora mido *las sombras de la tierra*. Mi mente era del cielo, la sombra de mi cuerpo yace aquí.",
+     "autor": "Johannes Kepler, su epitafio"
+    },
+    {
+     "dice": "¿Te acuerdas de la pregunta del principio? Qué escribe un hombre que midió el cielo cuando sabe que va a desaparecer bajo la tierra.",
+     "ver": "stock",
+     "busca": "starry sky"
+    },
+    {
+     "dice": "Kepler respondió con calma.",
+     "ver": "stock",
+     "busca": "calm night sky"
+    },
+    {
+     "dice": "Su cuerpo era sombra. Su mente pertenecía al cielo que había pasado la vida entendiendo.",
+     "ver": "frase",
+     "texto": "SU MENTE PERTENECÍA AL CIELO",
+     "busca": "Keplerdenkmal Regensburg"
+    },
+    {
+     "dice": "Un niño casi ciego que vio un cometa de la mano de su madre.",
+     "ver": "escena",
+     "pide": "a woman and a small boy on a hill at night, seen from behind, a bright comet in the sky",
+     "busca": "comet night"
+    },
+    {
+     "dice": "Un hombre que, años después, soltó todo para ir a sacarla de la celda.",
+     "ver": "escena",
+     "pide": "a man standing at an open prison door with light streaming in, seen from behind",
+     "busca": "door light dark"
+    },
+    {
+     "dice": "Para Kepler, buscar las leyes del cielo y buscar a Dios nunca fueron dos caminos. Era el mismo, y lo recorrió hasta el final.",
+     "ver": "stock",
+     "busca": "milky way stars"
+    },
+    {
+     "dice": "Si esta historia te dejó pensando, quédate: en este canal contamos lo que los genios vivieron lejos de los libros.",
+     "ver": "real",
+     "busca": "Johannes Kepler 1610 portrait",
+     "como": "copia"
+    }
+   ]
   }
  ]
 }

@@ -79,8 +79,28 @@ def golpe(seg=1.8) -> list[float]:
     return out
 
 
+def papel(seg=0.42, semilla=5) -> list[float]:
+    """Una hoja que se desliza sobre la mesa: ruido agudo y suave con algunos crujidos (pura)."""
+    rnd = random.Random(semilla)
+    n = int(seg * RATE)
+    out, lp, hp_prev, x_prev = [], 0.0, 0.0, 0.0
+    for i in range(n):
+        t = i / n
+        env = math.sin(math.pi * min(1.0, t * 1.4)) ** 1.5 * (1 - t) ** 0.6
+        x = rnd.uniform(-1, 1) * (3.0 if rnd.random() < 0.004 else 1.0)
+        hp = 0.92 * (hp_prev + x - x_prev)   # se quitan los graves: suena a papel, no a viento
+        hp_prev, x_prev = hp, x
+        lp += 0.5 * (hp - lp)
+        out.append(lp * env)
+    return out
+
+
 def efectos(carpeta: Path) -> dict:
-    return {"barrido": str(_wav(carpeta / "barrido.wav", barrido())), "golpe": str(_wav(carpeta / "golpe.wav", golpe()))}
+    return {"barrido": str(_wav(carpeta / "barrido.wav", barrido())), "golpe": str(_wav(carpeta / "golpe.wav", golpe())),
+            "zumbido": str(_wav(carpeta / "zumbido.wav", barrido(0.5, 9))), "papel": str(_wav(carpeta / "papel.wav", papel()))}
+
+
+VOLUMEN = {"barrido": 0.35, "golpe": 0.35, "zumbido": 0.2, "papel": 0.16}
 
 
 # ------------------------------------------------------------------ música de fondo
@@ -186,6 +206,37 @@ def musica(carpeta: Path, seg: float, semilla: str = "") -> tuple[str | None, li
 
 
 # ------------------------------------------------------------------ la mezcla final
+def pista_efectos(eventos: list[tuple[float, str]], fx: dict, salida: Path) -> Path:
+    """Una pista mono con cada efecto en su segundo, ya con su volumen (numpy si está; si no, Python puro)."""
+    sonidos = {}
+    for tipo, ruta in fx.items():
+        with wave.open(ruta) as w:
+            crudo = w.readframes(w.getnframes())
+        sonidos[tipo] = [v / 32768 * VOLUMEN.get(tipo, 0.3) for v in struct.unpack(f"<{len(crudo) // 2}h", crudo)]
+    fin = max(int((s + 2.5) * RATE) for s, _ in eventos)
+    try:
+        import numpy as np
+        pista = np.zeros(fin, dtype=np.float32)
+        for s, t in eventos:
+            x = np.array(sonidos[t], dtype=np.float32)
+            i = max(0, int(s * RATE))
+            pista[i:i + len(x)] += x[:fin - i]
+        datos = (np.clip(pista, -1, 1) * 32767).astype("<i2").tobytes()
+    except ImportError:
+        pista = [0.0] * fin
+        for s, t in eventos:
+            i = max(0, int(s * RATE))
+            for j, v in enumerate(sonidos[t][:fin - i]):
+                pista[i + j] += v
+        datos = b"".join(struct.pack("<h", int(max(-1, min(1, v)) * 32767)) for v in pista)
+    with wave.open(str(salida), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(RATE)
+        w.writeframes(datos)
+    return salida
+
+
 def mezclar(video: Path, voz: Path, salida: Path, fondo: str | None = None, eventos: list[tuple[float, str]] = (),
             fx: dict | None = None, nivel_musica: float = 0.22) -> None:
     """Voz al frente; la música de fondo baja sola cuando se habla (y sube en las pausas); golpes en los eventos
@@ -202,24 +253,13 @@ def mezclar(video: Path, voz: Path, salida: Path, fondo: str | None = None, even
         n += 1
     else:
         filtros[0] = "[1:a]aformat=sample_rates=44100:channel_layouts=stereo[v]"
-    if fx and eventos:
-        usados = sorted({tipo for _, tipo in eventos})
-        idx = {}
-        for tipo in usados:
-            entradas += ["-i", fx[tipo]]
-            idx[tipo] = n
-            n += 1
-        cuantos = {t: sum(1 for _, x in eventos if x == t) for t in usados}
-        for t in usados:
-            etiquetas = "".join(f"[{t}{i}]" for i in range(cuantos[t]))
-            filtros.append(f"[{idx[t]}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.35,asplit={cuantos[t]}{etiquetas}" if cuantos[t] > 1
-                           else f"[{idx[t]}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.35[{t}0]")
-        usados_i = {t: 0 for t in usados}
-        for k, (seg, t) in enumerate(eventos):
-            ms = max(0, int(seg * 1000))
-            filtros.append(f"[{t}{usados_i[t]}]adelay={ms}|{ms}[e{k}]")
-            usados_i[t] += 1
-            mezcla.append(f"[e{k}]")
+    if fx and eventos:   # todos los golpes, barridos y papeles en una sola pista (miles de entradas a ffmpeg no escalan)
+        pista = Path(next(iter(fx.values()))).parent / f"{salida.stem}-efectos.wav"
+        pista_efectos(eventos, fx, pista)
+        entradas += ["-i", str(pista)]
+        filtros.append(f"[{n}:a]aformat=sample_rates=44100:channel_layouts=stereo[fx]")
+        mezcla.append("[fx]")
+        n += 1
     filtros.append("".join(mezcla) + f"amix=inputs={len(mezcla)}:duration=first:normalize=0:dropout_transition=0,"
                    "loudnorm=I=-16:TP=-1.5[a]")
     ff(*entradas, "-filter_complex", ";".join(filtros), "-map", "0:v", "-map", "[a]", "-c:v", "copy",

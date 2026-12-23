@@ -1,10 +1,10 @@
 """Arma los videos con ffmpeg: el largo (16:9) y los Shorts de enganche (9:16). Solo herramientas gratis.
 
 largo(plan, trabajo, salida)  plan = [{"titulo": capítulo o None, "audio": mp3, "seg": s,
-                                       "escenas": [{"imagenes": [rutas], "seg": s, "rotulo": "1577 · el cometa"}]}]
+                                       "tomas": [{"toma": {...}, "t0": s, "t1": s, "imagenes": [{"archivo", "como"}]}]}]
 short(imagenes, audio, palabras, gancho, cierre, trabajo, salida)
-La cámara (camara.py) hace una toma nueva cada 3 a 4 segundos; el sonido (sonido.py) pone música libre y golpes.
-miniatura(imagen, palabras, salida)
+El estilo visual (estilo.py) filma cada toma; el sonido (sonido.py) pone música libre, barridos y papel.
+miniatura(retrato, lineas, salida, sub)
 """
 from __future__ import annotations
 
@@ -24,33 +24,12 @@ SERIF = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 AQUI = Path(__file__).resolve().parent
 MUSICA = AQUI.parent / "musica"
 sys.path.insert(0, str(AQUI))
-import camara as C  # noqa: E402
+import estilo as E  # noqa: E402
 import sonido as S  # noqa: E402
 
 
 def ff(*a: str) -> None:
     subprocess.run(["ffmpeg", "-y", "-v", "error", *a], check=True)
-
-
-def imagen_tarjeta(arriba: str, titulo: str, salida: Path, w=1920, h=1080) -> Path:
-    img = Image.new("RGB", (w, h), (14, 12, 10))
-    d = ImageDraw.Draw(img)
-    f1, f2 = ImageFont.truetype(NEGRITA, int(h * 0.035)), ImageFont.truetype(SERIF, int(h * 0.07))
-    d.text(((w - d.textlength(arriba, font=f1)) / 2, h * 0.38), arriba, font=f1, fill=(214, 168, 72))
-    lineas, l = [], ""
-    for p in titulo.split():
-        if d.textlength((l + " " + p).strip(), font=f2) > w * 0.8 and l:
-            lineas.append(l)
-            l = p
-        else:
-            l = (l + " " + p).strip()
-    lineas.append(l)
-    y = h * 0.46
-    for l in lineas[:3]:
-        d.text(((w - d.textlength(l, font=f2)) / 2, y), l, font=f2, fill=(240, 232, 214))
-        y += h * 0.09
-    img.save(salida)
-    return salida
 
 
 def silencio(seg: float, salida: Path) -> None:
@@ -67,88 +46,97 @@ def unir(lista: list[Path], salida: Path, trabajo: Path, copiar=True) -> None:
     ff("-f", "concat", "-safe", "0", "-i", str(txt), *(["-c", "copy"] if copiar else []), str(salida))
 
 
-def _filmar(trabajo_toma: tuple) -> str:
-    """Un trabajo de la cámara (en un proceso aparte, para usar todos los núcleos)."""
-    toma, ruta, salida, w, h, rotulo, fundido = trabajo_toma
-    C.render(toma, C.Fuente(ruta, w / h, w), Path(salida), w, h, rotulo, fundido)
-    return salida
+def _filmar(trabajo: dict) -> str:
+    return E.render(trabajo)
 
 
-def _analizar(arg: tuple) -> tuple[str, dict]:
-    ruta, w, h = arg
-    return ruta, C.Fuente(ruta, w / h, w).info()
-
-
-def filmar_todo(trabajos: list[tuple]) -> None:
-    rutas = sorted({t[1] for t in trabajos})
+def filmar_todo(trabajos: list[dict]) -> None:
+    """Filma todas las tomas en paralelo (todos los núcleos de la máquina)."""
     with Pool(max(1, os.cpu_count() or 2)) as p:
         for k, _ in enumerate(p.imap_unordered(_filmar, trabajos, chunksize=2), 1):
             if k % 50 == 0:
-                print(f"[camara] {k} de {len(trabajos)} tomas ({len(rutas)} imágenes)", file=sys.stderr, flush=True)
+                print(f"[estilo] {k} de {len(trabajos)} tomas", file=sys.stderr, flush=True)
 
 
-def analizar_todo(rutas: list[str], w: int, h: int) -> dict:
-    """Caras, detalles y recorte de cada imagen, una sola vez y en paralelo (queda guardado junto a la imagen)."""
-    with Pool(max(1, os.cpu_count() or 2)) as p:
-        return dict(p.map(_analizar, [(r, w, h) for r in sorted(set(rutas))]))
+def trabajos_largo(plan: list[dict], trabajo: Path, w: int = 1920, h: int = 1080) -> tuple[list[dict], list, list]:
+    """Del plan (bloques con sus tomas y sus imágenes) a la lista de tomas a filmar, con sus cuadros exactos, sus
+    transiciones y los sonidos de cada cambio. Pura (no filma nada). Devuelve (trabajos, eventos, marcas)."""
+    trabajos, eventos, marcas = [], [], []
+    t, cap = 0.0, 0
+    def cuadros(a, b):
+        return max(1, round(b * FPS) - round(a * FPS))
+    for k, b in enumerate(plan):
+        if b.get("titulo"):
+            cap += 1
+            marcas.append((t, b["titulo"]))
+            trabajos.append({"tipo": "titulo", "arriba": f"CAPÍTULO {cap}", "texto": b["titulo"], "cuadros": cuadros(t, t + TARJETA_SEG),
+                             "entrada": "fundido", "salida_fx": "fundido", "salida": str(trabajo / f"t{k:03d}.mp4"), "w": w, "h": h,
+                             "semilla": f"t{k}"})
+            eventos += [(max(0.0, t - 0.55), "barrido"), (t + 0.05, "golpe")]
+            t += TARJETA_SEG
+        elif k == 0:
+            marcas.append((0.0, "Introducción"))
+        pila, ultima, barridos = [], None, 0
+        for m, tm in enumerate(b["tomas"]):
+            toma, imgs = tm["toma"], tm["imagenes"]
+            t0, t1 = t + tm["t0"], t + tm["t1"]
+            if toma.get("ver") == "cita" or not imgs:
+                partes = [(None, t0, t1)]
+            else:
+                paso = (t1 - t0) / len(imgs)
+                partes = [(r, t0 + i * paso, t0 + (i + 1) * paso) for i, r in enumerate(imgs)]
+            for i, (r, a, z) in enumerate(partes):
+                tr = {"cuadros": cuadros(a, z), "w": w, "h": h, "semilla": f"{k}-{m}-{i}",
+                      "salida": str(trabajo / f"e{k:03d}-{m:03d}-{i}.mp4"), "rotulo": toma.get("rotulo", "") if i == 0 else ""}
+                if toma.get("ver") == "cita":
+                    tr.update(tipo="cita", texto=toma["texto"], autor=toma.get("autor", ""), img=ultima, entrada="fundido")
+                    pila = []
+                elif toma.get("ver") == "frase":
+                    tr.update(tipo="frase", texto=toma["texto"], img=r["archivo"] if r else None, entrada="fundido")
+                    pila = []
+                elif r["como"] == "copia":
+                    tr.update(tipo="copia", img=r["archivo"], pila=pila[-2:])
+                    pila.append(r["archivo"])
+                    eventos.append((a + 0.05, "papel"))
+                    ultima = r["archivo"]
+                else:
+                    tr.update(tipo="pantalla", img=r["archivo"])
+                    previo = trabajos[-1] if trabajos else None
+                    if previo and previo["tipo"] == "pantalla":
+                        barridos += 1
+                        if barridos % 2 == 1:   # un barrido cada dos cambios entre imágenes a pantalla completa
+                            previo["salida_fx"] = "barrido"
+                            tr["entrada"] = "barrido"
+                            eventos.append((max(0.0, a - 0.3), "zumbido"))
+                    pila = []
+                    ultima = r["archivo"]
+                trabajos.append(tr)
+        t += b["seg"]
+    return trabajos, eventos, marcas
 
 
 def largo(plan: list[dict], trabajo: Path, salida: Path) -> tuple[list[tuple[float, str]], list[dict]]:
     """Arma el video largo. Devuelve las marcas de capítulo [(segundo, título)] y los créditos de la música."""
     trabajo.mkdir(parents=True, exist_ok=True)
-    info = analizar_todo([r for b in plan for e in b["escenas"] for r in e["imagenes"]], 1920, 1080)
-    for b in plan:
-        for e in b["escenas"]:
-            for r in e.get("tarjetas", []):
-                info[r] = {**info[r], "tarjeta": True}
-    vids, auds, marcas, eventos, trabajos, t = [], [], [], [], [], 0.0
+    trabajos, eventos, marcas = trabajos_largo(plan, trabajo)
+    auds, t = [], 0.0
     for k, b in enumerate(plan):
         if b.get("titulo"):
-            marcas.append((t, b["titulo"]))
-            png = imagen_tarjeta(f"CAPÍTULO {len(marcas) - (0 if plan[0].get('titulo') else 1)}", b["titulo"], trabajo / f"t{k:03d}.png")
-            v, a = trabajo / f"t{k:03d}.mp4", trabajo / f"t{k:03d}.wav"
-            trabajos.append(({"img": 0, "seg": TARJETA_SEG, "tipo": "acercar", "a": (0.5, 0.5, 1.0), "b": (0.5, 0.5, 1.05)},
-                             str(png), str(v), 1920, 1080, "", True))
+            a = trabajo / f"t{k:03d}.wav"
             silencio(TARJETA_SEG, a)
-            vids.append(v)
             auds.append(a)
-            eventos += [(max(0.0, t - 0.55), "barrido"), (t + 0.05, "golpe")]
             t += TARJETA_SEG
-        elif k == 0:
-            marcas.append((0.0, "Introducción"))
         a = trabajo / f"b{k:03d}.wav"
         a_wav(b["audio"], a)
         auds.append(a)
-        te = t
-        for m, e in enumerate(b["escenas"]):
-            rutas = e["imagenes"]
-            tomas = C.planear(e["seg"], [info[r] for r in rutas], te, f"{k}-{m}")
-            for n, toma in enumerate(tomas):
-                v = trabajo / f"e{k:03d}-{m:02d}-{n:02d}.mp4"
-                trabajos.append((toma, rutas[toma["img"]], str(v), 1920, 1080, e.get("rotulo", "") if n == 0 else "", False))
-                vids.append(v)
-            te += e["seg"]
         t += b["seg"]
     filmar_todo(trabajos)
     mudo, voz = trabajo / "largo-mudo.mp4", trabajo / "largo-voz.wav"
-    unir(vids, mudo, trabajo)
+    unir([Path(x["salida"]) for x in trabajos], mudo, trabajo)
     unir(auds, voz, trabajo)
     fondo, creditos = S.musica(trabajo / "musica", t + 2, salida.stem)
     S.mezclar(mudo, voz, salida, fondo, eventos, S.efectos(trabajo / "fx"))
     return marcas, creditos
-
-
-def tiempos_escenas(seg: float, escenas: list[dict]) -> list[float]:
-    """Cuánto dura cada escena dentro de su bloque: según lo largo de su frase (pura). Nunca menos de 2,5 s."""
-    if not escenas:
-        return []
-    pesos = [max(3, len((e.get("texto") or "").split())) for e in escenas]
-    crudo = [seg * p / sum(pesos) for p in pesos]
-    while len(crudo) > 1 and min(crudo) < 2.5:   # escenas muy cortas se funden con la vecina
-        i = crudo.index(min(crudo))
-        x = crudo.pop(i)
-        crudo[i - 1 if i > 0 else 0] += x
-    return [round(x, 3) for x in crudo]
 
 
 # ------------------------------------------------------------------ Shorts
@@ -188,63 +176,69 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 def short(imagenes: list[str], audio: str, palabras: list, gancho: str, cierre: str, trabajo: Path, salida: Path,
           fondo: str | None = None) -> float:
-    """Arma un Short 9:16 con las imágenes de su capítulo (una toma nueva cada 2 segundos), la voz, subtítulos, gancho,
-    cartel final, música y un golpe al arrancar. Devuelve su largo."""
+    """Un Short 9:16: las imágenes reales de su capítulo como copias impresas que entran y se apilan (una cada 2,4 s),
+    la voz, subtítulos, gancho arriba, cartel final, música y un golpe al arrancar. Devuelve su largo."""
     trabajo.mkdir(parents=True, exist_ok=True)
     from voz import duracion
     seg = duracion(audio) + 0.6
     if seg > 59.5:
         raise ValueError(f"el Short dura {seg:.0f} s: tiene que quedar en menos de 60")
-    info = analizar_todo(imagenes, 1080, 1920)
-    for r in imagenes:
-        if Path(r).name == "tarjeta.jpg":
-            info[r] = {**info[r], "tarjeta": True}
-    tomas = C.planear(seg, [info[r] for r in imagenes], 0, salida.stem, base=2.1)
-    trabajos, clips = [], []
-    for n, toma in enumerate(tomas):
-        v = trabajo / f"s{n:03d}.mp4"
-        trabajos.append((toma, imagenes[toma["img"]], str(v), 1080, 1920, "", False))
-        clips.append(v)
+    n = max(1, round(seg / 2.4))
+    trabajos, pila, eventos = [], [], []
+    for i in range(n):
+        r = imagenes[i % len(imagenes)]
+        a, z = seg * i / n, seg * (i + 1) / n
+        trabajos.append({"tipo": "copia", "img": r, "pila": pila[-2:], "cuadros": max(1, round(z * FPS) - round(a * FPS)),
+                         "w": 1080, "h": 1920, "semilla": f"{salida.stem}-{i}", "salida": str(trabajo / f"s{i:03d}.mp4")})
+        pila.append(r)
+        if i:
+            eventos.append((a + 0.05, "papel"))
     filmar_todo(trabajos)
     mudo = trabajo / "mudo.mp4"
-    unir(clips, mudo, trabajo)
+    unir([Path(x["salida"]) for x in trabajos], mudo, trabajo)
     ass = trabajo / "subs.ass"
     ass.write_text(ass_short(palabras, gancho, cierre, seg), encoding="utf-8")
     con_subs = trabajo / "subs.mp4"
-    ff("-i", str(mudo), "-vf", f"ass={ass}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(con_subs))
+    ff("-i", str(mudo), "-vf", f"ass={ass}:fontsdir={E.LETRAS}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(con_subs))
     voz = trabajo / "voz.wav"
     ff("-i", audio, "-af", "apad=pad_dur=0.6", "-ar", "44100", "-ac", "1", "-t", f"{seg:.3f}", str(voz))
-    S.mezclar(con_subs, voz, salida, fondo, [(0.0, "golpe")], S.efectos(trabajo / "fx"), nivel_musica=0.26)
+    S.mezclar(con_subs, voz, salida, fondo, [(0.0, "golpe")] + eventos, S.efectos(trabajo / "fx"), nivel_musica=0.26)
     return seg
 
 
 # ------------------------------------------------------------------ miniatura
-def miniatura(imagen: str, palabras: list[str], salida: Path, w=1280, h=720) -> None:
-    """Retrato oscuro y sepia a la izquierda, 2 o 3 palabras enormes a la derecha en blanco y amarillo."""
-    base = Image.open(imagen).convert("RGB")
-    base = ImageOps.fit(base, (w, h), centering=(0.3, 0.3))
-    gris = ImageOps.grayscale(base)
-    sepia = ImageOps.colorize(gris, (20, 14, 8), (232, 206, 160))
-    sepia = ImageEnhance.Contrast(sepia).enhance(1.25)
-    sombra = Image.new("L", (w, h), 0)
-    ds = ImageDraw.Draw(sombra)
-    for x in range(w):
-        ds.line([(x, 0), (x, h)], fill=int(235 * max(0, (x - w * 0.35) / (w * 0.65)) ** 0.8))
-    img = Image.composite(Image.new("RGB", (w, h), (8, 6, 4)), sepia, sombra)
+def miniatura(retrato: str | None, lineas: list[str], salida: Path, sub: str = "", w=1280, h=720) -> None:
+    """Como las del canal de referencia: el retrato real en sepia a la izquierda sobre fondo oscuro, y a la derecha
+    2 o 3 líneas enormes en letra condensada: la primera blanca, la última amarilla. Opcional, una línea chica abajo."""
+    img = E.mesa(w, h).copy()
+    if retrato:
+        foto = E.sepia(Image.open(retrato).convert("RGB"))
+        foto = ImageEnhance.Contrast(foto).enhance(1.2)
+        foto = ImageOps.fit(foto, (int(w * 0.56), h), centering=(0.5, 0.25))
+        mascara = Image.new("L", foto.size, 255)
+        dm = ImageDraw.Draw(mascara)
+        for x in range(foto.width):   # se funde hacia la derecha con el fondo oscuro
+            dm.line([(x, 0), (x, h)], fill=int(255 * min(1.0, max(0.0, (foto.width - x) / (foto.width * 0.45))) ** 1.3))
+        img.paste(foto, (0, 0), mascara)
     d = ImageDraw.Draw(img)
-    pal = [p.upper() for p in palabras[:3]] or ["?"]
-    tam = int(h * (0.24 if len(pal) <= 2 else 0.19))
-    y = (h - tam * 1.08 * len(pal)) / 2
+    pal = [p.upper() for p in lineas[:3]] or ["?"]
+    tam = int(h * (0.24 if len(pal) <= 2 else 0.18))
+    ancho = w * 0.52
+    def f(t):
+        return E.letra(E.CONDENSADA, t, "Bold")
+    tam = min([tam] + [int(tam * ancho / max(1, d.textlength(p, font=f(tam)))) for p in pal])
+    alto = tam * 1.02
+    y = (h - alto * len(pal) - (tam * 0.45 if sub else 0)) / 2 - tam * 0.12
     for i, p in enumerate(pal):
-        f = ImageFont.truetype(NEGRITA, tam)
-        while d.textlength(p, font=f) > w * 0.55 and tam > 40:
-            tam -= 6
-            f = ImageFont.truetype(NEGRITA, tam)
-        x = w * 0.97 - d.textlength(p, font=f)
-        color = (255, 214, 64) if i == len(pal) - 1 else (255, 255, 255)
-        d.text((x, y), p, font=f, fill=color, stroke_width=max(4, tam // 18), stroke_fill=(0, 0, 0))
-        y += tam * 1.08
-    img.save(salida, quality=92)
+        x = w * 0.965 - d.textlength(p, font=f(tam))
+        color = (255, 206, 48) if i == len(pal) - 1 and len(pal) > 1 else (255, 255, 255)
+        d.text((x, y), p, font=f(tam), fill=color, stroke_width=max(3, tam // 22), stroke_fill=(0, 0, 0))
+        y += alto
+    if sub:
+        fs = E.letra(E.CONDENSADA, int(tam * 0.3), "Medium")
+        d.text((w * 0.965 - d.textlength(sub.upper(), font=fs), y + tam * 0.08), sub.upper(), font=fs, fill=(240, 232, 214),
+               stroke_width=2, stroke_fill=(0, 0, 0))
+    img.save(salida, quality=93)
 
 
 def medir(archivo: Path) -> dict:

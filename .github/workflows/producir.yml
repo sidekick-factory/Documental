@@ -17,12 +17,16 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       TEMA: ${{ inputs.tema }}
       GUION: ${{ inputs.guion }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
     steps:
       - uses: actions/checkout@v4
-      - name: Herramientas (ffmpeg, voz gratis, cámara con caras y profundidad, Claude)
+      - name: Herramientas (ffmpeg, voz gratis, Claude)
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
-          pip install -q edge-tts pillow requests numpy "opencv-python-headless<5" "rembg[cpu]"
+          pip install -q edge-tts pillow requests numpy
           [ -n "$GUION" ] || npm install -g --no-fund --no-audit @anthropic-ai/claude-code
       - name: Pruebas de la fábrica
         run: python pruebas/probar.py
@@ -57,7 +61,7 @@ jobs:
           ID=$(python -c "import json;print(json.load(open('salida/manifiesto.json'))['id'])")
           gh label create aprobacion-documental --color 5319E7 2>/dev/null || true
           export TAG="doc-$ID-$(date -u +%Y%m%d-%H%M)"
-          gh release create "$TAG" salida/largo.mp4 salida/short-*.mp4 salida/miniatura.jpg salida/largo.srt salida/manifiesto.json guion.json \
+          gh release create "$TAG" salida/largo.mp4 salida/short-*.mp4 salida/miniatura*.jpg salida/largo.srt salida/manifiesto.json guion.json \
             --title "Documental: $ID ($TAG)" --notes "Producción para aprobar. No está publicada." --prerelease
           python - <<'PY' > cuerpo.md
           import json; m = json.load(open("salida/manifiesto.json"))

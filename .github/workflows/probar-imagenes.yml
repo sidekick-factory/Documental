@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       guion: { description: "Guion en guiones/", required: true }
+      sin_ia: { description: "1 = no gastar cupo de IA en la prueba", required: false, default: "1" }
 permissions: { contents: read }
 jobs:
   probar:
@@ -13,3 +14,9 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install -q pillow requests
       - run: python canal/probar_imagenes.py "${{ inputs.guion }}"
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          SIN_IA: ${{ inputs.sin_ia }}

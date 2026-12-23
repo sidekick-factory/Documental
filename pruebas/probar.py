@@ -52,10 +52,11 @@ def _():
     assert G.revisar(EJ, largo=(0, 34)) == []
     assert any("dura unos" in x for x in G.revisar(EJ)), "a tamaño real, 3 minutos no alcanzan"
     m = copy.deepcopy(EJ)
-    m["apertura"]["texto"] = m["apertura"]["texto"].replace("?", ".").replace("Hoy vas a conocer", "Conocerás").replace("al final", "luego")
+    for t in m["apertura"]["tomas"]:
+        t["dice"] = t["dice"].replace("?", ".").replace("Hoy vas a conocer", "Conocerás").replace("al final", "luego")
     m["fuentes"] = m["fuentes"][:2]
     m["shorts"][0]["cierre"] = "Sígueme."
-    m["capitulos"][2]["gancho"] = ""
+    m["capitulos"][2]["gancho"] = None
     mal = " | ".join(G.revisar(m, largo=(0, 34)))
     for esperado in ("pregunta", "promete", "fuentes", "Short 1 no lleva", "capítulo 3 no cierra"):
         assert esperado in mal, (esperado, mal)
@@ -69,11 +70,60 @@ def _():
     assert "Fuente de ejemplo A, «Libro de prueba» (1950)" in d and "Retrato.jpg · Anónimo · Public domain" in d
 
 
-@prueba("las escenas se reparten según su frase y ninguna queda de menos de 2,5 s")
+@prueba("cada toma cambia de imagen justo cuando empieza su frase en la voz")
 def _():
-    t = M.tiempos_escenas(10, [{"texto": "una dos tres cuatro cinco seis"}, {"texto": "uno"}, {"texto": "a b c d e f g h i"}])
-    assert abs(sum(t) - 10) < 0.01 and min(t) >= 2.5
-    assert M.tiempos_escenas(1.5, [{"texto": "x"}, {"texto": "y"}]) == [1.5]
+    import tomas as T
+    pal = [(0.0, 0.4, "Hola"), (0.5, 0.9, "mundo"), (1.6, 2.0, "en"), (2.1, 2.6, "1571"), (2.7, 3.2, "nació"), (4.0, 4.5, "fin")]
+    c = T.cortes(["Hola, mundo.", "En 1571 nació.", "Fin."], pal, 5.0)
+    assert len(c) == 3 and c[0][0] == 0 and c[-1][1] == 5.0
+    assert 1.4 <= c[0][1] <= 1.6 and 3.8 <= c[1][1] <= 4.0, c
+    assert all(b > a for a, b in c)
+    assert T.cuantas_imagenes(5) == 1 and T.cuantas_imagenes(12.5) == 3
+
+
+@prueba("el control del guion caza tomas sin lo que necesitan y demasiadas escenas con IA")
+def _():
+    m = copy.deepcopy(EJ)
+    m["capitulos"][0]["tomas"][0] = {"dice": "algo", "ver": "real"}
+    m["capitulos"][1]["tomas"][0] = {"dice": "algo", "ver": "foto"}
+    mal = " | ".join(G.revisar(m, largo=(0, 34)))
+    assert "le falta «busca»" in mal and "«ver» tiene que ser" in mal, mal
+    m = copy.deepcopy(EJ)
+    m["capitulos"][0]["tomas"] = [{"dice": "x", "ver": "escena", "pide": "y"}] * (G.IA_MAX + 1)
+    assert any("escenas para recrear con IA" in x for x in G.revisar(m, largo=(0, 34)))
+
+
+@prueba("sin fuentes ni claves, cada toma igual tiene imagen (tarjeta) y nunca se inventa una foto real")
+def _():
+    import tomas as T
+    os.environ["IMAGENES"] = "prueba"
+    with tempfile.TemporaryDirectory() as d:
+        for t in ({"dice": "a b", "ver": "real", "busca": "x"}, {"dice": "c", "ver": "escena", "pide": "y"},
+                  {"dice": "d", "ver": "stock", "busca": "candle"}):
+            rs = T.resolver(t, 2, Path(d), set())
+            assert len(rs) == 1 and rs[0]["tarjeta"] and rs[0]["como"] == "pantalla"
+        assert T.resolver({"dice": "e", "ver": "cita", "texto": "t", "autor": "a"}, 1, Path(d), set()) == []
+    del os.environ["IMAGENES"]
+
+
+@prueba("el estilo: citas con palabras en dorado, puntos pegados, y transiciones bien puestas en el plan")
+def _():
+    import estilo as E
+    assert E.partes_cita("no tengo *nada que confesar*.") == [("no", False), ("tengo", False), ("nada", True), ("que", True), ("confesar.", True)]
+    img = lambda: {"archivo": "a.jpg", "como": "pantalla"}
+    plan = [{"titulo": None, "seg": 10, "tomas": [
+                {"toma": {"dice": "a", "ver": "real", "rotulo": "Praga · 1600"}, "t0": 0, "t1": 3, "imagenes": [img()]},
+                {"toma": {"dice": "b", "ver": "escena"}, "t0": 3, "t1": 6, "imagenes": [img()]},
+                {"toma": {"dice": "c", "ver": "real"}, "t0": 6, "t1": 8, "imagenes": [{"archivo": "c.jpg", "como": "copia"}]},
+                {"toma": {"dice": "d", "ver": "cita", "texto": "t", "autor": "x"}, "t0": 8, "t1": 10, "imagenes": []}]},
+            {"titulo": "Uno", "seg": 4, "tomas": [{"toma": {"dice": "e", "ver": "stock"}, "t0": 0, "t1": 4,
+                                                   "imagenes": [img(), img()]}]}]
+    tr, ev, marcas = M.trabajos_largo(plan, Path("/tmp"))
+    assert [x["tipo"] for x in tr] == ["pantalla", "pantalla", "copia", "cita", "titulo", "pantalla", "pantalla"]
+    assert sum(x["cuadros"] for x in tr) == round((14 + M.TARJETA_SEG) * M.FPS)
+    assert tr[0]["rotulo"] == "Praga · 1600" and tr[0].get("salida_fx") == "barrido" and tr[1].get("entrada") == "barrido"
+    assert tr[3]["img"] == "c.jpg", "la cita se lee sobre la última imagen, oscurecida"
+    assert marcas == [(0.0, "Introducción"), (10, "Uno")] and any(t == "papel" for _, t in ev)
 
 
 @prueba("el Short lleva gancho arriba, subtítulos de 3 palabras y el cartel que manda al video completo")
@@ -136,14 +186,14 @@ if "--completa" in sys.argv:
                 assert (x["ancho"], x["alto"]) == (1080, 1920) and x["seg"] < 60 and x["audio"], x
                 assert "{ENLACE_LARGO}" in s["descripcion"]
             from PIL import Image
-            assert Image.open(sal / "miniatura.jpg").size == (1280, 720)
+            assert Image.open(sal / "miniatura.jpg").size == (1280, 720) and (sal / "miniatura-2.jpg").exists()
             assert "Capítulos:" in man["largo"]["descripcion"] and "Capítulo de ejemplo 10" in man["largo"]["descripcion"]
             assert (sal / "largo.srt").read_text(encoding="utf-8").count("-->") > 20
             if os.environ.get("GUARDAR_MUESTRA"):
                 import shutil
                 dest = Path(os.environ["GUARDAR_MUESTRA"])
                 dest.mkdir(parents=True, exist_ok=True)
-                for f in ["miniatura.jpg", "manifiesto.json", "short-1.mp4"]:
+                for f in ["miniatura.jpg", "miniatura-2.jpg", "manifiesto.json", "short-1.mp4"]:
                     shutil.copy(sal / f, dest / f)
                 os.system(f"ffmpeg -y -v error -ss 1 -i {sal / 'short-1.mp4'} -frames:v 1 {dest / 'short-1-cuadro.jpg'}")
                 os.system(f"ffmpeg -y -v error -ss 80 -i {sal / 'largo.mp4'} -frames:v 1 {dest / 'largo-cuadro.jpg'}")
