@@ -27,7 +27,10 @@ def es_libre(meta: dict) -> bool:
 
 
 def limpiar(html: str) -> str:
-    return re.sub(r"<[^>]+>", "", html or "").strip()[:80] or "Autor desconocido"
+    """El autor como texto de una línea: sin HTML, sin saltos y sin la frase repetida que a veces trae Wikimedia (pura)."""
+    t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html or "")).strip()
+    t = re.sub(r"^(.{4,}?)\1$", r"\1", t.replace("Unknown authorUnknown author", "Unknown author"))
+    return t[:80] or "Autor desconocido"
 
 
 def tarjeta(texto: str, destino: Path, ancho=1920, alto=1080) -> dict:
