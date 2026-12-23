@@ -13,6 +13,7 @@ from __future__ import annotations
 import math
 import os
 import random
+import re
 import struct
 import subprocess
 import sys
@@ -28,6 +29,9 @@ AGENTE = {"User-Agent": "fabrica-documental/1.2 (https://github.com/sidekick-fac
 BUSQUEDAS = ["Gymnopédie Satie", "Gnossienne Satie", "Chopin Nocturne", "Chopin Prelude E minor", "Clair de lune Debussy",
              "Beethoven Moonlight Sonata", "Bach Air orchestral suite", "Chopin Prelude Raindrop", "Debussy Rêverie",
              "Satie Gymnopedie piano"]
+# pistas sueltas de una orquesta, ensayos, voces o grabaciones de un intérprete con sello: no sirven de fondo
+NO_MUSICA = re.compile(r"speech|spoken|voice|vocal|midi|sample|backing|track|bass|stem|karaoke|minus|accompan|"
+                       r"rehears|lesson|excerpt|fragment|menuhin|ringtone|\bpart\b", re.I)
 RATE = 44100
 
 
@@ -118,7 +122,7 @@ def _buscar_commons(carpeta: Path, cuantas: int, semilla: str) -> list[dict]:
             titulo = p.get("title", "").replace("File:", "")
             if not es_libre(meta) or not (ii.get("mime") or "").startswith(("audio/", "application/ogg")):
                 continue
-            if ii.get("size", 0) > 80_000_000 or any(x in titulo.lower() for x in ("speech", "spoken", "voice", "midi", "sample")):
+            if ii.get("size", 0) > 80_000_000 or NO_MUSICA.search(titulo):
                 continue
             destino = carpeta / f"m{len(out)}{Path(ii['url']).suffix.lower() or '.ogg'}"
             try:

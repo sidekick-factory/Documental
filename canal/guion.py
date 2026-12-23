@@ -122,11 +122,17 @@ def descripcion(g: dict, marcas: list[tuple[float, str]], creditos: list[dict], 
     partes = [g.get("frase_canal", "").strip(), "", g.get("resumen", "").strip(), "", "Capítulos:"]
     partes += [f"{mmss(t)} {n}" for t, n in marcas]
     partes += ["", "Fuentes:"] + [f"- {f['autor']}, «{f['obra']}» ({f['anio']})" for f in g.get("fuentes", [])]
-    if creditos:
-        partes += ["", "Imágenes:"] + [f"- {c['titulo']} · {c['autor']} · {c['licencia']}" for c in creditos[:40]]
     if musica:
         partes += ["", "Música:"] + [f"- {m['titulo']} · {m['autor']} · {m['licencia']}" for m in musica[:8]]
     partes += ["", "Narración con voz sintética."]
+    if creditos:   # los créditos de imágenes van al final: si no entran todos, se corta la lista y no lo demás
+        partes += ["", "Imágenes:"]
+        for c in creditos:
+            linea = f"- {c['titulo'][:70]} · {c['autor'][:40]} · {c['licencia']}"
+            if len("\n".join(partes + [linea])) > 4850:
+                partes.append("- y más, todas de dominio público en Wikimedia Commons")
+                break
+            partes.append(linea)
     return "\n".join(partes)[:4900]
 
 
