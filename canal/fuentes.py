@@ -178,6 +178,10 @@ def ia(pedido: str, destino: Path, estilo: str = "") -> dict | None:
             if r.status_code in (401, 403):
                 _ia.update(apagada=True, motivo="la clave de Cloudflare no sirve o no tiene permiso de Workers AI")
             elif r.status_code == 429 or (r.status_code >= 400 and re.search(r"neuron|daily|quota|limit", r.text, re.I)):
+                print(f"[ia] Cloudflare {r.status_code}: {r.text[:300]}", file=sys.stderr)
+                if not re.search(r"neuron|daily|allocation|quota", r.text, re.I) and vez < 2:   # límite por minuto: esperar y seguir
+                    time.sleep(60 * (vez + 1))
+                    continue
                 _ia.update(apagada=True, motivo="se terminó el cupo gratis del día de Cloudflare")
             if _ia["apagada"]:
                 print(f"[ia] apagada: {_ia['motivo']} ({r.status_code})", file=sys.stderr)
