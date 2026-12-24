@@ -53,7 +53,7 @@ jobs:
             claude -p "Lee pedido-arreglo.md y corrige guion.json. Solo el JSON." --allowedTools "Read,Write" --output-format json > ia-$intento-b.json || true
           done
           python canal/guion.py revisar guion.json
-      - name: Traer las escenas con IA ya hechas (banco-ia: no se gasta cupo dos veces)
+      - name: "Traer las escenas con IA ya hechas (banco-ia, no se gasta cupo dos veces)"
         run: |
           mkdir -p salida/trabajo/img
           gh release download banco-ia -p ia.tar -D /tmp 2>/dev/null && tar xf /tmp/ia.tar -C salida/trabajo/img && ls salida/trabajo/img | wc -l || echo "sin banco todavía"
