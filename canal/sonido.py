@@ -238,7 +238,7 @@ def pista_efectos(eventos: list[tuple[float, str]], fx: dict, salida: Path) -> P
 
 
 def mezclar(video: Path, voz: Path, salida: Path, fondo: str | None = None, eventos: list[tuple[float, str]] = (),
-            fx: dict | None = None, nivel_musica: float = 0.22) -> None:
+            fx: dict | None = None, nivel_musica: float = 0.22, apagar_en: float | None = None) -> None:
     """Voz al frente; la música de fondo baja sola cuando se habla (y sube en las pausas); golpes en los eventos
     [(segundo, "barrido"|"golpe")]. Todo normalizado a -16 LUFS, como YouTube."""
     entradas = ["-i", str(video), "-i", str(voz)]
@@ -247,7 +247,8 @@ def mezclar(video: Path, voz: Path, salida: Path, fondo: str | None = None, even
     n = 2
     if fondo:
         entradas += ["-i", fondo]
-        filtros.append(f"[{n}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={nivel_musica}[m0]")
+        apagar = f",afade=t=out:st={max(0.0, apagar_en - 6):.2f}:d=6" if apagar_en else ""   # la música se va despacio al final
+        filtros.append(f"[{n}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={nivel_musica}{apagar}[m0]")
         filtros.append("[m0][vs]sidechaincompress=threshold=0.02:ratio=6:attack=40:release=600:makeup=1[m]")
         mezcla.append("[m]")
         n += 1

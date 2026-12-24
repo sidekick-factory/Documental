@@ -19,6 +19,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
 FPS = 30
 TARJETA_SEG = 2.5
+CIERRE_SEG = 8.0   # al final: el nombre del canal y la música que se apaga despacio (el video no se corta de golpe)
 NEGRITA = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 SERIF = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 AQUI = Path(__file__).resolve().parent
@@ -115,10 +116,19 @@ def trabajos_largo(plan: list[dict], trabajo: Path, w: int = 1920, h: int = 1080
     return trabajos, eventos, marcas
 
 
-def largo(plan: list[dict], trabajo: Path, salida: Path) -> tuple[list[tuple[float, str]], list[dict]]:
-    """Arma el video largo. Devuelve las marcas de capítulo [(segundo, título)] y los créditos de la música."""
+def trabajo_cierre(arriba: str, texto: str, trabajo: Path, w: int = 1920, h: int = 1080) -> dict:
+    """La toma final: el nombre del canal y su frase, que se van a negro despacio (pura)."""
+    return {"tipo": "titulo", "arriba": arriba.upper(), "texto": texto, "cuadros": round(CIERRE_SEG * FPS), "entrada": "fundido",
+            "salida_fx": "fundido_largo", "salida": str(trabajo / "cierre.mp4"), "w": w, "h": h, "semilla": "cierre"}
+
+
+def largo(plan: list[dict], trabajo: Path, salida: Path, cierre: tuple[str, str] | None = None) -> tuple[list[tuple[float, str]], list[dict]]:
+    """Arma el video largo. Devuelve las marcas de capítulo [(segundo, título)] y los créditos de la música.
+    cierre = (arriba, texto): si se da, el video termina con esa tarjeta y la música se apaga despacio."""
     trabajo.mkdir(parents=True, exist_ok=True)
     trabajos, eventos, marcas = trabajos_largo(plan, trabajo)
+    if cierre and (cierre[0] or cierre[1]):
+        trabajos.append(trabajo_cierre(cierre[0], cierre[1], trabajo))
     auds, t = [], 0.0
     for k, b in enumerate(plan):
         if b.get("titulo"):
@@ -130,12 +140,17 @@ def largo(plan: list[dict], trabajo: Path, salida: Path) -> tuple[list[tuple[flo
         a_wav(b["audio"], a)
         auds.append(a)
         t += b["seg"]
+    if cierre and (cierre[0] or cierre[1]):
+        a = trabajo / "cierre.wav"
+        silencio(CIERRE_SEG, a)
+        auds.append(a)
+        t += CIERRE_SEG
     filmar_todo(trabajos)
     mudo, voz = trabajo / "largo-mudo.mp4", trabajo / "largo-voz.wav"
     unir([Path(x["salida"]) for x in trabajos], mudo, trabajo)
     unir(auds, voz, trabajo)
     fondo, creditos = S.musica(trabajo / "musica", t + 2, salida.stem)
-    S.mezclar(mudo, voz, salida, fondo, eventos, S.efectos(trabajo / "fx"))
+    S.mezclar(mudo, voz, salida, fondo, eventos, S.efectos(trabajo / "fx"), apagar_en=t if cierre else None)
     return marcas, creditos
 
 

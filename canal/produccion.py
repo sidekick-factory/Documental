@@ -94,7 +94,8 @@ def producir(g: dict, sal: Path, prueba=False, muestra=False) -> dict:
                      "tomas": tomas_plan, "palabras": dicho["palabras"], "inicio": t})
         t += dicho["seg"]
     print(f"[produccion] imágenes: {fuentes_usadas} · IA: {F.estado_ia()}", file=sys.stderr)
-    marcas, musica = M.largo(plan, tr / "largo", sal / "largo.mp4")
+    marcas, musica = M.largo(plan, tr / "largo", sal / "largo.mp4",
+                            cierre=(g.get("canal_nombre", ""), g.get("frase_canal", "")) if g.get("canal_nombre") else None)
     (sal / "largo.srt").write_text(srt(plan), encoding="utf-8")
     # miniaturas: el retrato real de la persona, en sus versiones (YouTube puede probar cuál funciona mejor)
     mi = g.get("miniatura") or {}

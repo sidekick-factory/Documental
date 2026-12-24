@@ -59,6 +59,14 @@ def revisar_toma(t: dict) -> str:
         return "le falta «texto»"
     if v == "cita" and not t.get("autor"):
         return "a la cita le falta «autor»"
+    if v == "cita":   # la cita queda en pantalla lo que dura la voz: si la voz no la lee entera, no se alcanza a leer
+        import re as _re
+        pal = lambda x: [w for w in _re.findall(r"\w+", x.lower()) if len(w) > 2]
+        cita, dice = pal(t["texto"]), set(pal(t["dice"]))
+        if cita and sum(1 for w in cita if w in dice) < 0.8 * len(cita):
+            return "la voz tiene que leer la cita entera (si no, la cita dura un segundo y no se alcanza a leer)"
+        if len(pal(t["dice"])) < 9:
+            return "la cita dura muy poco: la voz tiene que decir al menos unas 12 palabras con ella (unos 5 segundos)"
     return ""
 
 

@@ -298,6 +298,9 @@ def _efectos_borde(cuadro: Image.Image, k: int, n: int, tr: dict, w: int) -> Ima
         cuadro = Image.blend(Image.new("RGB", cuadro.size, (0, 0, 0)), cuadro, k / 9)
     if tr.get("salida_fx") == "fundido" and k >= n - 9:
         cuadro = Image.blend(Image.new("RGB", cuadro.size, (0, 0, 0)), cuadro, (n - 1 - k) / 9)
+    largo = min(n, 75)   # el cierre del video se va a negro despacio (2,5 s), no de golpe
+    if tr.get("salida_fx") == "fundido_largo" and k >= n - largo:
+        cuadro = Image.blend(Image.new("RGB", cuadro.size, (0, 0, 0)), cuadro, max(0.0, (n - 1 - k) / largo))
     return cuadro
 
 
