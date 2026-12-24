@@ -120,7 +120,7 @@ def stock(busqueda: str, carpeta: Path, cuantas: int = 1, evitar: set | None = N
     import requests
     evitar = evitar if evitar is not None else set()
     candidatas = []
-    for clave, f in (("PEXELS_API_KEY", _pexels), ("PIXABAY_API_KEY", _pixabay), ("", _nasa), ("", _openverse)):
+    for clave, f in (("PEXELS_API_KEY", _pexels), ("PIXABAY_API_KEY", _pixabay), ("FOTOS_LIBRES", _nasa), ("FOTOS_LIBRES", _openverse)):
         if (clave and not os.environ.get(clave)) or len(candidatas) >= cuantas:
             continue
         try:
