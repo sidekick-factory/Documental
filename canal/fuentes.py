@@ -116,6 +116,9 @@ def encuadrar(img: Image.Image, ar: float = 16 / 9, ancho: int = 1920) -> Image.
 
 def ia(pedido: str, destino: Path, estilo: str = "") -> dict | None:
     """Una escena recreada con IA. None si no hay claves, se acabó el cupo del día o falla (la escena sigue sin IA)."""
+    if pedido and destino.is_file() and destino.stat().st_size > 0:   # ya se hizo en una producción anterior (banco-ia)
+        return {"archivo": str(destino), "titulo": "Escena recreada con IA", "autor": "FLUX.1 schnell (Cloudflare Workers AI)",
+                "licencia": "Apache-2.0", "url": "", "ia": True, "guardada": True}
     if not pedido or not ia_disponible():
         return None
     import requests

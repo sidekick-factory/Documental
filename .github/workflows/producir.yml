@@ -51,6 +51,10 @@ jobs:
             claude -p "Lee pedido-arreglo.md y corrige guion.json. Solo el JSON." --allowedTools "Read,Write" --output-format json > ia-$intento-b.json || true
           done
           python canal/guion.py revisar guion.json
+      - name: Traer las escenas con IA ya hechas (banco-ia: no se gasta cupo dos veces)
+        run: |
+          mkdir -p salida/trabajo/img
+          gh release download banco-ia -p ia.tar -D /tmp 2>/dev/null && tar xf /tmp/ia.tar -C salida/trabajo/img && ls salida/trabajo/img | wc -l || echo "sin banco todavía"
       - name: Armar el largo y los Shorts
         run: |
           T0=$(date +%s)
@@ -58,6 +62,14 @@ jobs:
           echo "MINUTOS=$(( ($(date +%s) - T0 + 59) / 60 ))" >> "$GITHUB_ENV"
           # lo que costó la IA del guion (si la fábrica lo escribió): se junta para el medidor de Studio
           ls ia-*.json >/dev/null 2>&1 && python -c "import json,glob;print(json.dumps([json.load(open(f)) for f in glob.glob('ia-*.json') if open(f).read().strip()]))" > salida/ia.json || true
+      - name: Guardar las escenas con IA en el banco (aunque la producción falle)
+        if: always()
+        run: |
+          cd salida/trabajo/img 2>/dev/null || exit 0
+          ls ia-*.jpg >/dev/null 2>&1 || exit 0
+          tar cf /tmp/ia.tar ia-*.jpg
+          gh release view banco-ia >/dev/null 2>&1 || gh release create banco-ia --title "Banco de escenas con IA" --notes "Escenas ya recreadas, para no gastar el cupo dos veces." --prerelease
+          gh release upload banco-ia /tmp/ia.tar --clobber
       - name: Dejarlo para aprobar
         run: |
           ID=$(python -c "import json;print(json.load(open('salida/manifiesto.json'))['id'])")

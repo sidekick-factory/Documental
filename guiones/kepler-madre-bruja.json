@@ -688,7 +688,7 @@
      "dice": "Y todo encajó.",
      "ver": "frase",
      "texto": "Y TODO ENCAJÓ",
-     "busca": "File:Kepler Marsbahn.png"
+     "busca": "Astronomia nova Mars orbit diagram"
     },
     {
      "dice": "Los planetas no giran en círculos. Giran en elipses, y van más rápido cuando están cerca del Sol.",
@@ -699,7 +699,7 @@
     {
      "dice": "Lo publicó en 1609 en su Astronomía nueva.",
      "ver": "real",
-     "busca": "File:Kepler Marsbahn.png",
+     "busca": "Astronomia nova Mars orbit diagram",
      "como": "copia",
      "rotulo": "1609 · Astronomía nueva"
     },
@@ -1110,7 +1110,7 @@
      "dice": "El hombre que había demostrado que el cielo obedece leyes intentaba demostrar, ahora, que la tierra también.",
      "ver": "frase",
      "texto": "EL CIELO OBEDECE LEYES. LA TIERRA TAMBIÉN",
-     "busca": "File:Kepler Marsbahn.png"
+     "busca": "Astronomia nova Mars orbit diagram"
     },
     {
      "dice": "Que un niño enfermo es un niño enfermo.",
