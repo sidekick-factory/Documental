@@ -117,7 +117,7 @@ def _paginas(busqueda: str) -> tuple[list[dict], int]:
     return paginas, nivel
 
 
-def elegir(paginas: list[dict], cuantas: int, evitar: set) -> tuple[list[dict], list[str]]:
+def elegir(paginas: list[dict], cuantas: int, evitar: set, minimo: int = 800) -> tuple[list[dict], list[str]]:
     """De los resultados, las libres y más grandes primero (pero sin perder el orden de relevancia entre las grandes).
     Las de menos de ANCHO_MIN solo entran si no hay ninguna otra (pura)."""
     libres, motivos = [], []
@@ -128,7 +128,7 @@ def elegir(paginas: list[dict], cuantas: int, evitar: set) -> tuple[list[dict], 
             continue
         if ii.get("descriptionurl") in evitar:
             continue
-        if ii.get("width", 0) < 800:
+        if ii.get("width", 0) < minimo:
             motivos.append("chica")
             continue
         libres.append(p)
@@ -167,7 +167,9 @@ def buscar_varias(busqueda: str, carpeta: Path, texto_tarjeta: str = "", cuantas
         paginas = [p for p in paginas if relacionada(busqueda, p.get("title", ""))]
     # con la búsqueda simplificada los resultados se alejan del tema: solo se toma el primero
     # (un archivo exacto se puede repetir: se eligió a mano, como el retrato de la persona)
-    elegidas, motivos = elegir(paginas, cuantas if nivel == 0 else 1, set() if exacta else (evitar or set()))
+    # un archivo exacto elegido a mano entra aunque sea chico (se muestra como copia sobre la mesa, no a pantalla completa)
+    elegidas, motivos = elegir(paginas, cuantas if nivel == 0 else 1, set() if exacta else (evitar or set()),
+                               minimo=300 if exacta else 800)
     out = []
     for k, p in enumerate(elegidas):
         ii = (p.get("imageinfo") or [{}])[0]

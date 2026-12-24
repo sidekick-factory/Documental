@@ -1,0 +1,104 @@
+{
+ "tema": "Cómo la Pascua del 14 de Nisán que guardaron los primeros cristianos fue reemplazada en el año 325 y terminó asociada a conejos y huevos",
+ "titulo": "Muestra de 1 minuto: Cómo el mayor ejemplo de Jesús se transformó en una costumbre que la Biblia nunca menciona",
+ "miniatura": {
+  "persona": "Concilio de Nicea",
+  "busca": "File:Nicaea icon.jpg",
+  "versiones": [
+   ["LA PASCUA QUE", "BORRARON EN 325"]
+  ]
+ },
+ "epoca": "Roman Empire, 2nd to 4th century, and medieval and early modern Europe",
+ "frase_canal": "Las historias que los libros cuentan en voz baja",
+ "resumen": "Los primeros cristianos de Asia Menor recordaban la muerte de Jesús el 14 de Nisán, la fecha de la Pascua bíblica, y decían haberlo recibido del apóstol Juan. Roma prefería el domingo. Tras dos siglos de disputa, el emperador Constantino y el concilio de Nicea, en el año 325, impusieron un mismo día para todos. Siglos después la fiesta tomó en algunos idiomas el nombre de un mes dedicado a una diosa, y en Alemania apareció el conejo que trae huevos. Ninguna de esas costumbres está en la Biblia.",
+ "fuentes": [
+  {"autor": "Eusebio de Cesarea", "obra": "Historia Eclesiástica, libro V, capítulos 23 y 24", "anio": 325},
+  {"autor": "Eusebio de Cesarea", "obra": "Vida de Constantino, libro III, capítulos 18 a 20", "anio": 339},
+  {"autor": "Beda el Venerable", "obra": "De temporum ratione, capítulo 15", "anio": 725},
+  {"autor": "Georg Franck von Franckenau", "obra": "De ovis paschalibus", "anio": 1682},
+  {"autor": "Stephen Winick, Biblioteca del Congreso de EE. UU.", "obra": "Ostara and the Hare: Not Ancient, but Not As Modern As Some Skeptics Think", "anio": 2016},
+  {"autor": "J. W. C. Wand", "obra": "A History of the Early Church to A.D. 500", "anio": 1937}
+ ],
+ "id": "pascua-muestra",
+ "apertura": {
+  "tomas": [
+   {
+    "dice": "Nicea, año 325.",
+    "ver": "real",
+    "busca": "File:Nicaea icon.jpg",
+    "como": "copia",
+    "rotulo": "Nicea · año 325"
+   },
+   {
+    "dice": "Un emperador reúne a cientos de obispos para decidir algo que parecía imposible de cambiar:",
+    "ver": "real",
+    "busca": "File:Byzantinischer Mosaizist um 1000 002.jpg"
+   },
+   {
+    "dice": "la fecha de la fiesta más importante de los cristianos.",
+    "ver": "frase",
+    "texto": "LA FIESTA MÁS IMPORTANTE"
+   },
+   {
+    "dice": "Durante generaciones, las iglesias de Asia la habían celebrado el catorce de Nisán, el mismo día de la Pascua en que Jesús cenó con sus discípulos.",
+    "ver": "real",
+    "busca": "File:Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg",
+    "rotulo": "14 de Nisán"
+   },
+   {
+    "dice": "Los obispos de Asia decían haberlo recibido del apóstol Juan, por medio de su discípulo Policarpo.",
+    "ver": "real",
+    "busca": "File:Polycarp of Smyrna.jpg",
+    "como": "copia"
+   },
+   {
+    "dice": "Lo cuenta Eusebio, el historiador que estuvo en ese concilio.",
+    "ver": "real",
+    "busca": "File:Eusebius of Caesarea.jpg",
+    "como": "copia"
+   },
+   {
+    "dice": "Pero el emperador Constantino escribió a todas las iglesias que debían celebrarla el mismo día, y no por esa costumbre.",
+    "ver": "cita",
+    "texto": "Que *todos* celebren la fiesta *en un mismo día*.",
+    "autor": "Carta de Constantino a las iglesias, 325"
+   },
+   {
+    "dice": "Siglos después, la fiesta ya tenía otro nombre en inglés y en alemán.",
+    "ver": "frase",
+    "texto": "EASTER · OSTERN"
+   },
+   {
+    "dice": "Un monje inglés, Beda, escribió en el año 725 que ese nombre venía de un mes dedicado a una diosa llamada Eostre.",
+    "ver": "real",
+    "busca": "File:The Venerable Bede translates John 1902.jpg",
+    "como": "copia",
+    "rotulo": "Beda · año 725"
+   },
+   {
+    "dice": "Y el conejo que trae huevos aparece escrito por primera vez en Alemania, en 1682.",
+    "ver": "stock",
+    "busca": "pexels:2099696",
+    "alt_busca": "easter bunny eggs grass"
+   },
+   {
+    "dice": "Huevos de colores, conejos y una diosa casi olvidada.",
+    "ver": "real",
+    "busca": "File:Easter Bunny Postcard 1907.jpg",
+    "como": "copia"
+   },
+   {
+    "dice": "Nada de eso aparece en la Biblia.",
+    "ver": "frase",
+    "texto": "NADA DE ESO ESTÁ EN LA BIBLIA"
+   },
+   {
+    "dice": "Entonces, ¿fue solo un cambio de calendario… o algo mucho más antiguo se metió en la fiesta de Jesús?",
+    "ver": "real",
+    "busca": "File:Ostara by Johannes Gehrts.jpg",
+    "como": "copia",
+    "rotulo": "Ostara · Johannes Gehrts, 1884"
+   }
+  ]
+ }
+}
