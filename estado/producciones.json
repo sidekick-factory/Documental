@@ -479,7 +479,54 @@
     },
     "nota": "El guion se escribió en el chat con tu plan de Claude: no tiene costo aparte medido."
    }
+  },
+  {
+   "id": "pascua-costumbre-pagana",
+   "tag": "doc-pascua-costumbre-pagana-20261224-2045",
+   "titulo": "Jesús nunca comió huevos de Pascua: la cena que un emperador cambió en el año 325",
+   "canal": "genios-es",
+   "idioma": "es",
+   "dia": "2026-12-24",
+   "issue": 14,
+   "largo": {
+    "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-pascua-costumbre-pagana-20261224-2045/largo.mp4",
+    "seg": 1336.3,
+    "miniatura": "https://github.com/sidekick-factory/Documental/releases/download/doc-pascua-costumbre-pagana-20261224-2045/miniatura.jpg"
+   },
+   "shorts": [
+    {
+     "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-pascua-costumbre-pagana-20261224-2045/short-1.mp4",
+     "seg": 51.5,
+     "titulo": "Desafió al obispo de Roma por una fecha"
+    },
+    {
+     "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-pascua-costumbre-pagana-20261224-2045/short-2.mp4",
+     "seg": 50.0,
+     "titulo": "Ochenta y seis años le he servido"
+    },
+    {
+     "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-pascua-costumbre-pagana-20261224-2045/short-3.mp4",
+     "seg": 45.8,
+     "titulo": "¿Chocolate en la última cena?"
+    },
+    {
+     "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-pascua-costumbre-pagana-20261224-2045/short-4.mp4",
+     "seg": 46.9,
+     "titulo": "El concilio que cambió la Pascua"
+    }
+   ],
+   "imagenes_reales": 139,
+   "minutos_maquina": 25.0,
+   "gasto": {
+    "total_usd": 0.0,
+    "por_etapa": {
+     "voz": 0.0,
+     "imagenes": 0.0,
+     "maquina": 0.0
+    },
+    "nota": "El guion se escribió en el chat con tu plan de Claude: no tiene costo aparte medido."
+   }
   }
  ],
- "actualizado": "2026-12-24T18:01:22+00:00"
+ "actualizado": "2026-12-24T20:46:33+00:00"
 }
