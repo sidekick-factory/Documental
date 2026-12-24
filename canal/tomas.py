@@ -16,6 +16,7 @@ libre -> real -> tarjeta; stock -> foto libre -> IA -> real -> tarjeta. Nada se 
 from __future__ import annotations
 
 import math
+import os
 import re
 import sys
 from pathlib import Path
@@ -146,6 +147,8 @@ def resolver(t: dict, n: int, carpeta: Path, evitar: set, estilo_ia: str = "") -
     pasos = {"real": [("real", busca), ("stock", alt), ("ia", pide), ("real", alt)],
              "escena": [("ia", pide), ("stock", busca or alt), ("real", alt)],   # una foto real cualquiera engaña: solo si se dio «alt»
              "stock": [("stock", busca), ("ia", pide), ("real", alt)]}[v]
+    if v == "stock" and os.environ.get("IA_SOLO_ESCENAS"):   # ensayo: el cupo del día se guarda para las escenas
+        pasos = [x for x in pasos if x[0] != "ia"]
     out = []
     for fuente, q in pasos:
         if len(out) >= n or not q:

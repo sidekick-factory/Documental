@@ -6,6 +6,7 @@ on:
     inputs:
       tema: { description: "Tema del documental (si no hay guion ya escrito)", required: false }
       guion: { description: "Guion ya escrito en guiones/ (ej.: guiones/kepler-madre-bruja.json). Si se da, la IA no escribe.", required: false }
+      ensayo: { description: "1 = solo llenar el banco de escenas con IA (no deja nada para aprobar)", required: false, default: "" }
       muestra: { description: "1 = solo la apertura (muestra de alrededor de un minuto, sin Shorts, no se puede publicar)", required: false, default: "" }
 permissions: { contents: write, issues: write }
 concurrency: { group: producir, cancel-in-progress: false }
@@ -19,6 +20,7 @@ jobs:
       TEMA: ${{ inputs.tema }}
       GUION: ${{ inputs.guion }}
       MUESTRA: ${{ inputs.muestra }}
+      IA_SOLO_ESCENAS: ${{ inputs.ensayo }}
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
@@ -71,6 +73,7 @@ jobs:
           gh release view banco-ia >/dev/null 2>&1 || gh release create banco-ia --title "Banco de escenas con IA" --notes "Escenas ya recreadas, para no gastar el cupo dos veces." --prerelease
           gh release upload banco-ia /tmp/ia.tar --clobber
       - name: Dejarlo para aprobar
+        if: ${{ inputs.ensayo != '1' }}
         run: |
           ID=$(python -c "import json;print(json.load(open('salida/manifiesto.json'))['id'])")
           gh label create aprobacion-documental --color 5319E7 2>/dev/null || true
