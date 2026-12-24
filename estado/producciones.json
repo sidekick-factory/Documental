@@ -359,7 +359,33 @@
     },
     "nota": "El guion se escribió en el chat con tu plan de Claude: no tiene costo aparte medido."
    }
+  },
+  {
+   "id": "pascua-muestra",
+   "tag": "doc-pascua-muestra-20261224-1340",
+   "titulo": "Muestra de 1 minuto: Cómo el mayor ejemplo de Jesús se transformó en una costumbre que la Biblia nunca menciona",
+   "canal": "genios-es",
+   "idioma": "es",
+   "dia": "2026-12-24",
+   "issue": 11,
+   "largo": {
+    "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-pascua-muestra-20261224-1340/largo.mp4",
+    "seg": 79.7,
+    "miniatura": "https://github.com/sidekick-factory/Documental/releases/download/doc-pascua-muestra-20261224-1340/miniatura.jpg"
+   },
+   "shorts": [],
+   "imagenes_reales": 9,
+   "minutos_maquina": 2.0,
+   "gasto": {
+    "total_usd": 0.0,
+    "por_etapa": {
+     "voz": 0.0,
+     "imagenes": 0.0,
+     "maquina": 0.0
+    },
+    "nota": "El guion se escribió en el chat con tu plan de Claude: no tiene costo aparte medido."
+   }
   }
  ],
- "actualizado": "2026-12-24T11:47:50+00:00"
+ "actualizado": "2026-12-24T13:40:24+00:00"
 }
