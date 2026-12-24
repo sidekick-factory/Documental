@@ -68,6 +68,51 @@ def _pixabay(q: str, n: int) -> list[dict]:
              "licencia": "Licencia de Pixabay", "url": h.get("pageURL", ""), "banco": "Pixabay"} for h in r.json().get("hits", [])]
 
 
+ESPACIO = re.compile(r"\b(planet|planets|moon|mars|saturn|mercury|earth|comet|eclipse|milky|stars?|solar|sun|orbit|space|galaxy)\b", re.I)
+_ov = {"ultima": 0.0}
+
+
+def _nasa(q: str, n: int) -> list[dict]:
+    """Fotos de la NASA (dominio público, sin clave). Solo para cielo y espacio."""
+    if not ESPACIO.search(q):
+        return []
+    import requests
+    r = requests.get("https://images-api.nasa.gov/search", timeout=30, headers=AGENTE, params={"q": q, "media_type": "image"})
+    r.raise_for_status()
+    out = []
+    for it in r.json().get("collection", {}).get("items", [])[: n * 4]:
+        d = (it.get("data") or [{}])[0]
+        href = next((l.get("href") for l in it.get("links", []) if l.get("rel") == "preview"), "")
+        if not href:
+            continue
+        out.append({"bajar": href.replace("~thumb.jpg", "~large.jpg"), "titulo": d.get("title", "Imagen de la NASA"),
+                    "autor": "NASA", "licencia": "Dominio público (NASA)", "url": f"https://images.nasa.gov/details/{d.get('nasa_id', '')}",
+                    "banco": "NASA", "respaldo": href})
+    return out
+
+
+def _openverse(q: str, n: int) -> list[dict]:
+    """Openverse: fotos con licencia CC0 o dominio público, sin clave (pide sin apuro: tiene límite por minuto)."""
+    import requests
+    for vez in range(4):
+        espera = 13 - (time.time() - _ov["ultima"])
+        if espera > 0:
+            time.sleep(espera)
+        _ov["ultima"] = time.time()
+        r = requests.get("https://api.openverse.org/v1/images/", timeout=40, headers=AGENTE,
+                         params={"q": q, "license": "cc0,pdm", "aspect_ratio": "wide", "size": "large", "mature": "false",
+                                 "page_size": max(n * 4, 8)})
+        if r.status_code == 429:
+            time.sleep(30 * (vez + 1))
+            continue
+        r.raise_for_status()
+        return [{"bajar": h["url"], "titulo": h.get("title") or "Foto libre", "autor": h.get("creator") or "",
+                 "licencia": "CC0" if h.get("license") == "cc0" else "Dominio público",
+                 "url": h.get("foreign_landing_url") or h["url"], "banco": f"Openverse ({h.get('source', '')})"}
+                for h in r.json().get("results", []) if (h.get("width") or 0) >= 1400 and h.get("url")]
+    return []
+
+
 def stock(busqueda: str, carpeta: Path, cuantas: int = 1, evitar: set | None = None) -> list[dict]:
     """Hasta `cuantas` fotos libres para una búsqueda en inglés. [] si no hay clave o no hay resultados."""
     if not busqueda or os.environ.get("IMAGENES") == "prueba":
@@ -75,8 +120,8 @@ def stock(busqueda: str, carpeta: Path, cuantas: int = 1, evitar: set | None = N
     import requests
     evitar = evitar if evitar is not None else set()
     candidatas = []
-    for clave, f in (("PEXELS_API_KEY", _pexels), ("PIXABAY_API_KEY", _pixabay)):
-        if not os.environ.get(clave) or len(candidatas) >= cuantas:
+    for clave, f in (("PEXELS_API_KEY", _pexels), ("PIXABAY_API_KEY", _pixabay), ("", _nasa), ("", _openverse)):
+        if (clave and not os.environ.get(clave)) or len(candidatas) >= cuantas:
             continue
         try:
             candidatas += [c for c in f(busqueda, cuantas) if c["url"] not in evitar]
@@ -88,6 +133,8 @@ def stock(busqueda: str, carpeta: Path, cuantas: int = 1, evitar: set | None = N
             break
         try:
             rr = requests.get(c["bajar"], headers=AGENTE, timeout=60)
+            if rr.status_code == 404 and c.get("respaldo"):
+                rr = requests.get(c["respaldo"].replace("~thumb.jpg", "~medium.jpg"), headers=AGENTE, timeout=60)
             rr.raise_for_status()
             c["archivo"] = str(_guardar(rr.content, carpeta / f"s-{_hash(c['url'])}.jpg"))
         except Exception as e:

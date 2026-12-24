@@ -1,0 +1,22 @@
+# Ensayo: fotos libres (NASA y Openverse, sin clave) para los detalles genéricos. Deja una hoja de contactos en la versión «prueba-stock».
+name: Probar fotos libres
+on:
+  workflow_dispatch:
+    inputs:
+      guion: { required: true, default: "guiones/kepler-madre-bruja.json" }
+permissions: { contents: write }
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pillow requests numpy
+      - run: python canal/probar_stock.py "${{ inputs.guion }}" salida
+        env: { GH_TOKEN: "${{ github.token }}" }
+      - run: |
+          gh release view prueba-stock >/dev/null 2>&1 || gh release create prueba-stock --title "Prueba de fotos libres" --notes "Hoja de contactos de prueba." --prerelease
+          gh release upload prueba-stock salida/hoja.jpg --clobber
+        env: { GH_TOKEN: "${{ github.token }}" }
