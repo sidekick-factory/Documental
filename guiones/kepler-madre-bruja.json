@@ -85,22 +85,25 @@
   "tomas": [
    {
     "dice": "Güglingen, en el sur de Alemania, septiembre de 1621.",
-    "ver": "escena",
+    "ver": "stock",
     "pide": "a small walled German town at dawn, half-timbered houses, church tower, mist, 1621",
-    "busca": "old german village fog",
-    "rotulo": "Güglingen · septiembre de 1621"
+    "busca": "pexels:38785118",
+    "rotulo": "Güglingen · septiembre de 1621",
+    "alt_busca": "old german village fog"
    },
    {
     "dice": "Una viuda de setenta y cuatro años lleva más de un año encerrada y encadenada.",
-    "ver": "escena",
+    "ver": "stock",
     "pide": "an elderly peasant woman sitting on straw in a dark stone cell, iron chain on her ankle, faint light from a small window",
-    "busca": "old chains dark"
+    "busca": "pexels:13778249",
+    "alt_busca": "old chains dark"
    },
    {
     "dice": "Hoy la llevan ante el verdugo.",
-    "ver": "escena",
+    "ver": "stock",
     "pide": "two guards leading an old woman in a headscarf down a dark stone corridor lit by a torch, seen from behind",
-    "busca": "dark stone corridor torch"
+    "busca": "pexels:41474847",
+    "alt_busca": "dark stone corridor torch"
    },
    {
     "dice": "Le muestran los instrumentos de tortura, uno por uno, y le explican para qué sirve cada uno.",
@@ -145,9 +148,10 @@
    },
    {
     "dice": "Para defenderla, dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes.",
-    "ver": "escena",
+    "ver": "stock",
     "pide": "a man in a black 17th century coat riding a horse along a muddy country road under grey clouds, seen from behind",
-    "busca": "horse rider country road"
+    "busca": "pexels:1462348",
+    "alt_busca": "horse rider country road"
    },
    {
     "dice": "Pero hay algo que vuelve esta historia todavía más extraña.",
@@ -176,9 +180,10 @@
    },
    {
     "dice": "¿Qué respondió Katharina frente al verdugo?",
-    "ver": "escena",
+    "ver": "stock",
     "pide": "an old woman's hands clasped in prayer in a dark room, a single candle, close-up",
-    "busca": "praying hands candle"
+    "busca": "pexels:4061215",
+    "alt_busca": "praying hands candle"
    },
    {
     "dice": "¿Y qué palabras quiso Kepler sobre su propia tumba, una tumba que la guerra iba a borrar?",
@@ -207,22 +212,19 @@
    "titulo": "El niño del cometa",
    "tomas": [
     {
-     "dice": "Johannes Kepler nació el 27 de diciembre de 1571 en Weil der Stadt, un pueblo del sur de Alemania.",
-     "ver": "escena",
+     "dice": "Johannes Kepler nació el 27 de diciembre de 1571 en Weil der Stadt, un pueblo del sur de Alemania. Nació antes de tiempo, pequeño y débil.",
+     "ver": "stock",
      "pide": "a small walled town in southern Germany in the 16th century, church tower, half-timbered houses, winter morning",
-     "rotulo": "Weil der Stadt · 1571"
-    },
-    {
-     "dice": "Nació antes de tiempo, pequeño y débil.",
-     "ver": "escena",
-     "pide": "a tiny newborn wrapped in linen in a wooden cradle by a fireplace, 16th century German house",
-     "busca": "wooden cradle"
+     "rotulo": "Weil der Stadt · 1571",
+     "alt_busca": "",
+     "busca": "pexels:15271436"
     },
     {
      "dice": "A los tres años sobrevivió a la viruela, pero la enfermedad le dejó la vista dañada para siempre.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a sick small boy lying in a simple bed, a mother's hand on his forehead, candlelight",
-     "busca": "candle dark room"
+     "busca": "pexels:6514239",
+     "alt_busca": "candle dark room"
     },
     {
      "dice": "Piénsalo: el hombre que iba a descifrar el cielo apenas podía ver bien las estrellas.",
@@ -245,9 +247,10 @@
     },
     {
      "dice": "Su madre, Katharina, era hija de un posadero.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "the interior of a 16th century German village inn, wooden tables, a woman in an apron, firelight",
-     "busca": "old tavern interior"
+     "busca": "pexels:5662826",
+     "alt_busca": "old tavern interior"
     },
     {
      "dice": "Tenía mal carácter, discutía con los vecinos y sabía de hierbas y remedios.",
@@ -265,10 +268,11 @@
     },
     {
      "dice": "En 1577, cuando Johannes tenía seis años, lo subió a una colina para mostrarle un cometa enorme que cruzaba la noche.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a woman and a six-year-old boy standing on a hill at night, seen from behind, pointing at a huge bright comet with a long tail",
-     "busca": "comet night sky",
-     "rotulo": "1577 · el gran cometa"
+     "busca": "pexels:10725327",
+     "rotulo": "1577 · el gran cometa",
+     "alt_busca": "comet night sky"
     },
     {
      "dice": "Kepler lo recordó toda su vida.",
@@ -278,9 +282,10 @@
     },
     {
      "dice": "Tres años después, su padre lo sacó de noche para ver un eclipse de Luna:",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a man and a small boy outside a farmhouse at night looking up at the moon, seen from behind",
-     "busca": "lunar eclipse"
+     "busca": "pexels:36750718",
+     "alt_busca": "lunar eclipse"
     },
     {
      "dice": "la Luna se volvía roja, como si se apagara.",
@@ -366,9 +371,10 @@
     },
     {
      "dice": "Kepler quedó fascinado.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a young student in a 16th century seminary library reading by a window, seen from the side, face in shadow",
-     "busca": "old library window light"
+     "busca": "pexels:33079675",
+     "alt_busca": "old library window light"
     },
     {
      "dice": "Para él no era solo una teoría. Era una forma más bella de entender lo que Dios había creado.",
@@ -384,33 +390,31 @@
     },
     {
      "dice": "En Graz, en Austria, necesitaban un profesor de matemáticas, y sus superiores lo eligieron a él.",
-     "ver": "escena",
-     "pide": "an old Austrian city on a river below a castle hill, late 16th century, view from a distance"
+     "ver": "stock",
+     "pide": "an old Austrian city on a river below a castle hill, late 16th century, view from a distance",
+     "alt_busca": "",
+     "busca": "pexels:31899496"
     },
     {
      "dice": "Kepler no quería ir. Sentía que lo alejaban de su vocación.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a young man in a black coat looking out of a small window at a rainy town, seen from behind",
-     "busca": "rain window"
+     "busca": "pexels:36574653",
+     "alt_busca": "rain window"
     },
     {
-     "dice": "Pero fue.",
+     "dice": "Pero fue. Y en Graz, además de dar clases a muy pocos alumnos, tenía que preparar calendarios con predicciones para el año.",
      "ver": "stock",
      "busca": "pexels:29673126",
      "pide": "a horse-drawn carriage on a muddy road through a forest, early morning mist",
      "alt_busca": "old road horse carriage"
     },
     {
-     "dice": "Y en Graz, además de dar clases a muy pocos alumnos, tenía que preparar calendarios con predicciones para el año.",
-     "ver": "escena",
-     "pide": "a 16th century printed almanac and astrological chart on a wooden desk with a quill and ink",
-     "busca": "old calendar paper quill"
-    },
-    {
      "dice": "En su primer calendario anunció un invierno muy frío y una invasión turca.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a snowy alpine village under a heavy winter sky, 1595",
-     "busca": "snow winter village"
+     "busca": "pexels:18717806",
+     "alt_busca": "snow winter village"
     },
     {
      "dice": "Las dos cosas ocurrieron, y su fama creció.",
@@ -431,14 +435,7 @@
    "titulo": "El secreto del universo",
    "tomas": [
     {
-     "dice": "Un día de julio de 1595, mientras dibujaba figuras en la pizarra para sus alumnos, Kepler creyó ver algo.",
-     "ver": "escena",
-     "pide": "a teacher in 16th century clothes drawing circles and triangles on a dark board in a small classroom, seen from behind",
-     "busca": "geometry chalk board",
-     "rotulo": "Graz · julio de 1595"
-    },
-    {
-     "dice": "Una idea que le pareció enviada desde arriba.",
+     "dice": "Un día de julio de 1595, mientras dibujaba figuras en la pizarra para sus alumnos, Kepler creyó ver algo. Una idea que le pareció enviada desde arriba.",
      "ver": "stock",
      "busca": "pexels:16746856",
      "pide": "rays of light breaking through dark clouds over a valley",
@@ -526,9 +523,10 @@
    ],
    "gancho": {
     "dice": "Pero en la tierra, las cosas estaban a punto de ponerse peligrosas.",
-    "ver": "escena",
+    "ver": "stock",
     "pide": "soldiers with pikes marching through a muddy town street, late 16th century, smoke in the air",
-    "busca": "old soldiers armor"
+    "busca": "pexels:7695127",
+    "alt_busca": "old soldiers armor"
    }
   },
   {
@@ -546,28 +544,25 @@
     },
     {
      "dice": "En Graz, el archiduque católico decidió que los protestantes debían convertirse o irse.",
-     "ver": "escena",
-     "pide": "a herald reading a decree aloud to a crowd in a town square, 1598, soldiers watching"
+     "ver": "stock",
+     "pide": "a herald reading a decree aloud to a crowd in a town square, 1598, soldiers watching",
+     "alt_busca": "",
+     "busca": "pexels:32767032"
     },
     {
-     "dice": "Kepler era luterano.",
+     "dice": "Kepler era luterano. Le ofrecieron quedarse si cambiaba de fe. Se negó.",
      "ver": "stock",
      "busca": "pexels:7790776",
      "pide": "an open lutheran bible on a wooden table in a plain room",
      "alt_busca": "old bible open"
     },
     {
-     "dice": "Le ofrecieron quedarse si cambiaba de fe. Se negó.",
-     "ver": "escena",
-     "pide": "a man in a black coat standing before officials at a long table in a candlelit hall, seen from behind",
-     "busca": "old hall candles"
-    },
-    {
      "dice": "En 1600 tuvo que abandonar la ciudad con su esposa, Barbara, y su hijastra, perdiendo buena parte de lo que tenían.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a family with a loaded horse cart leaving through a city gate on a cold morning, 1600, seen from behind",
-     "busca": "horse cart road",
-     "rotulo": "Graz · 1600"
+     "busca": "pexels:14638286",
+     "rotulo": "Graz · 1600",
+     "alt_busca": "horse cart road"
     },
     {
      "dice": "Fue a Praga.",
@@ -608,10 +603,11 @@
     },
     {
      "dice": "En octubre de 1601, Tycho enfermó y murió en pocos días.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a dying nobleman in a canopy bed in a dark 1601 room, people standing around with candles",
-     "busca": "candles dark room",
-     "rotulo": "Praga · octubre de 1601"
+     "busca": "pexels:12715452",
+     "rotulo": "Praga · octubre de 1601",
+     "alt_busca": "candles dark room"
     },
     {
      "dice": "Según contaron quienes estaban con él, repetía una frase en su delirio: que no parezca que he vivido en vano.",
@@ -627,8 +623,10 @@
     },
     {
      "dice": "Y heredó algo más valioso: treinta años de observaciones de Marte.",
-     "ver": "escena",
-     "pide": "pages of handwritten astronomical observation tables full of numbers on a desk, candlelight"
+     "ver": "stock",
+     "pide": "pages of handwritten astronomical observation tables full of numbers on a desk, candlelight",
+     "alt_busca": "",
+     "busca": "pexels:164686"
     }
    ],
    "gancho": {
@@ -656,15 +654,17 @@
     },
     {
      "dice": "Hizo miles de cálculos a mano, páginas y páginas, sin máquinas de ningún tipo.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a desk covered in stacks of handwritten pages full of numbers, an ink pot and quill, candle burning low at night",
-     "busca": "handwritten numbers paper"
+     "busca": "pexels:12955808",
+     "alt_busca": "handwritten numbers paper"
     },
     {
      "dice": "Y casi lo logró.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a man's hand holding a quill over a page of calculations, candlelight, close-up",
-     "busca": "quill ink close up"
+     "busca": "pexels:6752324",
+     "alt_busca": "quill ink close up"
     },
     {
      "dice": "Su mejor círculo se equivocaba apenas ocho minutos de arco.",
@@ -700,9 +700,10 @@
     },
     {
      "dice": "Tiró su círculo a la basura y probó otra forma.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "crumpled paper with drawn circles on a wooden floor beside a desk, candlelight",
-     "busca": "crumpled paper"
+     "busca": "pexels:8823858",
+     "alt_busca": "crumpled paper"
     },
     {
      "dice": "Una elipse, un círculo un poco aplastado, con el Sol no en el centro, sino en uno de sus focos.",
@@ -741,9 +742,9 @@
    ],
    "gancho": {
     "dice": "Pero el cielo que se ordenaba ante sus ojos contrastaba con una vida que estaba a punto de romperse.",
-    "ver": "escena",
+    "ver": "stock",
     "pide": "a lonely man standing at a window at night looking at the stars, a dark room behind him, seen from behind",
-    "busca": "window night stars"
+    "busca": "pexels:12024968"
    }
   },
   {
@@ -790,10 +791,11 @@
     },
     {
      "dice": "En 1611, Praga se llenó de soldados.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "soldiers with muskets and pikes filling a cobbled square of an old city, smoke, 1611",
-     "busca": "old city square",
-     "rotulo": "Praga · 1611"
+     "busca": "pexels:18122013",
+     "rotulo": "Praga · 1611",
+     "alt_busca": "old city square"
     },
     {
      "dice": "El emperador Rodolfo, su protector, fue obligado por su propio hermano a ceder el poder, y murió al año siguiente.",
@@ -803,21 +805,24 @@
     },
     {
      "dice": "Con la guerra llegaron las enfermedades.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a dim sickroom in 1611 with a small bed and a burning candle, a woman sitting in sorrow",
-     "busca": "candle sad"
+     "busca": "pexels:8564636",
+     "alt_busca": "candle sad"
     },
     {
      "dice": "El hijo favorito de Kepler, Friedrich, de seis años, murió de viruela, la misma enfermedad que a él le había dañado los ojos.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a small wooden toy horse on the floor of an empty dark room, candlelight",
-     "busca": "wooden toy"
+     "busca": "pexels:39625418",
+     "alt_busca": "wooden toy"
     },
     {
      "dice": "Pocos meses después murió su esposa, Barbara.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a funeral procession of a few mourners in black walking through a snowy churchyard, 1611",
-     "busca": "cemetery fog"
+     "busca": "pexels:6771012",
+     "alt_busca": "cemetery fog"
     },
     {
      "dice": "Kepler quedó solo con dos hijos pequeños, sin protector y sin sueldo seguro.",
@@ -828,15 +833,18 @@
     },
     {
      "dice": "Se mudó a Linz, en Austria, como profesor.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "an old Austrian city on the Danube with a castle on a hill, early 17th century",
-     "rotulo": "Linz · 1612"
+     "rotulo": "Linz · 1612",
+     "alt_busca": "",
+     "busca": "pexels:31603733"
     },
     {
      "dice": "Y un tiempo después hizo algo muy suyo: para elegir una nueva esposa, analizó a once candidatas, una por una, en una larga carta a un amigo,",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a long handwritten letter with a numbered list on a desk, a quill and inkpot, warm candlelight",
-     "busca": "old letter handwriting"
+     "busca": "pexels:10838691",
+     "alt_busca": "old letter handwriting"
     },
     {
      "dice": "con sus virtudes y defectos, como quien compara órbitas.",
@@ -847,22 +855,17 @@
     },
     {
      "dice": "Eligió a Susanna, una joven huérfana y humilde. Fue un buen matrimonio.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a modest 17th century wedding in a small church, a young bride and groom seen from behind",
-     "busca": "old church wedding"
+     "busca": "pexels:12266311",
+     "alt_busca": "old church wedding"
     },
     {
-     "dice": "Pero los años no le dieron respiro: varios de los hijos que tuvieron murieron siendo muy pequeños.",
+     "dice": "Pero los años no le dieron respiro: varios de los hijos que tuvieron murieron siendo muy pequeños. Kepler seguía calculando. Era su forma de no hundirse.",
      "ver": "stock",
      "busca": "pexels:36975554",
      "pide": "a candle just extinguished, a thin line of smoke in the dark",
      "alt_busca": "candle extinguished smoke"
-    },
-    {
-     "dice": "Kepler seguía calculando. Era su forma de no hundirse.",
-     "ver": "escena",
-     "pide": "a tired man writing at a cluttered desk late at night, face hidden in shadow, papers everywhere",
-     "busca": "desk candle night"
     },
     {
      "dice": "Mientras afuera todo se desordenaba, en el cielo encontraba un orden que no fallaba.",
@@ -874,9 +877,9 @@
    ],
    "gancho": {
     "dice": "Entonces llegó la carta que nadie quiere recibir.",
-    "ver": "escena",
+    "ver": "stock",
     "pide": "a sealed letter with a red wax seal on a dark wooden table, candlelight",
-    "busca": "wax seal letter"
+    "busca": "pexels:28575706"
    }
   },
   {
@@ -884,51 +887,39 @@
    "tomas": [
     {
      "dice": "En 1615, en Leonberg, el pueblo donde vivía la madre de Kepler,",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a small hilltop town in Württemberg in the early 17th century, church spire, vineyards, grey sky",
-     "rotulo": "Leonberg · 1615"
+     "rotulo": "Leonberg · 1615",
+     "alt_busca": "",
+     "busca": "pexels:27578701"
     },
     {
-     "dice": "una vecina llamada Ursula Reinbold empezó a decir que Katharina la había envenenado con una bebida.",
-     "ver": "escena",
+     "dice": "una vecina llamada Ursula Reinbold empezó a decir que Katharina la había envenenado con una bebida. Katharina tenía unos sesenta y ocho años.",
+     "ver": "stock",
      "pide": "two women arguing in a narrow street of a German village, one pointing an accusing finger, 1615",
-     "busca": "village street old"
+     "busca": "pexels:15526447",
+     "alt_busca": "village street old"
     },
     {
-     "dice": "Katharina tenía unos sesenta y ocho años.",
-     "ver": "escena",
-     "pide": "an old peasant woman in a headscarf sitting alone by a hearth, face partly in shadow",
-     "busca": "old woman hands"
-    },
-    {
-     "dice": "Era viuda, curaba con hierbas, hablaba de más y se peleaba con medio pueblo.",
+     "dice": "Era viuda, curaba con hierbas, hablaba de más y se peleaba con medio pueblo. Justo el tipo de mujer que, en aquella Europa, terminaba señalada.",
      "ver": "stock",
      "busca": "pexels:5480248",
      "pide": "bundles of dried herbs and roots on a wooden table, an old woman's hands sorting them",
      "alt_busca": "dried herbs bundles"
     },
     {
-     "dice": "Justo el tipo de mujer que, en aquella Europa, terminaba señalada.",
-     "ver": "escena",
-     "pide": "villagers pointing at an old woman in a headscarf in a muddy village street, 1615"
-    },
-    {
-     "dice": "Pronto se sumaron otras voces.",
-     "ver": "escena",
+     "dice": "Pronto se sumaron otras voces. Que un niño se había enfermado después de que ella lo tocara.",
+     "ver": "stock",
      "pide": "villagers whispering in a group in the square of a German village, suspicious looks, 1615",
-     "busca": "crowd shadows"
-    },
-    {
-     "dice": "Que un niño se había enfermado después de que ella lo tocara.",
-     "ver": "escena",
-     "pide": "a sick child in a small bed in a peasant house, candlelight",
-     "busca": "sick child bed old"
+     "busca": "pexels:25381408",
+     "alt_busca": "crowd shadows"
     },
     {
      "dice": "Que unos animales habían muerto.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a dead cow lying in a muddy barnyard under a grey sky",
-     "busca": "barn old"
+     "busca": "pexels:20809462",
+     "alt_busca": "barn old"
     },
     {
      "dice": "Que entraba a las casas cerradas.",
@@ -953,9 +944,10 @@
     },
     {
      "dice": "Katharina intentó arreglar el asunto ofreciéndole una copa de plata al funcionario local.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "an old woman offering a silver goblet to a stern official sitting at a desk, 17th century office",
-     "busca": "silver goblet"
+     "busca": "pexels:31184288",
+     "alt_busca": "silver goblet"
     },
     {
      "dice": "Eso solo la hundió más.",
@@ -966,8 +958,10 @@
     },
     {
      "dice": "En esos años, en el sur de Alemania, miles de personas fueron juzgadas por brujería, y muchas terminaron en la hoguera.",
-     "ver": "escena",
-     "pide": "an old woman standing before stern judges at a long wooden table in a dim courtroom, 1620"
+     "ver": "stock",
+     "pide": "an old woman standing before stern judges at a long wooden table in a dim courtroom, 1620",
+     "alt_busca": "",
+     "busca": "pexels:14766052"
     },
     {
      "dice": "Kepler, el matemático del emperador, recibió la noticia lejos, en Linz.",
@@ -1003,15 +997,17 @@
     },
     {
      "dice": "En ella, un joven llamado Duracoto vive con su madre, Fiolxhilde, una mujer sabia que vende hierbas y que puede llamar a un espíritu.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "an old wise woman with herbs in a stone hut on a cold northern island, a young man beside her, firelight",
-     "busca": "herbs fire hut"
+     "busca": "pexels:34101135",
+     "alt_busca": "herbs fire hut"
     },
     {
      "dice": "Ese espíritu los lleva de viaje a la Luna,",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a vast moonlit sky over a dark sea, the full moon huge on the horizon, dreamlike",
-     "busca": "moon over sea"
+     "busca": "pexels:33234762",
+     "alt_busca": "moon over sea"
     },
     {
      "dice": "y desde allí el joven describe cómo se vería la Tierra girando en el cielo.",
@@ -1033,17 +1029,11 @@
      "busca": "Kepler Somnium"
     },
     {
-     "dice": "Kepler nunca lo publicó en vida.",
+     "dice": "Kepler nunca lo publicó en vida. Pero copias del manuscrito circularon.",
      "ver": "stock",
      "busca": "pexels:2355408",
      "pide": "loose handwritten manuscript pages on a desk, candlelight",
      "alt_busca": "old manuscript pages"
-    },
-    {
-     "dice": "Pero copias del manuscrito circularon.",
-     "ver": "escena",
-     "pide": "hands passing a bundle of handwritten pages in a dim tavern, 17th century",
-     "busca": "old manuscript hands"
     },
     {
      "dice": "Y piénsalo un momento:",
@@ -1054,35 +1044,32 @@
     },
     {
      "dice": "un hijo que escribe sobre una madre que sabe de hierbas y habla con espíritus,",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "an old woman grinding herbs in a mortar by a window, seen from behind",
-     "busca": "mortar pestle herbs"
+     "busca": "pexels:5480036",
+     "alt_busca": "mortar pestle herbs"
     },
     {
      "dice": "mientras su madre real, que sabe de hierbas, es acusada de hechicera.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "villagers pointing at an old woman standing alone in a muddy street, 1615",
-     "busca": "old woman alone"
+     "busca": "pexels:13517378",
+     "alt_busca": "old woman alone"
     },
     {
-     "dice": "Años más tarde, en las notas que agregó al texto, Kepler sospechó que su sueño había dado munición a quienes hablaban contra ella.",
+     "dice": "Años más tarde, en las notas que agregó al texto, Kepler sospechó que su sueño había dado munición a quienes hablaban contra ella. No sabemos si fue así. Pero él lo cargó como una culpa.",
      "ver": "real",
      "busca": "Kepler Somnium notes 1634",
      "como": "copia",
      "alt": "old book notes margin"
-    },
-    {
-     "dice": "No sabemos si fue así. Pero él lo cargó como una culpa.",
-     "ver": "stock",
-     "busca": "rain window night",
-     "pide": "rain running down a small window at night, a candle inside"
     }
    ],
    "gancho": {
     "dice": "Mientras tanto, la acusación se convirtió en un proceso. Y el proceso, en una celda.",
-    "ver": "escena",
+    "ver": "stock",
     "pide": "a heavy iron-bound wooden prison door in a stone wall, a torch beside it",
-    "busca": "prison door old"
+    "busca": "pexels:35297018",
+    "alt_busca": "prison door old"
    }
   },
   {
@@ -1090,28 +1077,33 @@
    "tomas": [
     {
      "dice": "En agosto de 1620, Katharina fue arrestada.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "armed bailiffs at the door of a small half-timbered house at dawn, an old woman being taken away, seen from behind",
-     "busca": "old house door",
-     "rotulo": "Leonberg · agosto de 1620"
+     "busca": "pexels:32980650",
+     "rotulo": "Leonberg · agosto de 1620",
+     "alt_busca": "old house door"
     },
     {
      "dice": "La llevaron a Güglingen y la encerraron encadenada.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a small walled German town with a stone tower used as a prison, early 17th century, dusk",
-     "rotulo": "Güglingen"
+     "rotulo": "Güglingen",
+     "alt_busca": "",
+     "busca": "pexels:24738018"
     },
     {
      "dice": "Tenía más de setenta años.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "an old woman's wrinkled hands with an iron shackle on the wrist, straw floor, close-up",
-     "busca": "rusty chains"
+     "busca": "pexels:5140412",
+     "alt_busca": "rusty chains"
     },
     {
      "dice": "Estuvo así catorce meses, y su familia tuvo que pagar incluso a los guardias que la vigilaban.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "two guards playing dice at a table beside a prison cell door, candlelight, 1620",
-     "busca": "old coins table"
+     "busca": "pexels:32868382",
+     "alt_busca": "old coins table"
     },
     {
      "dice": "Kepler podría haberse quedado lejos, cuidando su nombre y su puesto.",
@@ -1128,21 +1120,24 @@
     },
     {
      "dice": "Dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes para defenderla.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a man on horseback crossing a wooden bridge over a river at dusk, 1620, seen from behind",
-     "busca": "horse bridge"
+     "busca": "pexels:4082489",
+     "alt_busca": "horse bridge"
     },
     {
      "dice": "Leyó cada acusación. Respondió cada testimonio.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "stacks of legal documents tied with string on a table, a man's hand turning a page, candlelight",
-     "busca": "old legal documents"
+     "busca": "pexels:5207503",
+     "alt_busca": "old legal documents"
     },
     {
      "dice": "Escribió, con la paciencia con la que había calculado la órbita de Marte, una defensa larga y minuciosa, punto por punto,",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a long handwritten defense document with numbered points, quill resting on it, candle",
-     "busca": "handwriting quill"
+     "busca": "pexels:12944758",
+     "alt_busca": "handwriting quill"
     },
     {
      "dice": "para mostrar que cada desgracia del pueblo tenía una explicación natural.",
@@ -1152,16 +1147,10 @@
      "alt_busca": "old book light"
     },
     {
-     "dice": "El hombre que había demostrado que el cielo obedece leyes intentaba demostrar, ahora, que la tierra también.",
+     "dice": "El hombre que había demostrado que el cielo obedece leyes intentaba demostrar, ahora, que la tierra también. Que un niño enfermo es un niño enfermo.",
      "ver": "frase",
      "texto": "EL CIELO OBEDECE LEYES. LA TIERRA TAMBIÉN",
      "busca": "Astronomia nova Mars orbit diagram"
-    },
-    {
-     "dice": "Que un niño enfermo es un niño enfermo.",
-     "ver": "stock",
-     "busca": "child hand bed",
-     "pide": "a small child's hand resting on a blanket in a simple bed, candlelight"
     },
     {
      "dice": "Que una vaca muerta es una vaca muerta.",
@@ -1240,17 +1229,11 @@
      "alt_busca": "saturn planet"
     },
     {
-     "dice": "Kepler encontró la regla exacta que une esos tiempos con esas distancias. Una sola regla, para todos los planetas.",
+     "dice": "Kepler encontró la regla exacta que une esos tiempos con esas distancias. Una sola regla, para todos los planetas. Como si el universo entero hubiera sido afinado con el mismo diapasón.",
      "ver": "stock",
      "busca": "pexels:12491775",
      "pide": "a hand drawing elliptical orbits with a compass on paper, candlelight",
      "alt_busca": "orbits diagram"
-    },
-    {
-     "dice": "Como si el universo entero hubiera sido afinado con el mismo diapasón.",
-     "ver": "stock",
-     "busca": "tuning fork",
-     "pide": "a metal tuning fork on a wooden table, close-up"
     },
     {
      "dice": "En 1619, con el proceso contra su madre en marcha, Kepler publicó La armonía del mundo.",
@@ -1288,9 +1271,10 @@
     },
     {
      "dice": "Kepler estaba convencido de que el universo era una gran pieza de música.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a starry night sky above an old organ in a dark cathedral, dreamlike, 17th century",
-     "busca": "cathedral organ"
+     "busca": "pexels:33677269",
+     "alt_busca": "cathedral organ"
     },
     {
      "dice": "Que cada planeta, al acelerar y frenar en su elipse, cantaba una melodía que nadie oye pero que se puede calcular.",
@@ -1333,50 +1317,43 @@
     },
     {
      "dice": "Lo escribió un hombre con su madre encadenada, en un continente que empezaba a arder en guerra.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a burning village on the horizon at dusk, smoke over fields, 1619",
-     "busca": "fire smoke field"
+     "busca": "pexels:18846093",
+     "alt_busca": "fire smoke field"
     }
    ],
    "gancho": {
     "dice": "Unos meses después, a su madre la llevaron frente al verdugo.",
-    "ver": "escena",
+    "ver": "stock",
     "pide": "an executioner in a dark hood standing in a stone room lit by a brazier, seen from a distance",
-    "busca": "dark room fire"
+    "busca": "pexels:19853103",
+    "alt_busca": "dark room fire"
    }
   },
   {
    "titulo": "Frente a los instrumentos",
    "tomas": [
     {
-     "dice": "En septiembre de 1621, el tribunal decidió un último paso.",
-     "ver": "escena",
+     "dice": "En septiembre de 1621, el tribunal decidió un último paso. No la torturarían, pero la llevarían ante el verdugo para que viera los instrumentos de tortura y le explicarían, uno por uno, para qué servían.",
+     "ver": "stock",
      "pide": "a small walled German town with a stone tower used as a prison, early 17th century, dusk",
-     "rotulo": "Güglingen · septiembre de 1621"
+     "rotulo": "Güglingen · septiembre de 1621",
+     "alt_busca": "",
+     "busca": "pexels:16153573"
     },
     {
-     "dice": "No la torturarían, pero la llevarían ante el verdugo para que viera los instrumentos de tortura y le explicarían, uno por uno, para qué servían.",
-     "ver": "escena",
-     "pide": "iron torture tools laid out on a wooden table in a dark cellar, a single torch",
-     "busca": "old iron tools"
-    },
-    {
-     "dice": "Era una forma de quebrar a los acusados por el miedo.",
+     "dice": "Era una forma de quebrar a los acusados por el miedo. Muchos confesaban ahí mismo cualquier cosa.",
      "ver": "real",
      "busca": "Daumenschraube",
      "alt": "rusty iron chains"
     },
     {
-     "dice": "Muchos confesaban ahí mismo cualquier cosa.",
-     "ver": "stock",
-     "busca": "dark shadows",
-     "pide": "dark shadows of people on a stone wall lit by a torch"
-    },
-    {
      "dice": "Katharina tenía setenta y cuatro años.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "an old woman in a plain dress standing in a dark stone room facing a hooded man, seen from behind",
-     "busca": "old woman shadow"
+     "busca": "pexels:7216020",
+     "alt_busca": "old woman shadow"
     },
     {
      "dice": "Según las actas del proceso, respondió que podían hacer con ella lo que quisieran, que aunque le arrancaran las venas una por una, no tenía nada que confesar.",
@@ -1386,9 +1363,10 @@
     },
     {
      "dice": "Y se puso a rezar el Padrenuestro.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "an old woman's hands clasped in prayer, close-up, candlelight",
-     "busca": "praying hands"
+     "busca": "pexels:18941327",
+     "alt_busca": "praying hands"
     },
     {
      "dice": "No confesó.",
@@ -1397,9 +1375,10 @@
     },
     {
      "dice": "En octubre de 1621, después de catorce meses encadenada, fue liberada.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "an old woman walking out of a dark stone doorway into morning light, seen from behind",
-     "busca": "door light"
+     "busca": "pexels:14350482",
+     "alt_busca": "door light"
     },
     {
      "dice": "Su hijo había ganado.",
@@ -1409,9 +1388,10 @@
     },
     {
      "dice": "Pero no pudo volver tranquila a su pueblo, donde algunos todavía querían verla muerta.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a German village street at dusk with people watching from windows and doorways",
-     "busca": "village dusk"
+     "busca": "pexels:18720262",
+     "alt_busca": "village dusk"
     },
     {
      "dice": "Murió en abril de 1622, seis meses después de salir libre.",
@@ -1433,17 +1413,11 @@
      "busca": "Hexenverbrennung Holzschnitt"
     },
     {
-     "dice": "La mayoría no tenía a nadie que leyera las acusaciones una por una ni que escribiera su defensa.",
+     "dice": "La mayoría no tenía a nadie que leyera las acusaciones una por una ni que escribiera su defensa. Katharina tuvo a un hijo que había aprendido a desconfiar de cualquier conclusión que no estuviera respaldada por los datos.",
      "ver": "stock",
      "busca": "pexels:39047634",
      "pide": "stacks of old handwritten court documents on a table",
      "alt_busca": "old documents"
-    },
-    {
-     "dice": "Katharina tuvo a un hijo que había aprendido a desconfiar de cualquier conclusión que no estuviera respaldada por los datos.",
-     "ver": "escena",
-     "pide": "a man reading documents by candlelight, his face hidden in shadow, papers covered in notes",
-     "busca": "reading candlelight"
     },
     {
      "dice": "Ese hijo no cambió el mundo de los juicios por brujería.",
@@ -1471,17 +1445,11 @@
    "titulo": "Excluido de su propia iglesia",
    "tomas": [
     {
-     "dice": "Kepler había perdido su casa en Graz por negarse a dejar de ser luterano.",
+     "dice": "Kepler había perdido su casa en Graz por negarse a dejar de ser luterano. Y sin embargo, en Linz, el pastor de su propia iglesia le negó la comunión.",
      "ver": "stock",
      "busca": "pexels:37533517",
      "pide": "the ruins of an old stone house in the rain",
      "alt_busca": "old house ruins"
-    },
-    {
-     "dice": "Y sin embargo, en Linz, el pastor de su propia iglesia le negó la comunión.",
-     "ver": "escena",
-     "pide": "an old Austrian city on the Danube with a castle on a hill, early 17th century",
-     "rotulo": "Linz"
     },
     {
      "dice": "¿El motivo? Kepler no aceptaba firmar un documento que todos los luteranos debían aceptar,",
@@ -1591,10 +1559,11 @@
     },
     {
      "dice": "En 1626, en Linz, la ciudad fue sitiada durante un levantamiento de campesinos, y el taller donde imprimía su obra se quemó.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a burning printing workshop at night in an old town, wooden press in flames, 1626",
-     "busca": "fire night",
-     "rotulo": "Linz · 1626"
+     "busca": "pexels:11688878",
+     "rotulo": "Linz · 1626",
+     "alt_busca": "fire night"
     },
     {
      "dice": "Kepler tuvo que irse otra vez.",
@@ -1648,17 +1617,11 @@
      "alt": "old castle"
     },
     {
-     "dice": "Wallenstein quería horóscopos.",
+     "dice": "Wallenstein quería horóscopos. Kepler quería tiempo y una imprenta para seguir trabajando.",
      "ver": "stock",
      "busca": "pexels:37438529",
      "pide": "an old astrological chart with zodiac signs on a desk",
      "alt_busca": "zodiac astrology old"
-    },
-    {
-     "dice": "Kepler quería tiempo y una imprenta para seguir trabajando.",
-     "ver": "escena",
-     "pide": "a wooden printing press in a dim workshop with freshly printed pages hanging to dry, 17th century",
-     "busca": "old printing press"
     },
     {
      "dice": "Pero el dinero prometido tampoco llegó.",
@@ -1670,9 +1633,10 @@
    ],
    "gancho": {
     "dice": "Su último viaje empezó por una deuda.",
-    "ver": "escena",
+    "ver": "stock",
     "pide": "an old man on a thin horse riding alone along a cold road in late autumn, bare trees, 1630, seen from behind",
-    "busca": "autumn road"
+    "busca": "pexels:3854867",
+    "alt_busca": "autumn road"
    }
   },
   {
@@ -1680,10 +1644,11 @@
    "tomas": [
     {
      "dice": "En el otoño de 1630, Kepler salió a caballo hacia Ratisbona, donde estaba reunida la corte imperial.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a lone rider approaching a walled city with a stone bridge over a wide river, autumn 1630",
-     "busca": "old stone bridge river",
-     "rotulo": "Ratisbona · 1630"
+     "busca": "pexels:15153792",
+     "rotulo": "Ratisbona · 1630",
+     "alt_busca": "old stone bridge river"
     },
     {
      "dice": "Iba a reclamar los sueldos que le debían desde hacía años. Necesitaba ese dinero para su familia.",
@@ -1694,9 +1659,10 @@
     },
     {
      "dice": "Llegó enfermo, con fiebre, y murió el 15 de noviembre.",
-     "ver": "escena",
+     "ver": "stock",
      "pide": "a sickbed in a rented room, a candle burning down, an empty chair, November 1630",
-     "busca": "candle burning down"
+     "busca": "pexels:7317665",
+     "alt_busca": "candle burning down"
     },
     {
      "dice": "Lo enterraron en un cementerio de la ciudad.",
@@ -1704,15 +1670,9 @@
      "busca": "File:Plan - Ratisbona - Regensburg - Hollar - Merian - um 1644.jpg"
     },
     {
-     "dice": "Pocos años después, la guerra arrasó ese lugar, y nadie volvió a saber dónde estaban sus restos.",
+     "dice": "Pocos años después, la guerra arrasó ese lugar, y nadie volvió a saber dónde estaban sus restos. Pero quedaron las palabras que él mismo había preparado para su tumba. Decían:",
      "ver": "real",
      "busca": "File:Hanging from The Miseries and Misfortunes of War by Jacques Callot.jpg"
-    },
-    {
-     "dice": "Pero quedaron las palabras que él mismo había preparado para su tumba. Decían:",
-     "ver": "stock",
-     "busca": "old stone inscription",
-     "pide": "an old stone grave inscription covered with moss"
     },
     {
      "dice": "medí los cielos, ahora mido las sombras de la tierra. Mi mente era del cielo, la sombra de mi cuerpo yace aquí.",
@@ -1741,16 +1701,11 @@
      "busca": "Keplerdenkmal Regensburg"
     },
     {
-     "dice": "Un niño casi ciego que vio un cometa de la mano de su madre.",
-     "ver": "escena",
+     "dice": "Un niño casi ciego que vio un cometa de la mano de su madre. Un hombre que, años después, soltó todo para ir a sacarla de la celda.",
+     "ver": "stock",
      "pide": "a woman and a small boy on a hill at night, seen from behind, a bright comet in the sky",
-     "busca": "comet night"
-    },
-    {
-     "dice": "Un hombre que, años después, soltó todo para ir a sacarla de la celda.",
-     "ver": "escena",
-     "pide": "a man standing at an open prison door with light streaming in, seen from behind",
-     "busca": "door light dark"
+     "busca": "pexels:4895721",
+     "alt_busca": "comet night"
     },
     {
      "dice": "Para Kepler, buscar las leyes del cielo y buscar a Dios nunca fueron dos caminos. Era el mismo, y lo recorrió hasta el final.",
