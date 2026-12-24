@@ -1,0 +1,19 @@
+# Prueba corta de la segunda fuente gratis de escenas con IA (Pollinations, sin clave). No toca nada más.
+name: Probar segunda IA
+on: { workflow_dispatch: {} }
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - run: |
+          mkdir out; n=0
+          for p in "a single candle burning on a wooden desk at night, 17th century, sepia engraving style" \
+                   "an old leather-bound book open on a table with handwritten astronomical diagrams, 17th century" \
+                   "night sky full of stars over a small german village, 1600s, sepia photograph style"; do
+            n=$((n+1)); q=$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "$p")
+            s=$(date +%s); curl -s -m 180 -o out/p$n.jpg -w "%{http_code} %{content_type} %{size_download}\n" "https://image.pollinations.ai/prompt/$q?width=1344&height=768&model=flux&nologo=true&seed=$n"; echo "tardó $(( $(date +%s)-s )) s"
+            sleep 16
+          done; ls -la out
+      - uses: actions/upload-artifact@v4
+        with: { name: ia2, path: out }
