@@ -222,7 +222,8 @@ def short(imagenes: list[str], audio: str, palabras: list, gancho: str, cierre: 
 
 
 # ------------------------------------------------------------------ miniatura
-def miniatura(retrato: str | None, lineas: list[str], salida: Path, sub: str = "", w=1280, h=720) -> None:
+def miniatura(retrato: str | None, lineas: list[str], salida: Path, sub: str = "", w=1280, h=720,
+              objeto: str | None = None) -> None:
     """Como las del canal de referencia: el retrato real en sepia a la izquierda sobre fondo oscuro, y a la derecha
     2 o 3 líneas enormes en letra condensada: la primera blanca, la última amarilla. Opcional, una línea chica abajo."""
     img = E.mesa(w, h).copy()
@@ -235,6 +236,8 @@ def miniatura(retrato: str | None, lineas: list[str], salida: Path, sub: str = "
         for x in range(foto.width):   # se funde hacia la derecha con el fondo oscuro
             dm.line([(x, 0), (x, h)], fill=int(255 * min(1.0, max(0.0, (foto.width - x) / (foto.width * 0.45))) ** 1.3))
         img.paste(foto, (0, 0), mascara)
+    if objeto:
+        _objeto_marcado(img, objeto, w, h)
     d = ImageDraw.Draw(img)
     pal = [p.upper() for p in lineas[:3]] or ["?"]
     tam = int(h * (0.24 if len(pal) <= 2 else 0.18))
@@ -254,6 +257,35 @@ def miniatura(retrato: str | None, lineas: list[str], salida: Path, sub: str = "
         d.text((w * 0.965 - d.textlength(sub.upper(), font=fs), y + tam * 0.08), sub.upper(), font=fs, fill=(240, 232, 214),
                stroke_width=2, stroke_fill=(0, 0, 0))
     img.save(salida, quality=93)
+
+
+def _objeto_marcado(img, objeto: str, w: int, h: int) -> None:
+    """Lo que no encaja, en color y dentro de un círculo rojo sobre el retrato en sepia, con una flecha hacia el texto:
+    la rareza que da intriga (por ejemplo, un huevo de chocolate sobre la mesa de la última cena)."""
+    diam = int(h * 0.37)
+    cx, cy = int(w * 0.125), int(h * 0.735)
+    foto = ImageOps.fit(Image.open(objeto).convert("RGB"), (diam, diam), centering=(0.5, 0.5))
+    foto = ImageEnhance.Color(ImageEnhance.Contrast(foto).enhance(1.15)).enhance(1.25)
+    circ = Image.new("L", (diam, diam), 0)
+    ImageDraw.Draw(circ).ellipse((0, 0, diam - 1, diam - 1), fill=255)
+    sombra = Image.new("L", (diam + 40, diam + 40), 0)
+    ImageDraw.Draw(sombra).ellipse((20, 26, diam + 20, diam + 26), fill=170)
+    img.paste((0, 0, 0), (cx - diam // 2 - 20, cy - diam // 2 - 20), sombra.filter(ImageFilter.GaussianBlur(14)))
+    img.paste(foto, (cx - diam // 2, cy - diam // 2), circ)
+    d = ImageDraw.Draw(img)
+    rojo, grueso = (226, 28, 28), max(9, h // 70)
+    d.ellipse((cx - diam // 2 - grueso, cy - diam // 2 - grueso, cx + diam // 2 + grueso, cy + diam // 2 + grueso),
+              outline=rojo, width=grueso)
+    # flecha desde el lado del texto hasta el borde del círculo
+    x0, y0 = int(w * 0.60), int(h * 0.88)
+    x1, y1 = cx + diam // 2 + grueso * 2, cy + int(diam * 0.12)
+    d.line([(x0, y0), (x1, y1)], fill=rojo, width=grueso + 3)
+    import math
+    ang = math.atan2(y1 - y0, x1 - x0)
+    largo_p = grueso * 4.2
+    pts = [(x1, y1), (x1 - largo_p * math.cos(ang - 0.45), y1 - largo_p * math.sin(ang - 0.45)),
+           (x1 - largo_p * math.cos(ang + 0.45), y1 - largo_p * math.sin(ang + 0.45))]
+    d.polygon(pts, fill=rojo)
 
 
 def medir(archivo: Path) -> dict:

@@ -104,11 +104,16 @@ def producir(g: dict, sal: Path, prueba=False, muestra=False) -> dict:
     if persona:
         r = I.buscar(mi.get("busca") or (persona + " portrait"), tr / "img" / "retrato.jpg", persona)
         retrato = None if r.get("tarjeta") else r["archivo"]
+    objeto = None
+    if mi.get("objeto"):   # lo que no encaja en la imagen, marcado en rojo (una foto de Pexels "pexels:ID" o un File: real)
+        o = mi["objeto"]
+        rs = F.stock(o, tr / "img", 1) if o.startswith("pexels:") else [I.buscar(o, tr / "img" / "objeto.jpg", "")]
+        objeto = rs[0]["archivo"] if rs and not rs[0].get("tarjeta") else None
     versiones = mi.get("versiones") or [mi.get("palabras") or [g["titulo"][:16]]]
     miniaturas = []
     for i, v in enumerate(versiones[:1 if muestra else 3], 1):
         nombre_m = "miniatura.jpg" if i == 1 else f"miniatura-{i}.jpg"
-        M.miniatura(retrato, v, sal / nombre_m, mi.get("sub", ""))
+        M.miniatura(retrato, v, sal / nombre_m, mi.get("sub", ""), objeto=objeto if i == 1 or mi.get("objeto_en_todas") else None)
         miniaturas.append(nombre_m)
     shorts = []
     musica_fondo = str(tr / "largo" / "musica" / "fondo.wav") if musica else None

@@ -1,44 +1,28 @@
 {
  "id": "pascua-costumbre-pagana",
- "tema": "La Pascua del 14 de Nisán que Jesús dejó, los obispos que la defendieron hasta la muerte y cómo terminó reemplazada por una fiesta de huevos y conejos",
+ "tema": "Cómo la Pascua del 14 de Nisán que Jesús y los apóstoles guardaron fue reemplazada y terminó asociada a conejos, huevos y una diosa",
  "titulo": "Jesús nunca comió huevos de Pascua: la cena que un emperador cambió en el año 325",
  "titulos_alt": [
   "¿Chocolate en la última cena? La Pascua que se borró en el año 325",
   "El obispo que desafió a Roma por una fecha que hoy casi nadie recuerda"
  ],
- "canal_nombre": "Tinta y Ceniza",
  "frase_canal": "Las historias que los libros cuentan en voz baja",
- "resumen": "Hacia el año 190, un anciano obispo de Éfeso escribió una carta al obispo de Roma sabiendo que podían expulsarlo. Defendía la Pascua del 14 de Nisán, la cena que Jesús pidió recordar, tal como la habían guardado el apóstol Juan, Policarpo y otros obispos mártires. Este documental sigue esa carta y las fuentes de la época: Eusebio de Cesarea, la carta de Constantino tras el concilio de Nicea (325), el sínodo de Antioquía y las historias de la Iglesia de J. W. C. Wand y de la Biblioteca de Autores Cristianos. Cuenta cómo esa costumbre fue abandonada y cómo la fiesta terminó con huevos, conejos y el nombre de una diosa. Al final queda una pregunta abierta.",
+ "resumen": "Jesús celebró la Pascua el 14 de Nisán y pidió a sus discípulos que la recordaran. Durante generaciones, las iglesias de Asia la guardaron en esa fecha y decían haberlo aprendido del apóstol Juan. Roma prefería el domingo. Tras dos siglos de disputa, el emperador Constantino y el concilio de Nicea, en el año 325, impusieron una sola fecha y prohibieron seguir la costumbre antigua. Siglos después la fiesta tomó en inglés y en alemán el nombre de una diosa, y aparecieron el conejo y los huevos. Este documental sigue las fuentes, separa lo que está probado de lo que se discute y deja una pregunta abierta.",
  "fuentes": [
   {
    "autor": "La Biblia (Reina-Valera 1909)",
-   "obra": "Éxodo 12; Lucas 22; Marcos 2; Hechos 5 y 20; 1 Corintios 5 y 11; Daniel 7",
+   "obra": "Éxodo 12; Lucas 22; 1 Corintios 5 y 11; Ezequiel 8; Daniel 7",
    "anio": 1909
   },
   {
-   "autor": "Eusebio de Cesarea, trad. Paul L. Maier",
-   "obra": "Historia de la Iglesia, libro V, 23-25 (Portavoz, pp. 199-200)",
-   "anio": 2010
+   "autor": "Eusebio de Cesarea",
+   "obra": "Historia Eclesiástica, libro V, capítulos 23 y 24",
+   "anio": 325
   },
   {
    "autor": "Eusebio de Cesarea",
-   "obra": "Vida de Constantino, libro III, 18-20",
+   "obra": "Vida de Constantino, libro III, capítulos 18 a 20",
    "anio": 339
-  },
-  {
-   "autor": "J. W. C. Wand",
-   "obra": "A History of the Early Church to A.D. 500, pp. 82-83",
-   "anio": 1937
-  },
-  {
-   "autor": "Biblioteca de Autores Cristianos",
-   "obra": "Historia de la Iglesia I. Edad Antigua, p. 150",
-   "anio": 1950
-  },
-  {
-   "autor": "Martirio de Policarpo",
-   "obra": "Carta de la iglesia de Esmirna, 9",
-   "anio": 156
   },
   {
    "autor": "Sínodo de Antioquía",
@@ -46,9 +30,19 @@
    "anio": 341
   },
   {
+   "autor": "Martirio de Policarpo",
+   "obra": "Carta de la iglesia de Esmirna, capítulo 9",
+   "anio": 156
+  },
+  {
    "autor": "Beda el Venerable",
-   "obra": "De temporum ratione, 15",
+   "obra": "De temporum ratione, capítulo 15 (trad. Faith Wallis)",
    "anio": 725
+  },
+  {
+   "autor": "Jacob Grimm",
+   "obra": "Deutsche Mythologie",
+   "anio": 1835
   },
   {
    "autor": "Georg Franck von Franckenau",
@@ -56,27 +50,38 @@
    "anio": 1682
   },
   {
+   "autor": "Alexander Hislop",
+   "obra": "The Two Babylons",
+   "anio": 1853
+  },
+  {
    "autor": "Stephen Winick, Biblioteca del Congreso de EE. UU.",
-   "obra": "Ostara and the Hare",
+   "obra": "Ostara and the Hare: Not Ancient, but Not As Modern As Some Skeptics Think",
    "anio": 2016
   },
   {
-   "autor": "Iglesia de Dios Sociedad Misionera Mundial",
-   "obra": "Historia de la abolición de la Pascua del nuevo pacto",
-   "anio": 2020
+   "autor": "J. W. C. Wand",
+   "obra": "A History of the Early Church to A.D. 500",
+   "anio": 1937
+  },
+  {
+   "autor": "Bernardino Llorca (BAC)",
+   "obra": "Historia de la Iglesia Católica, tomo I",
+   "anio": 1950
   }
  ],
  "miniatura": {
   "persona": "La última cena",
   "busca": "File:Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg",
+  "objeto": "pexels:2072158",
   "versiones": [
    [
     "¿CHOCOLATE EN LA",
     "ÚLTIMA CENA?"
    ],
    [
-    "DESAFIÓ A ROMA",
-    "POR UNA FECHA"
+    "LA PASCUA QUE",
+    "BORRARON EN 325"
    ]
   ]
  },
@@ -84,64 +89,70 @@
  "apertura": {
   "tomas": [
    {
-    "dice": "Éfeso, en la costa de Asia Menor, a fines del siglo segundo.",
+    "dice": "Nicea, en Asia Menor. Verano del año 325.",
     "ver": "real",
-    "busca": "File:Gezicht op Efeze, RP-P-1896-A-19368-771.jpg",
-    "rotulo": "Éfeso · fines del siglo II"
+    "busca": "File:Nicaea icon.jpg",
+    "rotulo": "Nicea · año 325",
+    "como": "copia"
    },
    {
-    "dice": "Un anciano obispo escribe una carta al obispo de Roma.",
-    "ver": "stock",
-    "busca": "pexels:7978824",
-    "alt_busca": ""
-   },
-   {
-    "dice": "Sabe que esa carta puede costarle la expulsión de la Iglesia, a él y a todas las iglesias de su región.",
-    "ver": "stock",
-    "busca": "pexels:36824934",
-    "alt_busca": ""
-   },
-   {
-    "dice": "Se llama Polícrates. Y no piensa ceder.",
+    "dice": "Un emperador que todavía no está bautizado reúne a unos trescientos obispos en su palacio.",
     "ver": "real",
-    "busca": "File:Gezicht op Efeze met tempel en standbeeld, RP-P-1916-410.jpg"
+    "busca": "File:Byzantinischer Mosaizist um 1000 002.jpg"
    },
    {
-    "dice": "Lo que defiende parece un detalle: una fecha.",
-    "ver": "stock",
-    "busca": "pexels:8564615",
-    "alt_busca": ""
-   },
-   {
-    "dice": "Pero para él es la fecha de la última cena de Jesús, el catorce de Nisán, la Pascua.",
+    "dice": "Vienen de todo el imperio. Algunos llegan con las cicatrices de la última persecución.",
     "ver": "real",
-    "busca": "File:Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg",
+    "busca": "File:Bisschoppen van het concilie van Nicea, RP-P-OB-51.185.jpg"
+   },
+   {
+    "dice": "Tienen que decidir algo que parecía imposible de cambiar.",
+    "ver": "frase",
+    "texto": "IMPOSIBLE DE CAMBIAR"
+   },
+   {
+    "dice": "La fecha de la fiesta más importante de los cristianos: el día en que se recuerda la muerte de Jesús.",
+    "ver": "real",
+    "busca": "File:Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg"
+   },
+   {
+    "dice": "Desde los tiempos de los apóstoles, muchas iglesias de Asia la celebraban el catorce de Nisán, el día de la Pascua en que Jesús celebró su última cena.",
+    "ver": "real",
+    "busca": "File:Laatste Avondmaal, RP-P-OB-6999.jpg",
     "rotulo": "14 de Nisán"
    },
    {
-    "dice": "La misma fecha que, según su carta, guardaron el apóstol Juan y Policarpo, el discípulo de Juan que murió en la hoguera.",
+    "dice": "Decían haberlo recibido del apóstol Juan.",
     "ver": "real",
-    "busca": "File:Polycarpus op de brandstapel doodgestoken, RP-P-OB-44.233.jpg"
+    "busca": "File:Johannes de evangelist op Patmos, RP-P-OB-4320.jpg",
+    "como": "copia"
    },
    {
-    "dice": "Hoy, casi nadie la recuerda.",
-    "ver": "frase",
-    "texto": "HOY, CASI NADIE LA RECUERDA"
+    "dice": "Pero el emperador escribió a todas las iglesias que esa costumbre debía terminar.",
+    "ver": "real",
+    "busca": "File:Portret in profiel van de Romeinse keizer Constantijn de Grote, RP-P-BI-1874.jpg",
+    "como": "copia"
    },
    {
-    "dice": "La Pascua se celebra con huevos de colores,",
+    "dice": "Y explicó por qué, con palabras que hoy suenan muy duras: pareció indigno que en esta santísima fiesta siguiéramos la costumbre de los judíos.",
+    "ver": "cita",
+    "texto": "Pareció *indigno* que en esta santísima fiesta siguiéramos *la costumbre de los judíos*.",
+    "autor": "Carta de Constantino a las iglesias, 325"
+   },
+   {
+    "dice": "Siglos después, esa misma fiesta tendría huevos de colores,",
     "ver": "stock",
     "busca": "pexels:36886232",
-    "alt_busca": ""
+    "alt_busca": "easter eggs"
    },
    {
-    "dice": "con un conejo que los trae,",
+    "dice": "un conejo que los trae,",
     "ver": "real",
     "busca": "File:Easter Bunny Postcard 1907.jpg",
     "como": "copia"
    },
    {
-    "dice": "y en inglés y en alemán lleva el nombre de una diosa.",
+    "dice": "y en inglés y en alemán, el nombre de una diosa.",
     "ver": "real",
     "busca": "File:Ostara by Johannes Gehrts.jpg",
     "como": "copia"
@@ -152,416 +163,300 @@
     "texto": "NADA DE ESO ESTÁ EN LA BIBLIA"
    },
    {
-    "dice": "¿Cómo se perdió la cena que Jesús pidió repetir?",
+    "dice": "¿Cómo pasó la fiesta que Jesús dejó a sus discípulos a ser otra cosa?",
     "ver": "real",
     "busca": "File:Laatste avondmaal, RP-P-OB-6973.jpg"
    },
    {
-    "dice": "Al final vas a conocer la frase con la que Polícrates cerró su carta. Y una pregunta que todavía nadie responde.",
+    "dice": "Y al final, una pregunta que muchos se hacen: ¿fue solo un cambio de calendario… o algo más antiguo estuvo detrás?",
     "ver": "stock",
     "busca": "pexels:2563040",
-    "alt_busca": ""
+    "alt_busca": "candle flame dark"
    }
   ]
  },
  "capitulos": [
   {
-   "titulo": "La Pascua del nuevo pacto",
+   "titulo": "La noche del cordero",
    "tomas": [
     {
-     "dice": "Para entender esa carta hay que empezar por el principio: qué es la Pascua según la Biblia.",
-     "ver": "real",
-     "busca": "File:Paasfeest en de tiende plaag van Egypte, RP-P-1904-3397.jpg"
-    },
-    {
-     "dice": "El libro del Éxodo cuenta que Israel era esclavo en Egipto y que Dios mandó una última plaga.",
+     "dice": "Para entender la Pascua hay que volver mucho más atrás, a Egipto.",
      "ver": "real",
      "busca": "Mozes en Aäron bij farao RP-P"
     },
     {
-     "dice": "Cada familia debía sacrificar un cordero el día catorce del primer mes, al atardecer.",
+     "dice": "El libro del Éxodo cuenta que Israel era esclavo y que Dios mandó una última plaga sobre el país.",
+     "ver": "real",
+     "busca": "File:Paasfeest en de tiende plaag van Egypte, RP-P-1904-3397.jpg"
+    },
+    {
+     "dice": "Cada familia debía tomar un cordero, guardarlo hasta el día catorce del primer mes y sacrificarlo al atardecer.",
      "ver": "real",
      "busca": "File:Het Pascha, RP-T-1880-A-97.jpg",
      "rotulo": "Éxodo 12"
     },
     {
-     "dice": "Con su sangre marcaban los postes de la puerta, y esa noche la muerte pasaba de largo.",
+     "dice": "Con su sangre marcaban los postes de la puerta. Esa noche, la muerte pasaba de largo.",
      "ver": "real",
      "busca": "File:Pesachfeest en de tiende plaag van Egypte Van Moyses en Pharao (serietitel) Geschiedenis van Mozes voor de Exodus (serietitel) Den Grooten Figuer-Bibel (..) (serietitel), RP-P-1982-306-86.jpg"
     },
     {
-     "dice": "Por eso se llama Pascua: en hebreo, Pésaj, el paso.",
+     "dice": "Por eso se llama Pascua: en hebreo, Pésaj, que quiere decir paso.",
      "ver": "frase",
      "texto": "PÉSAJ · EL PASO"
     },
     {
-     "dice": "Lo comían con pan sin levadura y hierbas amargas, vestidos para salir de viaje.",
+     "dice": "Comían el cordero de pie, con pan sin levadura y hierbas amargas, listos para salir.",
      "ver": "stock",
      "busca": "pexels:4034017",
-     "alt_busca": ""
+     "alt_busca": "matzah"
     },
     {
-     "dice": "Y Dios pidió recordarla siempre: este día os ha de ser en memoria, y lo habéis de celebrar como fiesta solemne; por estatuto perpetuo lo celebraréis.",
+     "dice": "Y Dios les pidió que la recordaran para siempre, cada año, en la misma fecha.",
+     "ver": "real",
+     "busca": "File:Het Pascha, RP-T-1880-A-97.jpg"
+    },
+    {
+     "dice": "El texto lo dice así: este día os ha de ser en memoria, y lo habéis de celebrar como fiesta solemne; por estatuto perpetuo lo celebraréis.",
      "ver": "cita",
      "texto": "Este día os ha de ser *en memoria*… *por estatuto perpetuo* lo celebraréis.",
-     "autor": "Éxodo 12:14"
+     "autor": "Éxodo 12:14, Reina-Valera 1909"
     },
     {
-     "dice": "El catorce de Nisán cae casi siempre con luna llena, al comienzo de la primavera.",
+     "dice": "El primer mes del año judío se llama Nisán, y empieza con la luna nueva de primavera.",
+     "ver": "real",
+     "busca": "File:Volle maan, RP-P-OB-71.150.jpg"
+    },
+    {
+     "dice": "El día catorce cae casi siempre con luna llena.",
      "ver": "real",
      "busca": "File:Volle maan, RP-P-OB-71.150.jpg",
      "rotulo": "Nisán · luna llena"
     },
     {
-     "dice": "Pasaron los siglos, y cada primavera, en la luna llena, Israel volvía a comer el cordero y el pan sin levadura.",
+     "dice": "Generación tras generación, las familias judías repitieron esa cena y contaron a sus hijos lo que había pasado en Egipto.",
+     "ver": "stock",
+     "busca": "pexels:8564616",
+     "alt_busca": "candle flame dark"
+    },
+    {
+     "dice": "En tiempos de Jesús, miles de peregrinos subían a Jerusalén para sacrificar el cordero en el templo.",
+     "ver": "real",
+     "busca": "File:Forum Romanum te Rome Veduta di Campo Vaccino (titel op object) Gezichten op Rome (serietitel) Vedute di Roma disegnate ed incise da Giambattista Piranesi architetto Ve(nez)iano (serietitel), RP-P-OB-39.335.jpg"
+    },
+    {
+     "dice": "Mil años después del Éxodo, en Jerusalén, un maestro de Galilea se sentó a celebrar esa misma cena.",
      "ver": "stock",
      "busca": "pexels:30666735",
-     "alt_busca": ""
-    },
+     "alt_busca": "bread table"
+    }
+   ],
+   "gancho": {
+    "dice": "Y esa noche cambió lo que la fiesta significaba.",
+    "ver": "real",
+    "busca": "File:Laatste Avondmaal, RP-P-1950-61.jpg"
+   }
+  },
+  {
+   "titulo": "Haced esto en memoria de mí",
+   "tomas": [
     {
-     "dice": "Al comienzo de los evangelios, Juan el Bautista ve pasar a Jesús y dice: he aquí el cordero de Dios.",
-     "ver": "real",
-     "busca": "File:Johannes de evangelist op Patmos, RP-P-OB-4320.jpg",
-     "como": "copia"
-    },
-    {
-     "dice": "Unos mil cuatrocientos años después, en Jerusalén, Jesús se sentó a cenar con sus discípulos esa misma noche.",
+     "dice": "Los evangelios cuentan que Jesús quiso celebrar la Pascua con sus discípulos antes de morir.",
      "ver": "real",
      "busca": "File:Laatste Avondmaal, RP-P-1950-61.jpg",
      "rotulo": "Jerusalén · hacia el año 30"
     },
     {
-     "dice": "Según el evangelio de Lucas, les dijo: ¡cuánto he deseado comer con vosotros esta pascua antes que padezca!",
-     "ver": "cita",
-     "texto": "¡Cuánto he deseado *comer con vosotros esta pascua* antes que padezca!",
-     "autor": "Lucas 22:15"
-    },
-    {
-     "dice": "Tomó el pan, dio gracias, lo partió y dijo: esto es mi cuerpo.",
-     "ver": "real",
-     "busca": "File:Laatste Avondmaal, RP-P-OB-6999.jpg"
-    },
-    {
-     "dice": "Después tomó la copa y la llamó el nuevo pacto en su sangre.",
+     "dice": "Tomó el pan, dio gracias, lo partió y dijo que era su cuerpo.",
      "ver": "real",
      "busca": "File:Laatste avondmaal, RP-P-BI-6501.jpg"
     },
     {
-     "dice": "Y les dejó un pedido muy claro, con estas palabras: haced esto en memoria de mí.",
+     "dice": "Después tomó la copa y dijo que era el nuevo pacto en su sangre.",
+     "ver": "real",
+     "busca": "File:Laatste Avondmaal, RP-P-OB-6999.jpg"
+    },
+    {
+     "dice": "Y les dejó un pedido, con estas palabras: haced esto en memoria de mí.",
      "ver": "cita",
      "texto": "*Haced esto* en memoria de mí.",
      "autor": "Lucas 22:19"
     },
     {
-     "dice": "La Pascua del nuevo pacto.",
+     "dice": "Esa misma noche fue arrestado. Al día siguiente lo crucificaron, mientras en el templo se sacrificaban los corderos de la Pascua.",
+     "ver": "real",
+     "busca": "File:Kruisiging van Christus, RP-P-OB-2191.jpg"
+    },
+    {
+     "dice": "Para sus seguidores, la coincidencia no era casual.",
      "ver": "frase",
-     "texto": "LA PASCUA DEL NUEVO PACTO"
+     "texto": "NO ERA CASUAL"
     },
     {
-     "dice": "Esa noche no inventó una fiesta nueva. Le dio un sentido nuevo a la que ya existía: el cordero ya no era un animal, era él mismo.",
-     "ver": "stock",
-     "busca": "pexels:8564616",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Y no la dejó para un día cualquiera. La dejó en la noche de la Pascua, el catorce de Nisán.",
-     "ver": "stock",
-     "busca": "pexels:4061215",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Hoy, millones de personas dicen creer en Jesús.",
-     "ver": "stock",
-     "busca": "pexels:7104729",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Pero casi nadie guarda esa cena en el día y la forma en que él la dejó.",
-     "ver": "stock",
-     "busca": "pexels:8564636",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Durante casi tres siglos hubo quienes la guardaron así. Hasta que en el año 325, en un concilio, quedó fuera de la norma.",
-     "ver": "real",
-     "busca": "File:Nicaea icon.jpg",
-     "rotulo": "Nicea · año 325"
-    },
-    {
-     "dice": "Esa fecha fue un punto de giro. Para entender cómo se llegó ahí, hay que mirar a los primeros cristianos.",
-     "ver": "stock",
-     "busca": "pexels:28880976",
-     "alt_busca": ""
-    }
-   ],
-   "gancho": {
-    "dice": "¿Qué hacían exactamente los apóstoles cada año, en esos días?",
-    "ver": "real",
-    "busca": "File:Apostel Paulus schrijft zijn brief aan de Korinthiërs, RP-P-OB-53.890.jpg"
-   }
-  },
-  {
-   "titulo": "La verdad de la Iglesia primitiva",
-   "tomas": [
-    {
-     "dice": "Los evangelios cuentan tres momentos distintos.",
-     "ver": "real",
-     "busca": "File:Laatste avondmaal, RP-P-OB-6973.jpg"
-    },
-    {
-     "dice": "Primero, la cena de la Pascua, la tarde del catorce de Nisán.",
-     "ver": "real",
-     "busca": "File:Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg",
-     "rotulo": "14 de Nisán · la cena"
-    },
-    {
-     "dice": "Después, la cruz, al día siguiente, el día quince, en la fiesta de los panes sin levadura.",
-     "ver": "real",
-     "busca": "File:Kruisiging van Christus, RP-P-OB-2191.jpg",
-     "rotulo": "15 de Nisán · la cruz"
-    },
-    {
-     "dice": "Y por último, la resurrección, el primer día de la semana, el domingo.",
-     "ver": "stock",
-     "busca": "pexels:16746856",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Tres momentos. Tres días diferentes.",
-     "ver": "frase",
-     "texto": "TRES DÍAS DIFERENTES"
-    },
-    {
-     "dice": "Pablo les explicó a los cristianos de Corinto qué recordaba esa cena.",
+     "dice": "Pablo lo escribió a los cristianos de Corinto, unos veinte años después.",
      "ver": "real",
      "busca": "File:Apostel Paulus schrijft zijn brief aan de Korinthiërs, RP-P-OB-53.890.jpg",
      "como": "copia"
     },
     {
-     "dice": "Escribió que el Señor Jesús, la noche que fue entregado, tomó pan y dijo: haced esto en memoria de mí.",
-     "ver": "cita",
-     "texto": "El Señor Jesús, *la noche que fue entregado*, tomó pan… *haced esto en memoria de mí*.",
-     "autor": "1 Corintios 11:23-24"
-    },
-    {
-     "dice": "Y agregó: todas las veces que comiereis este pan y bebiereis esta copa, la muerte del Señor anunciáis hasta que venga.",
-     "ver": "cita",
-     "texto": "La *muerte del Señor* anunciáis *hasta que venga*.",
-     "autor": "1 Corintios 11:26"
-    },
-    {
-     "dice": "En la misma carta dijo: nuestra pascua, que es Cristo, fue sacrificada por nosotros. Así que hagamos fiesta.",
+     "dice": "En su carta lo dice sin rodeos: nuestra pascua, que es Cristo, fue sacrificada por nosotros. Así que hagamos fiesta.",
      "ver": "cita",
      "texto": "Nuestra pascua, que es *Cristo*, fue sacrificada por nosotros. Así que *hagamos fiesta*.",
      "autor": "1 Corintios 5:7-8"
     },
     {
-     "dice": "El día de la cruz tenía otro sentido. Jesús había dicho que sus discípulos ayunarían cuando el esposo les fuera quitado.",
+     "dice": "En la misma carta repite las palabras del pan y de la copa, y dice cuándo ocurrió: la noche en que fue entregado.",
      "ver": "stock",
      "busca": "pexels:7076710",
-     "alt_busca": ""
+     "alt_busca": "old bible"
     },
     {
-     "dice": "El evangelio de Marcos lo recoge así: vendrán días cuando el esposo les será quitado, y entonces en aquellos días ayunarán.",
-     "ver": "cita",
-     "texto": "Vendrán días cuando *el esposo les será quitado*, y entonces *ayunarán*.",
-     "autor": "Marcos 2:20"
+     "dice": "Ni una palabra sobre un domingo especial.",
+     "ver": "frase",
+     "texto": "NI UNA PALABRA SOBRE UN DOMINGO"
     },
     {
-     "dice": "Y el domingo tenía el suyo. El libro de los Hechos cuenta que, después de los días de los panes sin levadura, los discípulos se reunieron el primer día de la semana para partir el pan.",
+     "dice": "Tampoco sobre huevos, conejos ni diosas de la primavera.",
      "ver": "stock",
      "busca": "pexels:7790776",
-     "alt_busca": ""
+     "alt_busca": "old bible open"
     },
     {
-     "dice": "El texto dice: nosotros, pasados los días de los panes sin levadura, navegamos de Filipos; y el día primero de la semana, juntos los discípulos a partir el pan, Pablo les enseñaba.",
-     "ver": "cita",
-     "texto": "Pasados los días de *los panes sin levadura*… el día primero de la semana, juntos los discípulos *a partir el pan*.",
-     "autor": "Hechos 20:6-7"
-    },
-    {
-     "dice": "Lucas cuenta que el mismo día de la resurrección, en Emaús, dos discípulos reconocieron a Jesús cuando partió el pan.",
-     "ver": "real",
-     "busca": "File:Laatste avondmaal, RP-P-BI-6501.jpg",
-     "como": "copia"
-    },
-    {
-     "dice": "La cena recordaba la muerte. El domingo, la resurrección.",
-     "ver": "frase",
-     "texto": "CADA DÍA CON SU SENTIDO"
-    },
-    {
-     "dice": "Pablo mismo pasó casi tres años en Éfeso. Ahí fundó una de las iglesias más grandes de Asia.",
+     "dice": "El libro de los Hechos cuenta que Pablo, años después, se quedó en Filipos hasta pasar los días de los panes sin levadura.",
      "ver": "stock",
      "busca": "pexels:8719174",
-     "alt_busca": ""
+     "alt_busca": "old bible"
     },
     {
-     "dice": "Según la tradición antigua, el apóstol Juan pasó sus últimos años en Éfeso, en Asia Menor.",
+     "dice": "Una curiosidad: en la Biblia inglesa del rey Jacobo, de 1611, una vez la palabra pascha se tradujo como Easter. En griego dice Pascua.",
+     "ver": "stock",
+     "busca": "pexels:28649539",
+     "alt_busca": "old books"
+    },
+    {
+     "dice": "Lo que la Biblia deja es una cena, en una fecha, para recordar una muerte.",
+     "ver": "stock",
+     "busca": "pexels:16827794",
+     "alt_busca": "bible candle church"
+    }
+   ],
+   "gancho": {
+    "dice": "Y hubo quienes la guardaron así durante generaciones, en la ciudad donde vivió el último apóstol.",
+    "ver": "real",
+    "busca": "File:Johannes de evangelist op Patmos, RP-P-OB-4320.jpg"
+   }
+  },
+  {
+   "titulo": "Los del catorce",
+   "tomas": [
+    {
+     "dice": "Según la tradición antigua, el apóstol Juan pasó sus últimos años en Éfeso, en la costa de Asia Menor.",
      "ver": "real",
      "busca": "File:Johannes de evangelist op Patmos, RP-P-OB-4320.jpg",
      "rotulo": "Éfeso · fines del siglo I"
     },
     {
-     "dice": "En Éfeso, en Esmirna y en las ciudades vecinas, los cristianos recordaban la muerte de Jesús cada año, la tarde del catorce de Nisán.",
-     "ver": "real",
-     "busca": "File:Gezicht op Smyrna, RP-P-1896-A-19368-770.jpg"
+     "dice": "Allí y en las ciudades vecinas, los cristianos recordaban la muerte de Jesús cada año el catorce de Nisán, cayera el día que cayera.",
+     "ver": "stock",
+     "busca": "pexels:8564615",
+     "alt_busca": "candle flame"
     },
     {
      "dice": "Siglos después los llamaron cuartodecimanos: los del catorce.",
+     "ver": "frase",
+     "texto": "LOS DEL CATORCE"
+    },
+    {
+     "dice": "Uno de ellos era Policarpo, obispo de Esmirna.",
+     "ver": "real",
+     "busca": "File:H. Polycarpus van Smyrna, apostolisch vader, RP-P-1896-A-19368-1256.jpg",
+     "rotulo": "Esmirna"
+    },
+    {
+     "dice": "Ireneo, que lo conoció de niño, escribió que Policarpo había sido discípulo de Juan y había hablado con otros que vieron a Jesús.",
+     "ver": "real",
+     "busca": "File:H. Ireneüs van Lyon, kerkvader, RP-P-1896-A-19368-1262.jpg",
+     "como": "copia"
+    },
+    {
+     "dice": "Para Policarpo, la fecha no era un detalle: era lo que había visto hacer a los apóstoles.",
+     "ver": "real",
+     "busca": "File:Polycarp of Smyrna.jpg",
+     "como": "copia"
+    },
+    {
+     "dice": "Mientras tanto, en Roma, la capital del imperio, la costumbre era otra.",
+     "ver": "real",
+     "busca": "File:Forum Romanum te Rome Veduta di Campo Vaccino (titel op object) Gezichten op Rome (serietitel) Vedute di Roma disegnate ed incise da Giambattista Piranesi architetto Ve(nez)iano (serietitel), RP-P-OB-39.335.jpg",
+     "rotulo": "Roma"
+    },
+    {
+     "dice": "Allí celebraban la fiesta siempre en domingo, el día de la resurrección, y no en una fecha fija del calendario judío.",
      "ver": "stock",
-     "busca": "pexels:7317665",
-     "alt_busca": ""
+     "busca": "pexels:19629769",
+     "alt_busca": "church light rays"
     },
     {
      "dice": "El historiador J. W. C. Wand lo resume así: en Asia, la fecha más importante era el catorce de Nisán; en occidente se ayunaba hasta el domingo siguiente.",
      "ver": "cita",
      "texto": "En Asia, la fecha más importante era *el 14 de Nisán*. En occidente se ayunaba *hasta el domingo siguiente*.",
      "autor": "J. W. C. Wand, Historia de la Iglesia primitiva, pp. 82-83"
-    }
-   ],
-   "gancho": {
-    "dice": "En occidente. En la capital del imperio. Ahí la historia empieza a cambiar.",
-    "ver": "real",
-    "busca": "File:Gezicht op Rome, RP-P-OB-59.708.jpg"
-   }
-  },
-  {
-   "titulo": "La degeneración de Roma",
-   "tomas": [
-    {
-     "dice": "Roma era la ciudad más grande y poderosa del mundo conocido.",
-     "ver": "real",
-     "busca": "File:Gezicht op Rome, RP-P-OB-59.708.jpg",
-     "rotulo": "Roma"
     },
     {
-     "dice": "Su iglesia empezó con gente sencilla: comerciantes, artesanos, esclavos.",
-     "ver": "real",
-     "busca": "File:Forum Romanum te Rome Veduta di Campo Vaccino (titel op object) Gezichten op Rome (serietitel) Vedute di Roma disegnate ed incise da Giambattista Piranesi architetto Ve(nez)iano (serietitel), RP-P-OB-39.335.jpg"
-    },
-    {
-     "dice": "Con el tiempo, también se sumaron familias ricas y personas de la nobleza.",
-     "ver": "stock",
-     "busca": "pexels:41335346",
-     "alt_busca": ""
-    },
-    {
-     "dice": "La iglesia de la capital creció en número, en dinero y en influencia.",
-     "ver": "stock",
-     "busca": "pexels:28649539",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Y su obispo empezó a pesar cada vez más sobre las demás iglesias.",
-     "ver": "stock",
-     "busca": "pexels:16514852",
-     "alt_busca": ""
-    },
-    {
-     "dice": "En Roma, la costumbre era otra: no guardaban el catorce. Celebraban la fiesta siempre en domingo, el día de la resurrección.",
-     "ver": "stock",
-     "busca": "pexels:19629769",
-     "alt_busca": ""
-    },
-    {
-     "dice": "La Historia de la Iglesia de la Biblioteca de Autores Cristianos lo confirma: las iglesias de Asia celebraban la Pascua el catorce de nisán, y Roma el domingo siguiente al catorce de nisán.",
+     "dice": "Y la Historia de la Iglesia de la Biblioteca de Autores Cristianos lo confirma: las iglesias de Asia celebraban la Pascua el mismo día de la Pascua judía, el catorce de nisán, y Roma el domingo siguiente al catorce de nisán.",
      "ver": "cita",
      "texto": "Las iglesias de Asia celebraban la Pascua *el 14 de nisán*; Roma, *el domingo siguiente*.",
      "autor": "Historia de la Iglesia I, BAC, p. 150"
     },
     {
-     "dice": "Roma decía seguir una costumbre de sus obispos anteriores. Asia decía seguir a los apóstoles Juan y Felipe.",
-     "ver": "stock",
-     "busca": "pexels:15873606",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Ireneo, obispo en la Galia, hizo una lista de los obispos de Roma que no guardaban el catorce: Sixto, Telesforo, Higinio, Pío y Aniceto.",
-     "ver": "stock",
-     "busca": "pexels:2355408",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Pero aclaró que vivían en paz con los de Asia: ellos mismos no lo guardaban, y no por eso dejaban de estar en paz con los que venían de las iglesias donde se guardaba.",
-     "ver": "cita",
-     "texto": "Ellos mismos *no lo guardaban*… y no por eso dejaban de estar *en paz* con los que lo guardaban.",
-     "autor": "Ireneo, en Eusebio, Historia de la Iglesia V.24"
-    },
-    {
-     "dice": "Era una diferencia que se toleraba. Pero en la capital, la costumbre de Roma pesaba cada vez más.",
-     "ver": "stock",
-     "busca": "pexels:16827794",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Pero la Biblia es clara sobre qué recuerda la cena: la muerte del Señor, no su resurrección.",
-     "ver": "real",
-     "busca": "File:Apostel Paulus schrijft zijn brief aan de Korinthiërs, RP-P-OB-53.890.jpg",
-     "como": "copia"
-    },
-    {
-     "dice": "Dos costumbres. Y una pregunta: ¿cuál venía de los apóstoles?",
+     "dice": "Dos costumbres. Una sola fe.",
      "ver": "frase",
-     "texto": "¿CUÁL VENÍA DE LOS APÓSTOLES?"
+     "texto": "DOS COSTUMBRES"
     },
     {
-     "dice": "Durante un tiempo, las dos convivieron. Pero no por mucho.",
+     "dice": "Durante un tiempo, nadie pensó que eso fuera un problema.",
      "ver": "stock",
      "busca": "pexels:36975554",
      "alt_busca": ""
     }
    ],
    "gancho": {
-    "dice": "Un anciano que había conocido a Juan iba a viajar a Roma para hablarlo en persona.",
+    "dice": "Hasta que un anciano de más de ochenta años viajó a Roma para hablar del tema.",
     "ver": "real",
     "busca": "File:H. Polycarpus van Smyrna, apostolisch vader, RP-P-1896-A-19368-1256.jpg"
    }
   },
   {
-   "titulo": "Primera controversia, año 155",
+   "titulo": "El viaje de Policarpo",
    "tomas": [
     {
-     "dice": "Se llamaba Policarpo y era obispo de Esmirna.",
-     "ver": "real",
-     "busca": "File:H. Polycarpus van Smyrna, apostolisch vader, RP-P-1896-A-19368-1256.jpg",
-     "rotulo": "Esmirna"
-    },
-    {
-     "dice": "Ireneo, que lo escuchó de niño, contaba que Policarpo hablaba de su trato con Juan y con otros que habían visto al Señor.",
-     "ver": "real",
-     "busca": "File:H. Ireneüs van Lyon, kerkvader, RP-P-1896-A-19368-1262.jpg",
-     "como": "copia"
-    },
-    {
-     "dice": "Para Policarpo, guardar la Pascua el catorce no era una opinión. Era lo que había visto hacer a los apóstoles.",
-     "ver": "real",
-     "busca": "File:Polycarp of Smyrna.jpg",
-     "como": "copia"
-    },
-    {
-     "dice": "Hacia el año 155, ya anciano, hizo el largo viaje hasta Roma.",
+     "dice": "Hacia el año 155, Policarpo hizo el largo viaje desde Esmirna hasta Roma.",
      "ver": "stock",
      "busca": "pexels:10097388",
-     "alt_busca": ""
+     "alt_busca": "old road fog"
     },
     {
      "dice": "El obispo de Roma se llamaba Aniceto. Hablaron de varios asuntos, y también de la Pascua.",
      "ver": "real",
-     "busca": "File:Forum Romanum te Rome Veduta di Campo Vaccino (titel op object) Gezichten op Rome (serietitel) Vedute di Roma disegnate ed incise da Giambattista Piranesi architetto Ve(nez)iano (serietitel), RP-P-OB-39.335.jpg",
-     "rotulo": "Roma · año 155"
+     "busca": "File:Forum Romanum te Rome Veduta di Campo Vaccino (titel op object) Gezichten op Rome (serietitel) Vedute di Roma disegnate ed incise da Giambattista Piranesi architetto Ve(nez)iano (serietitel), RP-P-OB-39.335.jpg"
     },
     {
-     "dice": "Eusebio de Cesarea conservó lo que pasó, en palabras de Ireneo: Aniceto no pudo convencer a Policarpo de dejar lo que siempre había guardado con Juan, el discípulo del Señor.",
+     "dice": "Lo cuenta Eusebio de Cesarea, el historiador de la Iglesia, copiando una carta de Ireneo.",
+     "ver": "real",
+     "busca": "File:Eusebius of Caesarea.jpg",
+     "como": "copia"
+    },
+    {
+     "dice": "Ireneo escribió: Aniceto no pudo convencer a Policarpo de dejar lo que siempre había guardado con Juan, el discípulo del Señor.",
      "ver": "cita",
      "texto": "Aniceto no pudo convencer a Policarpo de dejar lo que *siempre había guardado con Juan*, el discípulo del Señor.",
-     "autor": "Ireneo, en Eusebio, Historia de la Iglesia V.24"
+     "autor": "Ireneo, citado por Eusebio, Historia Eclesiástica V.24"
     },
     {
-     "dice": "Tampoco Policarpo convenció a Aniceto, que decía seguir la costumbre de los obispos anteriores a él.",
+     "dice": "Pero tampoco Policarpo convenció a Aniceto, que decía seguir la costumbre de los obispos anteriores a él.",
      "ver": "stock",
-     "busca": "pexels:18941327",
-     "alt_busca": ""
+     "busca": "pexels:36824934",
+     "alt_busca": "old documents wax seal"
     },
     {
      "dice": "Wand lo cuenta así: en el año 155, Policarpo discutió el asunto con el papa Aniceto, pero como tampoco pudo persuadirlo, acordaron guardar el día cada uno a su modo.",
@@ -570,76 +465,124 @@
      "autor": "J. W. C. Wand, p. 83"
     },
     {
-     "dice": "Se separaron en paz. Aniceto incluso le dejó presidir la cena en su propia iglesia.",
+     "dice": "Ninguno cedió.",
+     "ver": "frase",
+     "texto": "NINGUNO CEDIÓ"
+    },
+    {
+     "dice": "Y sin embargo se separaron en paz. Aniceto incluso le dejó presidir la cena en su propia iglesia.",
      "ver": "real",
-     "busca": "File:Laatste Avondmaal, RP-P-OB-6999.jpg"
+     "busca": "File:Laatste avondmaal, RP-P-BI-6501.jpg"
     },
     {
-     "dice": "De vuelta en Esmirna, estalló una persecución contra los cristianos.",
-     "ver": "real",
-     "busca": "File:Gezicht op Smyrna (Izmir), RP-T-1902-A-4589.jpg",
-     "rotulo": "Esmirna · hacia el año 156"
-    },
-    {
-     "dice": "Los soldados fueron a buscar a Policarpo a una casa de campo, de noche.",
+     "dice": "Fue un gesto de respeto: la diferencia no rompía la comunión.",
      "ver": "stock",
-     "busca": "pexels:22880023",
-     "alt_busca": ""
+     "busca": "pexels:18941327",
+     "alt_busca": "praying hands"
     },
     {
-     "dice": "Él no huyó. Pidió que les dieran de comer a los soldados y una hora para orar.",
-     "ver": "stock",
-     "busca": "pexels:16827797",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Lo llevaron al estadio, delante de la multitud. El gobernador le ofreció la libertad si maldecía a Cristo.",
-     "ver": "stock",
-     "busca": "pexels:6652545",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Según la carta que escribió su iglesia, Policarpo respondió: ochenta y seis años le he servido, y ningún mal me ha hecho.",
-     "ver": "cita",
-     "texto": "*Ochenta y seis años* le he servido, y *ningún mal* me ha hecho.",
-     "autor": "Martirio de Policarpo, 9"
-    },
-    {
-     "dice": "El gobernador insistió: jura por la fortuna del César. Policarpo no juró.",
-     "ver": "stock",
-     "busca": "pexels:13208025",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Lo ataron en la hoguera. Según la carta de su iglesia, como el fuego no lo consumía, un verdugo lo mató con un puñal.",
+     "dice": "Poco después, ya de vuelta en Esmirna, Policarpo fue arrestado.",
      "ver": "real",
      "busca": "File:Polycarpus op de brandstapel doodgestoken, RP-P-OB-44.233.jpg"
     },
     {
-     "dice": "El discípulo de Juan murió por su fe.",
-     "ver": "frase",
-     "texto": "MURIÓ POR SU FE"
+     "dice": "Cuando le exigieron negar a Cristo, según la carta de su iglesia, respondió: ochenta y seis años le he servido, y ningún mal me ha hecho.",
+     "ver": "cita",
+     "texto": "*Ochenta y seis años* le he servido, y ningún mal me ha hecho.",
+     "autor": "Martirio de Policarpo, 9"
     },
     {
-     "dice": "No murió por una fecha. Murió por la fe que había recibido. Y en esa fe, la Pascua se guardaba el catorce.",
+     "dice": "Lo quemaron en el estadio de la ciudad.",
+     "ver": "real",
+     "busca": "File:Polycarpus op de brandstapel doodgestoken, RP-P-OB-44.233.jpg",
+     "rotulo": "Esmirna · hacia el año 156"
+    },
+    {
+     "dice": "Pero lo que había defendido en Roma no murió con él.",
      "ver": "stock",
      "busca": "pexels:9877234",
-     "alt_busca": ""
+     "alt_busca": "fire embers"
     }
    ],
    "gancho": {
-    "dice": "Su muerte no apagó esa costumbre. Cuarenta años después, Roma volvería a la carga.",
+    "dice": "Cuarenta años después, otro obispo de Roma decidió que la paz ya no alcanzaba.",
     "ver": "real",
-    "busca": "File:Gezicht op Rome, RP-P-1919-2038.jpg"
+    "busca": "File:Forum Romanum te Rome Veduta di Campo Vaccino (titel op object) Gezichten op Rome (serietitel) Vedute di Roma disegnate ed incise da Giambattista Piranesi architetto Ve(nez)iano (serietitel), RP-P-OB-39.335.jpg"
    }
   },
   {
-   "titulo": "Segunda controversia, año 197",
+   "titulo": "El sermón de Sardes",
+   "tomas": [
+    {
+     "dice": "Unos años después de la muerte de Policarpo, la discusión estalló otra vez, ahora en Laodicea, en Asia Menor.",
+     "ver": "stock",
+     "busca": "pexels:39047634",
+     "alt_busca": "old documents"
+    },
+    {
+     "dice": "Eusebio cuenta que allí hubo una gran controversia sobre la Pascua, porque su fecha había caído en esos días.",
+     "ver": "real",
+     "busca": "File:Eusebius of Caesarea.jpg",
+     "como": "copia"
+    },
+    {
+     "dice": "El obispo de Sardes, Melitón, escribió entonces un libro sobre la Pascua.",
+     "ver": "stock",
+     "busca": "pexels:2355408",
+     "alt_busca": "old manuscript pages"
+    },
+    {
+     "dice": "Durante siglos se creyó perdido. En el siglo veinte apareció un sermón suyo en papiros antiguos.",
+     "ver": "stock",
+     "busca": "pexels:29234185",
+     "alt_busca": "old book pages"
+    },
+    {
+     "dice": "Melitón también era de los del catorce.",
+     "ver": "frase",
+     "texto": "MELITÓN · SARDES"
+    },
+    {
+     "dice": "En su sermón compara el cordero de Egipto con Cristo: lo que en Egipto fue una figura, en Jerusalén se cumplió.",
+     "ver": "real",
+     "busca": "File:Het Pascha, RP-T-1880-A-97.jpg"
+    },
+    {
+     "dice": "Para él, la fiesta no se podía separar de su raíz: la noche del cordero y la sangre en las puertas.",
+     "ver": "stock",
+     "busca": "pexels:28880976",
+     "alt_busca": "candle flame"
+    },
+    {
+     "dice": "Polícrates lo nombraría años después en su lista de testigos.",
+     "ver": "real",
+     "busca": "File:Johannes de evangelist op Patmos, RP-P-OB-4320.jpg"
+    },
+    {
+     "dice": "Melitón, Policarpo, Juan: una cadena de nombres que, según ellos, llegaba hasta la última cena.",
+     "ver": "stock",
+     "busca": "pexels:1157151",
+     "alt_busca": "old letters"
+    },
+    {
+     "dice": "Una cadena hasta la última cena.",
+     "ver": "frase",
+     "texto": "UNA CADENA HASTA LA ÚLTIMA CENA"
+    }
+   ],
+   "gancho": {
+    "dice": "Pero en Roma, esa cadena empezaba a parecer una desobediencia.",
+    "ver": "real",
+    "busca": "File:Forum Romanum te Rome Veduta di Campo Vaccino (titel op object) Gezichten op Rome (serietitel) Vedute di Roma disegnate ed incise da Giambattista Piranesi architetto Ve(nez)iano (serietitel), RP-P-OB-39.335.jpg"
+   }
+  },
+  {
+   "titulo": "La carta de Éfeso",
    "tomas": [
     {
      "dice": "A fines del siglo segundo, el obispo de Roma era Víctor.",
      "ver": "real",
-     "busca": "File:Gezicht op Rome, RP-P-1919-2038.jpg",
+     "busca": "File:Forum Romanum te Rome Veduta di Campo Vaccino (titel op object) Gezichten op Rome (serietitel) Vedute di Roma disegnate ed incise da Giambattista Piranesi architetto Ve(nez)iano (serietitel), RP-P-OB-39.335.jpg",
      "rotulo": "Roma · año 197"
     },
     {
@@ -649,9 +592,9 @@
      "autor": "J. W. C. Wand, p. 83"
     },
     {
-     "dice": "Pidió que se reunieran sínodos en distintas regiones para imponer el domingo. Fue lo que se llamó la regla dominical.",
+     "dice": "Pidió que se reunieran sínodos en distintas regiones, y casi todos aceptaron el domingo.",
      "ver": "stock",
-     "busca": "pexels:5207503",
+     "busca": "pexels:16827797",
      "alt_busca": ""
     },
     {
@@ -661,121 +604,75 @@
      "autor": "J. W. C. Wand, p. 83"
     },
     {
-     "dice": "Casi todas las regiones aceptaron. Todas menos una.",
-     "ver": "stock",
-     "busca": "pexels:1157151",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Asia.",
+     "dice": "Pero los obispos de Asia no. Su portavoz era Polícrates, obispo de Éfeso, la ciudad de Juan.",
      "ver": "real",
      "busca": "File:Gezicht op Efeze, RP-P-1896-A-19368-771.jpg",
-     "como": "copia"
+     "rotulo": "Éfeso"
     },
     {
-     "dice": "Para entonces, Asia ya tenía sus mártires.",
-     "ver": "real",
-     "busca": "File:Jean-Léon Gérôme - The Christian Martyrs' Last Prayer - Walters 37113.jpg"
-    },
-    {
-     "dice": "Traseas, obispo de Eumenia, enterrado en Esmirna. Sagaris, obispo de Laodicea, que murió mártir en su ciudad.",
+     "dice": "Polícrates le escribió una carta que Eusebio copió palabra por palabra. Es una de las voces más claras de aquella época. Esta es la carta entera.",
      "ver": "stock",
-     "busca": "pexels:37533517",
+     "busca": "pexels:7978824",
      "alt_busca": ""
     },
     {
-     "dice": "Y Melitón, obispo de Sardes, que escribió un libro sobre la Pascua. En el siglo veinte apareció un sermón suyo en papiros antiguos.",
-     "ver": "stock",
-     "busca": "pexels:29234185",
-     "alt_busca": ""
-    },
-    {
-     "dice": "En ese sermón, Melitón compara el cordero de Egipto con Cristo: lo que en Egipto fue una figura, en la cruz se cumplió.",
-     "ver": "real",
-     "busca": "File:Het Pascha, RP-T-1880-A-97.jpg",
-     "como": "copia"
-    },
-    {
-     "dice": "Los obispos de Asia se reunieron y le encargaron la respuesta al obispo de Éfeso.",
-     "ver": "stock",
-     "busca": "pexels:6752324",
-     "alt_busca": ""
-    }
-   ],
-   "gancho": {
-    "dice": "Polícrates tomó la pluma. Y escribió la carta que casi dos mil años después seguimos leyendo.",
-    "ver": "stock",
-    "busca": "pexels:17262454",
-    "alt_busca": ""
-   }
-  },
-  {
-   "titulo": "La carta de Polícrates",
-   "tomas": [
-    {
-     "dice": "Éfeso, hacia el año 197. La carta empieza sin rodeos.",
-     "ver": "real",
-     "busca": "File:Gezicht op Efeze met tempel en standbeeld, RP-P-1916-410.jpg",
-     "rotulo": "La carta de Polícrates"
-    },
-    {
-     "dice": "Polícrates escribe: así guardamos el día de manera exacta, sin añadir ni quitar.",
+     "dice": "Nosotros guardamos el día exacto, sin añadir ni quitar. Porque también en Asia descansan grandes luminares, que resucitarán el día de la venida del Señor, cuando venga con gloria desde el cielo y busque a todos sus santos.",
      "ver": "cita",
-     "texto": "Así guardamos el día *de manera exacta*, sin añadir ni quitar.",
-     "autor": "Polícrates de Éfeso, en Eusebio V.24 (trad. Maier)"
+     "texto": "Nosotros guardamos *el día exacto*, sin añadir ni quitar. Porque también en Asia descansan *grandes luminares*…",
+     "autor": "Polícrates de Éfeso, en Eusebio, Historia de la Iglesia V.24"
     },
     {
-     "dice": "Después nombra a sus testigos, uno por uno, como en un juicio.",
-     "ver": "stock",
-     "busca": "pexels:10838691",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Felipe, uno de los doce apóstoles, que reposa en Hierápolis. Juan, que se recostó sobre el pecho del Señor, mártir y maestro, que duerme en Éfeso.",
+     "dice": "Entre ellos, Felipe, uno de los doce apóstoles, que duerme en Hierápolis, con dos de sus hijas, que envejecieron vírgenes, y otra hija que vivió en el Espíritu Santo y descansa en Éfeso.",
      "ver": "cita",
-     "texto": "*Felipe*, uno de los doce apóstoles… *Juan*… mártir y maestro, que duerme en Éfeso.",
-     "autor": "Polícrates de Éfeso"
+     "texto": "Entre ellos, *Felipe, uno de los doce apóstoles*, que duerme en Hierápolis…",
+     "autor": "Polícrates de Éfeso, en Eusebio, Historia de la Iglesia V.24"
     },
     {
-     "dice": "Policarpo de Esmirna, obispo y mártir. Traseas. Sagaris. Melitón.",
-     "ver": "real",
-     "busca": "File:H. Polycarpus van Smyrna, apostolisch vader, RP-P-1896-A-19368-1256.jpg",
-     "como": "copia"
-    },
-    {
-     "dice": "Y concluye: todos estos guardaron el decimocuarto día del mes como el comienzo de la fiesta, sin desviarse, y en conformidad al Evangelio.",
+     "dice": "Y además Juan, que fue testigo y maestro, que se recostó sobre el pecho del Señor, y que siendo sacerdote llevó la lámina sagrada. Él duerme en Éfeso.",
      "ver": "cita",
-     "texto": "Todos estos guardaron *el decimocuarto día* del mes como el comienzo de la fiesta, sin desviarse, y *en conformidad al Evangelio*.",
-     "autor": "Polícrates de Éfeso"
+     "texto": "Y además *Juan*, que fue testigo y maestro, que se recostó *sobre el pecho del Señor*… Él duerme en Éfeso.",
+     "autor": "Polícrates de Éfeso, en Eusebio, Historia de la Iglesia V.24"
     },
     {
-     "dice": "Luego habla de su propia familia: siete de sus parientes fueron obispos, y él es el octavo. Y todos guardaron el día en que el pueblo quitaba la levadura.",
-     "ver": "stock",
-     "busca": "pexels:12944758",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Entonces escribe la frase por la que lo recordamos: no temo las amenazas, porque mejores hombres que yo han dicho: debemos obedecer a Dios antes que a los hombres.",
+     "dice": "Y Policarpo en Esmirna, obispo y mártir. Y Traseas, obispo y mártir de Eumenia, que duerme en Esmirna.",
      "ver": "cita",
-     "texto": "No temo las amenazas, porque mejores hombres que yo han dicho: *Debemos obedecer a Dios antes que a los hombres*.",
-     "autor": "Polícrates de Éfeso"
+     "texto": "Y *Policarpo* en Esmirna, *obispo y mártir*. Y *Traseas*, obispo y mártir de Eumenia…",
+     "autor": "Polícrates de Éfeso, en Eusebio, Historia de la Iglesia V.24"
     },
     {
-     "dice": "Esa frase es de los apóstoles, en el libro de los Hechos, cuando el sanedrín les prohibió predicar.",
-     "ver": "stock",
-     "busca": "pexels:164686",
-     "alt_busca": ""
+     "dice": "¿Y para qué nombrar a Sagaris, obispo y mártir, que duerme en Laodicea, o al bienaventurado Papirio, o a Melitón, que vivió en todo en el Espíritu Santo, y que yace en Sardes esperando la visita del cielo, cuando resucite de los muertos?",
+     "ver": "cita",
+     "texto": "¿Y para qué nombrar a *Sagaris, obispo y mártir*… o a *Melitón*, que yace en Sardes…?",
+     "autor": "Polícrates de Éfeso, en Eusebio, Historia de la Iglesia V.24"
     },
     {
-     "dice": "Un obispo de sesenta y cinco años frente a la capital del mundo.",
+     "dice": "Todos estos guardaron el día catorce de la Pascua según el Evangelio, sin desviarse en nada, siguiendo la regla de la fe.",
+     "ver": "cita",
+     "texto": "Todos estos guardaron *el día catorce* de la Pascua *según el Evangelio*, sin desviarse en nada.",
+     "autor": "Polícrates de Éfeso, en Eusebio, Historia de la Iglesia V.24"
+    },
+    {
+     "dice": "Y también yo, Polícrates, el más pequeño de todos ustedes, hago según la tradición de mis parientes, a algunos de los cuales seguí de cerca. Siete de mis parientes fueron obispos, y yo soy el octavo. Y mis parientes siempre guardaron el día en que el pueblo quitaba la levadura.",
+     "ver": "cita",
+     "texto": "*Siete de mis parientes fueron obispos, y yo soy el octavo*. Siempre guardaron el día en que el pueblo *quitaba la levadura*.",
+     "autor": "Polícrates de Éfeso, en Eusebio, Historia de la Iglesia V.24"
+    },
+    {
+     "dice": "Así que yo, hermanos, que tengo sesenta y cinco años en el Señor, que he conversado con hermanos de todo el mundo y he recorrido toda la Sagrada Escritura, no me asusto por las amenazas. Porque hombres mejores que yo han dicho: es necesario obedecer a Dios antes que a los hombres.",
+     "ver": "cita",
+     "texto": "No me asusto por las amenazas. Porque hombres mejores que yo han dicho: *es necesario obedecer a Dios antes que a los hombres*.",
+     "autor": "Polícrates de Éfeso, en Eusebio, Historia de la Iglesia V.24"
+    },
+    {
+     "dice": "Podría nombrar a los obispos que están conmigo, a quienes convoqué como ustedes pidieron. Sus nombres, si los escribiera, serían una gran multitud. Y ellos, viendo mi pequeñez, aprobaron esta carta, sabiendo que no llevo en vano mis canas, sino que siempre he vivido en Cristo Jesús.",
+     "ver": "cita",
+     "texto": "Ellos… aprobaron esta carta, sabiendo que *no llevo en vano mis canas*, sino que siempre he vivido *en Cristo Jesús*.",
+     "autor": "Polícrates de Éfeso, en Eusebio, Historia de la Iglesia V.24"
+    },
+    {
+     "dice": "Víctor intentó separar de la comunión a todas las iglesias de Asia.",
      "ver": "frase",
-     "texto": "FRENTE A LA CAPITAL DEL MUNDO"
-    },
-    {
-     "dice": "Víctor intentó cortar la comunión con todas las iglesias de Asia.",
-     "ver": "real",
-     "busca": "File:Gezicht op Rome, RP-P-OB-59.708.jpg",
-     "como": "copia"
+     "texto": "EXCOMULGAR A TODA ASIA"
     },
     {
      "dice": "Wand escribe: Víctor excomulgó a las iglesias recalcitrantes. Esto, sin embargo, levantó una ola de protestas.",
@@ -784,35 +681,34 @@
      "autor": "J. W. C. Wand, p. 83"
     },
     {
-     "dice": "Uno de los que protestó fue Ireneo, el que había conocido a Policarpo. Le recordó a Víctor que los obispos anteriores habían vivido en paz con los del catorce.",
+     "dice": "Ireneo, obispo en la Galia, le escribió para frenarlo: le recordó que los obispos anteriores habían vivido en paz con los del catorce.",
      "ver": "real",
      "busca": "File:H. Ireneüs van Lyon, kerkvader, RP-P-1896-A-19368-1262.jpg",
      "como": "copia"
     },
     {
-     "dice": "Eusebio lo dice en pocas palabras: no agradó esto a todos los obispos. La ruptura no se concretó del todo.",
+     "dice": "La ruptura no se concretó. Pero la diferencia quedó abierta durante más de un siglo.",
      "ver": "stock",
-     "busca": "pexels:40359902",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Pero el camino ya estaba marcado. Las iglesias de Asia siguieron guardando el catorce, cada vez más solas.",
-     "ver": "stock",
-     "busca": "pexels:39047634",
-     "alt_busca": ""
+     "busca": "pexels:7317665",
+     "alt_busca": "candle extinguished"
     }
    ],
    "gancho": {
-    "dice": "Lo que Aniceto y Víctor no lograron, lo iba a lograr un emperador.",
+    "dice": "Y en ese tiempo, el imperio cambió de dueño.",
     "ver": "real",
-    "busca": "File:Portret in profiel van de Romeinse keizer Constantijn de Grote, RP-P-BI-1874.jpg"
+    "busca": "File:Jean-Léon Gérôme - The Christian Martyrs' Last Prayer - Walters 37113.jpg"
    }
   },
   {
-   "titulo": "Abolición en Nicea, año 325",
+   "titulo": "El emperador de la cruz",
    "tomas": [
     {
-     "dice": "A comienzos del siglo cuarto, los cristianos sufrieron la persecución más dura de todas, bajo el emperador Diocleciano.",
+     "dice": "Durante el siglo tercero, los cristianos vivieron entre períodos de calma y persecuciones terribles.",
+     "ver": "real",
+     "busca": "File:Jean-Léon Gérôme - The Christian Martyrs' Last Prayer - Walters 37113.jpg"
+    },
+    {
+     "dice": "La última, la más dura, empezó en el año 303 bajo el emperador Diocleciano.",
      "ver": "real",
      "busca": "File:Jean-Léon Gérôme - The Christian Martyrs' Last Prayer - Walters 37113.jpg",
      "rotulo": "Roma · año 303"
@@ -820,11 +716,11 @@
     {
      "dice": "Iglesias destruidas, libros quemados, obispos en prisión.",
      "ver": "stock",
-     "busca": "pexels:11688878",
-     "alt_busca": ""
+     "busca": "pexels:6652545",
+     "alt_busca": "burning fire dark"
     },
     {
-     "dice": "Diez años después, todo cambió. Un general llamado Constantino peleaba por el trono.",
+     "dice": "Diez años después, todo cambió. Un general llamado Constantino peleaba por el trono de Roma.",
      "ver": "real",
      "busca": "File:Portret in profiel van de Romeinse keizer Constantijn de Grote, RP-P-BI-1874.jpg",
      "como": "copia"
@@ -836,23 +732,56 @@
      "rotulo": "Puente Milvio · 312"
     },
     {
-     "dice": "Ganó. Y desde entonces favoreció a los cristianos.",
+     "dice": "Ganó la batalla. Y desde entonces favoreció a los cristianos.",
      "ver": "real",
      "busca": "File:Slag bij de Milvische brug, RP-P-OB-35.331.jpg"
     },
     {
-     "dice": "Los obispos dejaron de ser perseguidos y pasaron a ser escuchados por el emperador.",
+     "dice": "En el año 313 se acabó la persecución. Los obispos dejaron de ser perseguidos y pasaron a ser escuchados por el poder.",
      "ver": "stock",
-     "busca": "pexels:11199370",
-     "alt_busca": ""
+     "busca": "pexels:16746856",
+     "alt_busca": "light rays clouds"
     },
     {
-     "dice": "Constantino quería un solo imperio con una sola fe.",
+     "dice": "Pero Constantino quería algo más: un solo imperio, con una sola fe.",
      "ver": "frase",
      "texto": "UN SOLO IMPERIO, UNA SOLA FE"
     },
     {
-     "dice": "Nicea, verano del año 325. Unos trescientos obispos se reúnen en el palacio imperial.",
+     "dice": "Y esa fe estaba dividida por discusiones sobre la naturaleza de Cristo y sobre la fecha de la Pascua.",
+     "ver": "real",
+     "busca": "File:Bisschoppen van het concilie van Nicea, RP-P-OB-51.185.jpg"
+    },
+    {
+     "dice": "Para él, que cada región celebrara en un día distinto era un desorden.",
+     "ver": "stock",
+     "busca": "pexels:41335346",
+     "alt_busca": "old coins"
+    },
+    {
+     "dice": "Y había algo más: en muchas ciudades, los cristianos todavía dependían del calendario de las comunidades judías para saber cuándo caía el catorce.",
+     "ver": "stock",
+     "busca": "pexels:164686",
+     "alt_busca": "old book pages candle"
+    },
+    {
+     "dice": "Para un imperio que quería una religión propia, eso también era un problema.",
+     "ver": "stock",
+     "busca": "pexels:5207503",
+     "alt_busca": "wax seal document"
+    }
+   ],
+   "gancho": {
+    "dice": "Así que convocó a todos los obispos del imperio a una ciudad de Asia Menor.",
+    "ver": "real",
+    "busca": "File:Nicaea icon.jpg"
+   }
+  },
+  {
+   "titulo": "Nicea, año 325",
+   "tomas": [
+    {
+     "dice": "En el año 325 se reunió el concilio de Nicea, el primero de toda la Iglesia.",
      "ver": "real",
      "busca": "File:Eerste Concilie van Nicea Concilium Nicenum (titel op object) Liber Chronicarum (serietitel), RP-P-2016-49-71-2.jpg",
      "rotulo": "Nicea · año 325"
@@ -869,6 +798,34 @@
      "busca": "File:Bisschoppen van het concilie van Nicea, RP-P-OB-51.185.jpg"
     },
     {
+     "dice": "La decisión fue que todos celebraran la fiesta el mismo día, y no siguiendo el cálculo judío del catorce de Nisán.",
+     "ver": "real",
+     "busca": "File:Nicaea icon.jpg"
+    },
+    {
+     "dice": "Las actas de ese debate no se conservaron. Lo que sí se conserva es la carta que Constantino envió a las iglesias después.",
+     "ver": "stock",
+     "busca": "pexels:366791",
+     "alt_busca": "wax seal document"
+    },
+    {
+     "dice": "Allí escribió: pareció indigno que en la celebración de esta santísima fiesta siguiéramos la costumbre de los judíos.",
+     "ver": "cita",
+     "texto": "Pareció *indigno* que en la celebración de esta santísima fiesta siguiéramos *la costumbre de los judíos*.",
+     "autor": "Constantino, Vida de Constantino III.18"
+    },
+    {
+     "dice": "Y pidió que los cristianos no tuvieran nada en común con ellos, con palabras de un desprecio que hoy cuesta leer.",
+     "ver": "stock",
+     "busca": "pexels:4061215",
+     "alt_busca": "candle extinguished smoke"
+    },
+    {
+     "dice": "El motivo no era un versículo. Era separarse.",
+     "ver": "frase",
+     "texto": "EL MOTIVO ERA SEPARARSE"
+    },
+    {
      "dice": "La Historia de la Iglesia de la BAC lo resume así: el Concilio primero de Nicea pidió que todas las Iglesias celebraran la fiesta de Pascua en un mismo día.",
      "ver": "cita",
      "texto": "El Concilio I de Nicea pidió que *todas las Iglesias* celebraran la fiesta de Pascua *en un mismo día*.",
@@ -881,58 +838,39 @@
      "autor": "Historia de la Iglesia I, BAC, p. 150"
     },
     {
-     "dice": "Desde entonces, la Pascua cristiana se aleja de la fecha de la Biblia. A veces cae unos días después del catorce, y a veces casi un mes más tarde.",
-     "ver": "stock",
-     "busca": "pexels:33234762",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Calcularla se volvió tan complicado que durante siglos hubo tablas y cálculos solo para eso.",
-     "ver": "stock",
-     "busca": "pexels:366791",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Una regla que no aparece en la Biblia. Y que todavía se usa hoy para fijar la Semana Santa.",
+     "dice": "Ese cálculo todavía se usa hoy, con pequeñas diferencias entre las iglesias de Oriente y Occidente.",
      "ver": "stock",
      "busca": "pexels:10531646",
-     "alt_busca": ""
+     "alt_busca": "full moon church"
     },
     {
-     "dice": "Después, Constantino escribió a todas las iglesias. En su carta dice: pareció indigno que en la celebración de esta santísima fiesta siguiéramos la costumbre de los judíos.",
-     "ver": "cita",
-     "texto": "Pareció *indigno* que en esta santísima fiesta siguiéramos *la costumbre de los judíos*.",
-     "autor": "Constantino, en Eusebio, Vida de Constantino III.18"
-    },
-    {
-     "dice": "Y pidió no tener nada en común con ellos, con palabras de un desprecio que hoy cuesta leer.",
-     "ver": "stock",
-     "busca": "pexels:6274899",
-     "alt_busca": ""
-    },
-    {
-     "dice": "El motivo no era un versículo. Era separarse.",
-     "ver": "frase",
-     "texto": "EL MOTIVO ERA SEPARARSE"
-    },
-    {
-     "dice": "La fecha que guardaron Juan, Felipe y Policarpo quedó, desde ese día, fuera de la norma.",
+     "dice": "Algunos historiadores ven en Nicea un acuerdo para la unidad. Otros, el momento en que una costumbre apostólica quedó fuera de la ley.",
      "ver": "real",
      "busca": "File:Boekverbranding tijdens het Concilie van Nicea, RP-P-1906-4113.jpg"
+    },
+    {
+     "dice": "Las dos lecturas parten del mismo hecho.",
+     "ver": "frase",
+     "texto": "EL MISMO HECHO"
     }
    ],
    "gancho": {
-    "dice": "Y los que siguieron guardándola pronto supieron lo que eso significaba.",
-    "ver": "stock",
-    "busca": "pexels:35297018",
-    "alt_busca": ""
+    "dice": "Y los que siguieron guardando el catorce pronto descubrieron lo que eso significaba.",
+    "ver": "real",
+    "busca": "File:Polycarp of Smyrna.jpg"
    }
   },
   {
-   "titulo": "Después de Nicea",
+   "titulo": "Fuera de la Iglesia",
    "tomas": [
     {
-     "dice": "Pocos años después, el primer canon del sínodo de Antioquía decía: si un obispo, presbítero o diácono celebra la Pascua con los judíos, será ajeno a la Iglesia.",
+     "dice": "Pocos años después de Nicea, un sínodo reunido en Antioquía fue más lejos.",
+     "ver": "stock",
+     "busca": "pexels:15873606",
+     "alt_busca": "old documents"
+    },
+    {
+     "dice": "Su primer canon decía: si un obispo, presbítero o diácono celebra la Pascua con los judíos, será ajeno a la Iglesia.",
      "ver": "cita",
      "texto": "Si un obispo, presbítero o diácono celebra la Pascua *con los judíos*, será *ajeno a la Iglesia*.",
      "autor": "Sínodo de Antioquía, canon 1"
@@ -940,8 +878,13 @@
     {
      "dice": "A los fieles que insistieran, los excomulgaba.",
      "ver": "stock",
-     "busca": "pexels:10480463",
-     "alt_busca": ""
+     "busca": "pexels:35297018",
+     "alt_busca": "prison door old"
+    },
+    {
+     "dice": "La fecha de Juan y de Policarpo ahora era motivo de expulsión.",
+     "ver": "frase",
+     "texto": "AHORA ERA MOTIVO DE EXPULSIÓN"
     },
     {
      "dice": "En el año 428, una ley del imperio nombró a los del catorce entre los grupos considerados herejes.",
@@ -950,84 +893,73 @@
      "como": "copia"
     },
     {
-     "dice": "Se cuenta que algunos siguieron celebrándola a escondidas, en lugares apartados, lejos de las ciudades.",
+     "dice": "Poco a poco, las comunidades cuartodecimanas se fueron apagando de la historia.",
      "ver": "stock",
-     "busca": "pexels:12444591",
-     "alt_busca": ""
+     "busca": "pexels:10838691",
+     "alt_busca": "candle extinguished smoke"
     },
     {
-     "dice": "Poco a poco, sus comunidades se apagaron.",
+     "dice": "Su memoria quedó casi solo en las páginas de quienes les dieron la razón a sus adversarios.",
      "ver": "stock",
-     "busca": "pexels:29047032",
-     "alt_busca": ""
+     "busca": "pexels:12944758",
+     "alt_busca": "old books stack"
     },
     {
-     "dice": "La costumbre de Juan y de Policarpo terminó llamada herejía.",
+     "dice": "Hay un detalle curioso: en castellano, la fiesta nunca perdió su nombre hebreo.",
+     "ver": "real",
+     "busca": "File:Het Pascha, RP-T-1880-A-97.jpg"
+    },
+    {
+     "dice": "Pascua viene de Pésaj, a través del griego pascha.",
      "ver": "frase",
-     "texto": "TERMINÓ LLAMADA HEREJÍA"
+     "texto": "PÉSAJ · PASCHA · PASCUA"
     },
     {
-     "dice": "Hacia el año 387, en Antioquía, el predicador Juan Crisóstomo todavía reprochaba a cristianos que seguían guardando la Pascua en la fecha antigua.",
+     "dice": "En italiano es Pasqua, en francés Pâques, en griego Pascha.",
      "ver": "stock",
-     "busca": "pexels:3083808",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Más de sesenta años después de Nicea, la costumbre de Asia no había desaparecido del todo. Pero ya era la costumbre de unos pocos, perseguida y mal vista.",
-     "ver": "stock",
-     "busca": "pexels:12282174",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Hay un libro de la Biblia que habla de un poder que se levantaría contra el Altísimo: el libro de Daniel.",
-     "ver": "real",
-     "busca": "File:Daniëls droom van de vier dieren, RP-P-1988-312-184.jpg"
-    },
-    {
-     "dice": "Y dice de él: hablará palabras contra el Altísimo, y a los santos del Altísimo quebrantará, y pensará en mudar los tiempos y la ley.",
-     "ver": "cita",
-     "texto": "Hablará palabras contra el Altísimo… y *pensará en mudar los tiempos* y la ley.",
-     "autor": "Daniel 7:25"
-    },
-    {
-     "dice": "¿Podría ser que esta historia sea una forma en que se cumplió esa profecía?",
-     "ver": "real",
-     "busca": "File:Het visioen van Daniël, RP-P-2006-86.jpg"
-    },
-    {
-     "dice": "Las fuentes no lo afirman. Pero tampoco lo descartan. Lo que sí muestran es cómo se cambió un tiempo que estaba en la ley.",
-     "ver": "stock",
-     "busca": "pexels:9807244",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Hay un detalle que quedó: en castellano, la fiesta nunca perdió su nombre hebreo. Pascua viene de Pésaj.",
-     "ver": "real",
-     "busca": "File:Het Pascha, RP-T-1880-A-97.jpg",
-     "como": "copia"
+     "busca": "pexels:6752324",
+     "alt_busca": "old book pages candle"
     }
    ],
    "gancho": {
-    "dice": "Pero en el norte de Europa, la fiesta iba a recibir otro nombre. Y otros símbolos.",
+    "dice": "Pero en dos idiomas del norte de Europa pasó algo distinto. Y la explicación la dio un monje.",
     "ver": "real",
     "busca": "File:The Venerable Bede translates John 1902.jpg"
    }
   },
   {
-   "titulo": "Huevos, conejos y una diosa",
+   "titulo": "El mes de la diosa",
    "tomas": [
     {
-     "dice": "Año 725. Un monje inglés, Beda, escribe sobre los nombres antiguos de los meses.",
+     "dice": "Norte de Inglaterra, año 725. Un monje llamado Beda escribe un libro sobre cómo medir el tiempo.",
      "ver": "real",
      "busca": "File:The Venerable Bede translates John 1902.jpg",
-     "rotulo": "Beda · año 725",
+     "rotulo": "Jarrow · año 725",
      "como": "copia"
     },
     {
-     "dice": "Sobre abril dice: Eosturmonath, que ahora se traduce como mes pascual, se llamaba así por una diosa suya llamada Eostre, en cuyo honor celebraban fiestas.",
+     "dice": "Se llama De temporum ratione: sobre el cálculo de los tiempos.",
+     "ver": "real",
+     "busca": "File:Monsters De temporum ratione 63r.jpg",
+     "como": "copia"
+    },
+    {
+     "dice": "En el capítulo quince explica los nombres de los meses que usaban los ingleses antes de ser cristianos.",
+     "ver": "stock",
+     "busca": "pexels:17262454",
+     "alt_busca": "old manuscript pages"
+    },
+    {
+     "dice": "Sobre el mes de abril, escribe: Eosturmonath, que ahora se traduce como mes pascual, se llamaba así por una diosa suya llamada Eostre, en cuyo honor celebraban fiestas en ese mes.",
      "ver": "cita",
-     "texto": "Eosturmonath… se llamaba así por *una diosa suya llamada Eostre*, en cuyo honor *celebraban fiestas*.",
+     "texto": "Eosturmonath… se llamaba así por *una diosa suya llamada Eostre*, en cuyo honor *celebraban fiestas* en ese mes.",
      "autor": "Beda, De temporum ratione 15"
+    },
+    {
+     "dice": "Y agrega que ahora, con el nombre de esa antigua celebración, llaman a la fiesta pascual.",
+     "ver": "stock",
+     "busca": "pexels:10480463",
+     "alt_busca": "old book light"
     },
     {
      "dice": "De Eostre viene Easter, el nombre inglés de la Pascua.",
@@ -1035,180 +967,458 @@
      "texto": "EOSTRE · EASTER"
     },
     {
-     "dice": "En 1835, el escritor alemán Jacob Grimm propuso que esa diosa se llamaba Ostara entre los germanos.",
+     "dice": "Mil años después, en 1835, Jacob Grimm, el de los cuentos, buscó a esa diosa en Alemania.",
      "ver": "real",
-     "busca": "File:Hanfstaengl, Franz - Jacob Grimm (1785-1863) (Zeno Fotografie).jpg"
+     "busca": "File:Hanfstaengl, Franz - Jacob Grimm (1785-1863) (Zeno Fotografie).jpg",
+     "rotulo": "Jacob Grimm · 1835",
+     "como": "copia"
     },
     {
-     "dice": "Así la imaginó un pintor en 1884. No existe ninguna imagen antigua de ella.",
+     "dice": "Propuso que se llamaba Ostara, como la palabra alemana Ostern, y la describió como una diosa de la aurora y la luz de primavera.",
      "ver": "real",
      "busca": "File:Ostara by Johannes Gehrts.jpg",
-     "rotulo": "Ostara · Johannes Gehrts, 1884"
+     "como": "copia"
     },
     {
-     "dice": "Beda es la única fuente antigua sobre Eostre. En 1958 aparecieron en Alemania más de ciento cincuenta piedras romanas dedicadas a unas diosas de nombre parecido.",
-     "ver": "real",
-     "busca": "File:Monsters De temporum ratione 63r.jpg"
-    },
-    {
-     "dice": "Por eso muchos expertos creen que existió. Otros lo dudan. Se discute.",
+     "dice": "Pero Grimm la reconstruyó a partir de la palabra. No encontró ningún texto antiguo que la nombrara.",
      "ver": "stock",
-     "busca": "pexels:14788566",
-     "alt_busca": ""
+     "busca": "pexels:40359902",
+     "alt_busca": "old book pages"
     },
     {
-     "dice": "En el siglo diecinueve, otro autor alemán sugirió que la liebre era el animal de esa diosa. Tampoco hay una fuente antigua que lo diga.",
+     "dice": "Aquí empieza el debate.",
+     "ver": "frase",
+     "texto": "AQUÍ EMPIEZA EL DEBATE"
+    },
+    {
+     "dice": "Durante mucho tiempo, varios estudiosos pensaron que Beda pudo haber inventado a Eostre.",
      "ver": "stock",
-     "busca": "pexels:12024968",
-     "alt_busca": ""
+     "busca": "pexels:12444591",
+     "alt_busca": "old books"
     },
     {
-     "dice": "El conejo que trae huevos aparece escrito por primera vez en Alemania, en 1682.",
+     "dice": "Pero en 1958, cerca de Colonia, aparecieron más de ciento cincuenta piedras romanas dedicadas a unas diosas llamadas Austriahenas.",
+     "ver": "stock",
+     "busca": "pexels:37533517",
+     "alt_busca": "old stone ruins"
+    },
+    {
+     "dice": "Su nombre se parece al de Eostre. Para muchos expertos, eso sugiere que diosas así existieron de verdad.",
+     "ver": "stock",
+     "busca": "pexels:11199370",
+     "alt_busca": "light rays"
+    },
+    {
+     "dice": "Lo seguro: una sola línea de Beda. Lo discutido: todo lo demás.",
+     "ver": "frase",
+     "texto": "UNA SOLA LÍNEA"
+    }
+   ],
+   "gancho": {
+    "dice": "Y de esa línea, siglos después, alguien sacó un conejo.",
+    "ver": "real",
+    "busca": "File:Albrecht Dürer - Hare, 1502 - Google Art Project.jpg"
+   }
+  },
+  {
+   "titulo": "El conejo que pone huevos",
+   "tomas": [
+    {
+     "dice": "La liebre siempre llamó la atención: se reproduce muy rápido y en la Antigüedad se la asociaba a la fertilidad.",
      "ver": "real",
      "busca": "File:Albrecht Dürer - Hare, 1502 - Google Art Project.jpg",
      "rotulo": "Alberto Durero · 1502"
     },
     {
-     "dice": "Los emigrantes alemanes lo llevaron a América. En el siglo diecinueve llegaron las postales y el chocolate.",
+     "dice": "Pero el primer texto que habla de una liebre que trae huevos en Pascua es de 1682, en Alemania.",
+     "ver": "real",
+     "busca": "File:Konijn bij volle maan, RP-P-1999-561.jpg"
+    },
+    {
+     "dice": "Un médico, Georg Franck von Franckenau, escribió que en algunas regiones se decía a los niños que la liebre de Pascua ponía los huevos.",
+     "ver": "stock",
+     "busca": "pexels:13208025",
+     "alt_busca": "old book pages candle"
+    },
+    {
+     "dice": "La llamaban Osterhase: la liebre de Pascua.",
+     "ver": "frase",
+     "texto": "OSTERHASE"
+    },
+    {
+     "dice": "Los emigrantes alemanes la llevaron a Pensilvania en el siglo dieciocho.",
+     "ver": "real",
+     "busca": "File:Deutscher Ostergruß.jpg"
+    },
+    {
+     "dice": "Y en el siglo diecinueve llegaron las postales, los dulces y el conejo de chocolate.",
+     "ver": "real",
+     "busca": "File:Easter Bunny Postcard 1900.jpg",
+     "como": "copia"
+    },
+    {
+     "dice": "Las imprentas de Alemania llenaron el mundo de tarjetas con conejos, huevos y pollitos.",
      "ver": "real",
      "busca": "File:Easter Greetings 1907 - postcard of Easter Bunnies driving automobile with giant Easter Egg.jpg",
      "como": "copia"
     },
     {
-     "dice": "El huevo, en cambio, es un símbolo de vida mucho más antiguo que el cristianismo. Ya aparece decorado en tumbas de Egipto y de Sumeria.",
+     "dice": "¿Y la diosa? En 1874, el estudioso Adolf Holtzmann propuso que la liebre era su animal sagrado.",
+     "ver": "stock",
+     "busca": "pexels:18358576",
+     "alt_busca": "old books stack"
+    },
+    {
+     "dice": "No tenía ninguna prueba. Él mismo admitió que no podía explicar a la liebre de Pascua.",
+     "ver": "real",
+     "busca": "File:Ostara by Johannes Gehrts.jpg",
+     "como": "copia"
+    },
+    {
+     "dice": "Según la Biblioteca del Congreso de Estados Unidos, ningún documento antiguo une a la liebre ni a los huevos con Eostre.",
+     "ver": "stock",
+     "busca": "pexels:29047032",
+     "alt_busca": "old book pages"
+    },
+    {
+     "dice": "La conexión con la diosa es una teoría moderna.",
+     "ver": "frase",
+     "texto": "UNA TEORÍA MODERNA"
+    },
+    {
+     "dice": "Pero eso no responde la otra pregunta: ¿de dónde vienen los huevos?",
+     "ver": "stock",
+     "busca": "pexels:7282040",
+     "alt_busca": "easter decor bunny eggs"
+    }
+   ],
+   "gancho": {
+    "dice": "Y ahí la historia es mucho, mucho más antigua.",
+    "ver": "stock",
+    "busca": "pexels:31681834",
+    "alt_busca": "easter bunny nest eggs"
+   }
+  },
+  {
+   "titulo": "El huevo antes que la Pascua",
+   "tomas": [
+    {
+     "dice": "Hace unos sesenta mil años, en el sur de África, alguien grabó dibujos en cáscaras de huevo de avestruz.",
+     "ver": "stock",
+     "busca": "pexels:2099696",
+     "alt_busca": "decorated eggs"
+    },
+    {
+     "dice": "Hace unos cinco mil años, huevos de avestruz decorados acompañaban a los muertos en tumbas de Sumeria y de Egipto.",
+     "ver": "stock",
+     "busca": "pexels:3083808",
+     "alt_busca": "fire embers"
+    },
+    {
+     "dice": "Para muchos pueblos antiguos, el huevo era la imagen de la vida que sale de algo que parece muerto.",
      "ver": "stock",
      "busca": "pexels:31485357",
-     "alt_busca": ""
+     "alt_busca": "colorful eggs"
     },
     {
-     "dice": "En la Edad Media, la Iglesia prohibía comer huevos antes de Pascua. Al terminar el ayuno se decoraban y se regalaban.",
+     "dice": "En Persia, en el año nuevo de primavera, el Nowruz, se pintan huevos desde hace siglos, aunque no se sabe desde cuándo.",
+     "ver": "stock",
+     "busca": "pexels:31497497",
+     "alt_busca": "painted eggs"
+    },
+    {
+     "dice": "El huevo era un símbolo mucho antes del cristianismo.",
+     "ver": "frase",
+     "texto": "ANTES DEL CRISTIANISMO"
+    },
+    {
+     "dice": "Los historiadores también dan otra explicación, más práctica.",
+     "ver": "stock",
+     "busca": "pexels:12282174",
+     "alt_busca": "old manuscript"
+    },
+    {
+     "dice": "En la Edad Media, la Iglesia prohibía comer huevos durante los cuarenta días antes de Pascua.",
+     "ver": "stock",
+     "busca": "pexels:22880023",
+     "alt_busca": "bread table"
+    },
+    {
+     "dice": "Las gallinas seguían poniendo. Al terminar el ayuno había huevos de sobra, y se decoraban y regalaban.",
      "ver": "stock",
      "busca": "pexels:6964311",
-     "alt_busca": ""
+     "alt_busca": "bowl eggs bunny"
     },
     {
-     "dice": "Hay quienes van más lejos y lo unen con Babel y con Semíramis. Esa teoría viene de un libro de 1853 y no tiene fuentes antiguas.",
+     "dice": "En 1290, las cuentas del rey Eduardo primero de Inglaterra registran cuatrocientos cincuenta huevos para teñir o dorar en Pascua.",
+     "ver": "stock",
+     "busca": "pexels:9807244",
+     "alt_busca": "old coins"
+    },
+    {
+     "dice": "Y se cuenta que los cristianos de Mesopotamia los teñían de rojo, por la sangre de Cristo.",
+     "ver": "stock",
+     "busca": "pexels:33829411",
+     "alt_busca": "blood moon"
+    },
+    {
+     "dice": "Un símbolo antiguo, reutilizado por la Iglesia.",
+     "ver": "frase",
+     "texto": "UN SÍMBOLO ANTIGUO, REUTILIZADO"
+    },
+    {
+     "dice": "Lo que ninguna fuente muestra es a un apóstol regalando huevos.",
+     "ver": "stock",
+     "busca": "pexels:33234762",
+     "alt_busca": "old bible"
+    }
+   ],
+   "gancho": {
+    "dice": "Pero hay quienes van mucho más lejos, hasta una torre en Babilonia.",
+    "ver": "real",
+    "busca": "File:Toren van Babel, RP-P-OB-44.148.jpg"
+   }
+  },
+  {
+   "titulo": "La teoría de Babel",
+   "tomas": [
+    {
+     "dice": "En 1853, un pastor escocés llamado Alexander Hislop publicó un libro que todavía se comparte en internet: Las dos Babilonias.",
+     "ver": "real",
+     "busca": "File:Two-babylons.jpg",
+     "rotulo": "Alexander Hislop · 1853",
+     "como": "copia"
+    },
+    {
+     "dice": "Según Hislop, Nimrod, el rey que construyó Babel, fue adorado como dios después de su muerte.",
+     "ver": "real",
+     "busca": "File:Nimrod laat de Toren van Babel bouwen Royaalbijbel (serietitel), RP-P-1903-A-23075.jpg"
+    },
+    {
+     "dice": "Su esposa, Semíramis, se habría convertido en diosa de la fertilidad y del huevo.",
+     "ver": "real",
+     "busca": "File:Ninus biedt Semiramis zijn kroon aan, RP-P-1930-144.jpg"
+    },
+    {
+     "dice": "Su hijo Tamuz, en el dios que muere y renace en primavera.",
+     "ver": "real",
+     "busca": "File:Toren van Babel, RP-P-OB-44.148.jpg"
+    },
+    {
+     "dice": "Y la Pascua, según él, sería esa misma fiesta con otro nombre.",
+     "ver": "frase",
+     "texto": "¿LA MISMA FIESTA?"
+    },
+    {
+     "dice": "Es una historia que atrapa. Pero conviene mirarla con cuidado.",
+     "ver": "real",
+     "busca": "File:Nimrod laat de Toren van Babel bouwen Royaalbijbel (serietitel), RP-P-1903-A-23075.jpg"
+    },
+    {
+     "dice": "La Semíramis histórica fue una reina asiria del siglo noveno antes de Cristo, mucho después de la época que la Biblia atribuye a Nimrod.",
+     "ver": "real",
+     "busca": "File:Koningin Semiramis verneemt nieuws over de Babylonische opstand, RP-P-OB-50.561.jpg"
+    },
+    {
+     "dice": "Ningún texto antiguo la vincula con huevos ni con una fiesta de primavera. Gran parte del relato de Hislop no tiene fuentes.",
      "ver": "real",
      "busca": "File:Two-babylons.jpg",
      "como": "copia"
     },
     {
-     "dice": "Lo seguro: ninguno de estos símbolos viene de los apóstoles.",
+     "dice": "Y el parecido entre Easter e Ishtar solo funciona en inglés: en castellano la fiesta se llama Pascua.",
+     "ver": "real",
+     "busca": "File:Het Pascha, RP-T-1880-A-97.jpg"
+    },
+    {
+     "dice": "Por eso, la teoría de Babel se discute.",
      "ver": "frase",
-     "texto": "NINGUNO VIENE DE LOS APÓSTOLES"
+     "texto": "LA TEORÍA DE BABEL SE DISCUTE"
     },
     {
-     "dice": "Cada primavera se venden millones de conejos y huevos de chocolate.",
-     "ver": "stock",
-     "busca": "pexels:11544450",
-     "alt_busca": ""
+     "dice": "Pero hay algo que la Biblia sí menciona sobre Tamuz.",
+     "ver": "real",
+     "busca": "Het visioen van Ezechiël RP-P"
     },
     {
-     "dice": "Pero muy pocos saben que Jesús pidió recordar una cena, en una fecha, para anunciar su muerte.",
+     "dice": "El profeta Ezequiel, en una visión, ve algo en la puerta del templo: mujeres que estaban allí sentadas endechando a Tammuz.",
+     "ver": "cita",
+     "texto": "Mujeres que estaban allí sentadas *endechando a Tammuz*.",
+     "autor": "Ezequiel 8:14, Reina-Valera 1909"
+    },
+    {
+     "dice": "Para el profeta, mezclar ritos paganos con la adoración a Dios era una abominación.",
      "ver": "stock",
-     "busca": "pexels:28575706",
-     "alt_busca": ""
+     "busca": "pexels:28491144",
+     "alt_busca": "church interior dark"
     }
    ],
    "gancho": {
-    "dice": "Volvamos a Éfeso. A la carta.",
-    "ver": "real",
-    "busca": "File:Gezicht op Efeze, RP-P-1896-A-19368-771.jpg"
+    "dice": "Y esa idea, la de mezclar, es la que muchos ven repetida en la historia de la Pascua.",
+    "ver": "stock",
+    "busca": "pexels:39018962",
+    "alt_busca": "candle flame dark"
    }
   },
   {
-   "titulo": "Obedecer a Dios",
+   "titulo": "Lo que queda",
    "tomas": [
     {
-     "dice": "Éfeso, a fines del siglo segundo. Polícrates termina de escribir.",
-     "ver": "real",
-     "busca": "File:Gezicht op Efeze met tempel en standbeeld, RP-P-1916-410.jpg",
-     "rotulo": "Éfeso"
-    },
-    {
-     "dice": "No sabe si Roma lo va a expulsar. No sabe si su costumbre va a sobrevivir.",
+     "dice": "Resumamos lo que dicen las fuentes, sin adornos.",
      "ver": "stock",
-     "busca": "pexels:25381408",
-     "alt_busca": ""
+     "busca": "pexels:16514852",
+     "alt_busca": "old letters quill"
     },
     {
-     "dice": "Solo sabe lo que recibió de los que vinieron antes: de Juan, de Policarpo, de los mártires de su tierra.",
-     "ver": "stock",
-     "busca": "pexels:33829411",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Por eso cierra su carta con esa frase: mejores hombres que yo han dicho: debemos obedecer a Dios antes que a los hombres.",
-     "ver": "cita",
-     "texto": "Mejores hombres que yo han dicho: *Debemos obedecer a Dios* antes que a los hombres.",
-     "autor": "Polícrates de Éfeso"
-    },
-    {
-     "dice": "Unos ciento treinta años después, un emperador y un concilio decidieron otra cosa.",
+     "dice": "Jesús celebró la Pascua el catorce de Nisán y pidió que se recordara su muerte.",
      "ver": "real",
-     "busca": "File:Nicaea icon.jpg"
+     "busca": "File:Laatste avondmaal, RP-P-OB-6973.jpg"
     },
     {
-     "dice": "¿Fue solo una decisión política? ¿O hubo algo más detrás?",
+     "dice": "Las iglesias de Asia la guardaron en esa fecha y decían haberlo aprendido de Juan.",
+     "ver": "real",
+     "busca": "File:Johannes de evangelist op Patmos, RP-P-OB-4320.jpg"
+    },
+    {
+     "dice": "Roma impuso el domingo y, en el año 325, el emperador y el concilio de Nicea lo hicieron ley para todos.",
+     "ver": "real",
+     "busca": "File:Eerste Concilie van Nicea Concilium Nicenum (titel op object) Liber Chronicarum (serietitel), RP-P-2016-49-71-2.jpg"
+    },
+    {
+     "dice": "Después vinieron el nombre de Eostre, el conejo y los huevos.",
+     "ver": "real",
+     "busca": "File:Easter Postcard circa 1910.jpg",
+     "como": "copia"
+    },
+    {
+     "dice": "Ninguna de esas costumbres está en la Biblia. Ningún apóstol las practicó.",
+     "ver": "frase",
+     "texto": "NINGÚN APÓSTOL LAS PRACTICÓ"
+    },
+    {
+     "dice": "Lo que sigue en debate es cuánto vienen de cultos paganos y cuánto de costumbres populares que la Iglesia adoptó.",
+     "ver": "stock",
+     "busca": "pexels:14788566",
+     "alt_busca": "old books"
+    },
+    {
+     "dice": "Hoy, algunos grupos cristianos volvieron a celebrar la cena el catorce de Nisán, como en los primeros siglos.",
+     "ver": "stock",
+     "busca": "pexels:12024968",
+     "alt_busca": "bread table"
+    },
+    {
+     "dice": "Para la mayoría, en cambio, la Pascua es chocolate, vacaciones y huevos de colores.",
+     "ver": "stock",
+     "busca": "pexels:2072158",
+     "alt_busca": "chocolate bunny"
+    },
+    {
+     "dice": "Cada año se venden millones de conejos de chocolate en todo el mundo.",
+     "ver": "stock",
+     "busca": "pexels:11544450",
+     "alt_busca": "chocolate display"
+    },
+    {
+     "dice": "Y muy pocos saben que, en otro tiempo, recordar la cena en su fecha podía costarte la expulsión de la Iglesia.",
+     "ver": "stock",
+     "busca": "pexels:28575706",
+     "alt_busca": "prison door"
+    }
+   ],
+   "gancho": {
+    "dice": "Y queda la pregunta del principio.",
+    "ver": "real",
+    "busca": "File:Nicaea icon.jpg"
+   }
+  },
+  {
+   "titulo": "¿Solo un calendario?",
+   "tomas": [
+    {
+     "dice": "Volvamos a Nicea, al verano del año 325.",
+     "ver": "real",
+     "busca": "File:Nicaea icon.jpg",
+     "rotulo": "Nicea · año 325",
+     "como": "copia"
+    },
+    {
+     "dice": "Un emperador decide que la fiesta de Jesús ya no debe parecerse a la de su pueblo.",
+     "ver": "real",
+     "busca": "File:Portret in profiel van de Romeinse keizer Constantijn de Grote, RP-P-BI-1874.jpg",
+     "como": "copia"
+    },
+    {
+     "dice": "Unos siglos después, esa fiesta lleva en algunos idiomas el nombre de una diosa y se llena de símbolos más antiguos que la propia Biblia.",
+     "ver": "real",
+     "busca": "File:Ostara by Johannes Gehrts.jpg",
+     "como": "copia"
+    },
+    {
+     "dice": "¿Fue solo política? ¿Solo un deseo de unidad?",
      "ver": "frase",
      "texto": "¿SOLO POLÍTICA?"
     },
     {
-     "dice": "Esa respuesta no la dan las fuentes. La da cada uno.",
+     "dice": "Hay quienes ven detrás algo más. El libro de Daniel habla de un poder que se levantaría contra el Altísimo.",
+     "ver": "real",
+     "busca": "File:Daniëls droom van de vier dieren, RP-P-1988-312-184.jpg"
+    },
+    {
+     "dice": "Y dice de él: hablará palabras contra el Altísimo, y a los santos del Altísimo quebrantará, y pensará en mudar los tiempos y la ley.",
+     "ver": "cita",
+     "texto": "Hablará palabras contra el Altísimo… y *pensará en mudar los tiempos* y la ley.",
+     "autor": "Daniel 7:25, Reina-Valera 1909"
+    },
+    {
+     "dice": "¿Pudo ser una estrategia más antigua que cualquier emperador, para que la memoria de aquella cena se perdiera entre conejos y huevos?",
+     "ver": "real",
+     "busca": "File:Het visioen van Daniël, RP-P-2006-86.jpg"
+    },
+    {
+     "dice": "Las fuentes no responden eso. Esa respuesta es tuya.",
+     "ver": "frase",
+     "texto": "ESA RESPUESTA ES TUYA"
+    },
+    {
+     "dice": "Lo que sí muestran es que una noche, en Jerusalén, alguien partió el pan y dijo: haced esto en memoria de mí.",
      "ver": "real",
      "busca": "File:Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg"
     },
     {
-     "dice": "Hoy la fiesta tiene huevos, conejos, chocolate y el nombre de una diosa. Y casi nadie conoce los nombres de Polícrates, Traseas o Sagaris.",
+     "dice": "Y que durante generaciones hubo quienes lo guardaron tal como lo recibieron.",
      "ver": "stock",
-     "busca": "pexels:2072158",
-     "alt_busca": ""
-    },
-    {
-     "dice": "La historia no lo esconde. Está en Eusebio, en Wand, en la Historia de la Iglesia de la BAC. Solo hay que leerla.",
-     "ver": "stock",
-     "busca": "pexels:28491144",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Lo que sí sabemos es que una noche, en Jerusalén, alguien partió el pan y dijo: haced esto en memoria de mí.",
-     "ver": "stock",
-     "busca": "pexels:18358576",
-     "alt_busca": ""
-    },
-    {
-     "dice": "Y que hubo quienes lo guardaron tal como lo recibieron. Aunque les costara todo.",
-     "ver": "stock",
-     "busca": "pexels:39018962",
-     "alt_busca": ""
+     "busca": "pexels:6274899",
+     "alt_busca": "candle flame"
     }
    ]
   }
  ],
  "shorts": [
   {
-   "gancho": "Desafió al obispo de Roma por una fecha",
-   "capitulo": 5,
-   "cierre": "La historia completa está en el video del canal.",
-   "texto": "Hacia el año 190, el obispo de Roma, Víctor, quiso obligar a todas las iglesias a celebrar la Pascua en domingo. Casi todas aceptaron. Menos las de Asia. El obispo de Éfeso, Polícrates, le escribió una carta. Le dijo que ellos guardaban el día exacto, el catorce de Nisán, sin añadir ni quitar. Y nombró a sus testigos: el apóstol Felipe, el apóstol Juan, Policarpo, el discípulo de Juan que murió en la hoguera. Todos guardaron ese día según el Evangelio. Y terminó así: mejores hombres que yo han dicho que debemos obedecer a Dios antes que a los hombres."
-  },
-  {
-   "gancho": "Ochenta y seis años le he servido",
-   "capitulo": 3,
-   "cierre": "La historia completa está en el video del canal.",
-   "texto": "Policarpo era obispo de Esmirna y había sido discípulo del apóstol Juan. Guardaba la Pascua el catorce de Nisán, como lo había visto hacer a los apóstoles. Hacia el año 155 viajó a Roma y discutió con el obispo Aniceto, que celebraba en domingo. Ninguno convenció al otro, pero se separaron en paz. Poco después, en Esmirna, lo arrestaron. Le ofrecieron la libertad si maldecía a Cristo. Según la carta de su iglesia, respondió: ochenta y seis años le he servido y ningún mal me ha hecho. Lo quemaron en el estadio. Tenía más de ochenta años."
-  },
-  {
-   "gancho": "¿Chocolate en la última cena?",
-   "capitulo": 8,
-   "cierre": "La historia completa está en el video del canal.",
-   "texto": "Jesús celebró la Pascua con una cena: pan, una copa y un pedido, haced esto en memoria de mí. ¿Y los huevos y el conejo? No aparecen en la Biblia. El conejo que trae huevos aparece escrito por primera vez en Alemania, en 1682. El nombre inglés de la fiesta, Easter, viene según un monje del siglo ocho de una diosa llamada Eostre. Y el huevo ya era un símbolo de vida en tumbas de Egipto, miles de años antes. Ninguno de esos símbolos viene de los apóstoles. Llegaron mucho después."
-  },
-  {
-   "gancho": "El concilio que cambió la Pascua",
+   "gancho": "Un emperador cambió la Pascua en el año 325",
    "capitulo": 6,
    "cierre": "La historia completa está en el video del canal.",
-   "texto": "En el año 325, el emperador Constantino reunió a unos trescientos obispos en Nicea. Uno de los temas fue la fecha de la Pascua. Muchas iglesias de Asia la celebraban el catorce de Nisán, como decían haberlo recibido del apóstol Juan. El concilio pidió que todas la celebraran el mismo día, y desde entonces se fijó el domingo siguiente a la luna llena de primavera, una regla que no está en la Biblia. Constantino escribió que era indigno seguir la costumbre de los judíos. Pocos años después, quien guardara el catorce podía ser expulsado de la Iglesia."
+   "texto": "Desde los tiempos de los apóstoles, muchas iglesias de Asia recordaban la muerte de Jesús el catorce de Nisán, la fecha de la Pascua bíblica. Decían haberlo aprendido del apóstol Juan. Pero en el año 325, el emperador Constantino reunió a unos trescientos obispos en Nicea y decidió que todos celebraran el mismo día, y no según esa costumbre. Después escribió a las iglesias que era indigno seguir la costumbre de los judíos en la fiesta más santa. Pocos años más tarde, un sínodo en Antioquía declaró ajenos a la Iglesia a los clérigos que siguieran guardando el catorce. La fecha de los apóstoles se volvió motivo de expulsión."
+  },
+  {
+   "gancho": "El anciano que discutió con el obispo de Roma",
+   "capitulo": 3,
+   "cierre": "La historia completa está en el video del canal.",
+   "texto": "Hacia el año 155, un anciano llamado Policarpo viajó desde Esmirna hasta Roma. Había sido discípulo del apóstol Juan. En Roma habló con el obispo Aniceto sobre la fecha de la Pascua. Policarpo la guardaba el catorce de Nisán, como lo había visto hacer a Juan. Aniceto prefería el domingo. Ninguno convenció al otro, pero se separaron en paz. Poco después, Policarpo fue arrestado y le exigieron negar a Cristo. Según la carta de su iglesia, respondió: ochenta y seis años le he servido y ningún mal me ha hecho. Lo quemaron en el estadio de Esmirna."
+  },
+  {
+   "gancho": "El conejo de Pascua no está en la Biblia",
+   "capitulo": 9,
+   "cierre": "La historia completa está en el video del canal.",
+   "texto": "¿De dónde salió el conejo que trae huevos en Pascua? No de la Biblia: allí no aparece. El primer texto que lo menciona es de 1682, en Alemania. Un médico escribió que en algunas regiones se decía a los niños que la liebre de Pascua ponía los huevos. Los emigrantes alemanes la llevaron a América, y en el siglo diecinueve llegaron las postales y el conejo de chocolate. Muchos dicen que era el animal de una diosa llamada Ostara. Pero esa idea apareció recién en 1874, sin pruebas. Según la Biblioteca del Congreso de Estados Unidos, ningún documento antiguo lo confirma."
+  },
+  {
+   "gancho": "El nombre de la Pascua en inglés viene de una diosa",
+   "capitulo": 8,
+   "cierre": "La historia completa está en el video del canal.",
+   "texto": "En castellano, la fiesta se llama Pascua, de la palabra hebrea Pésaj. Pero en inglés se llama Easter. ¿Por qué? En el año 725, un monje inglés llamado Beda escribió que el mes de abril se llamaba Eosturmonath por una diosa llamada Eostre, en cuyo honor se celebraban fiestas en ese mes. Y que de ahí tomó su nombre la fiesta. Durante mucho tiempo se pensó que Beda la había inventado. Pero en 1958 aparecieron en Alemania más de ciento cincuenta piedras romanas dedicadas a unas diosas con un nombre muy parecido. Una sola línea de Beda, y un debate que sigue abierto."
   }
- ]
+ ],
+ "canal_nombre": "Tinta y Ceniza"
 }
