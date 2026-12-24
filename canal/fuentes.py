@@ -118,6 +118,23 @@ def stock(busqueda: str, carpeta: Path, cuantas: int = 1, evitar: set | None = N
     if not busqueda or os.environ.get("IMAGENES") == "prueba":
         return []
     import requests
+    m = re.fullmatch(r"pexels:(\d+)", busqueda.strip())
+    if m:   # foto de Pexels elegida a mano para esta frase: se baja directo, sin clave
+        pid = m.group(1)
+        url = f"https://www.pexels.com/photo/{pid}/"
+        if evitar is not None and url in evitar:
+            return []
+        try:
+            rr = requests.get(f"https://images.pexels.com/photos/{pid}/pexels-photo-{pid}.jpeg?auto=compress&cs=tinysrgb&w=2600",
+                              headers=AGENTE, timeout=60)
+            rr.raise_for_status()
+            if evitar is not None:
+                evitar.add(url)
+            return [{"archivo": str(_guardar(rr.content, carpeta / f"s-pexels-{pid}.jpg")), "titulo": "Foto de Pexels",
+                     "autor": "", "licencia": "Licencia de Pexels", "url": url, "banco": "Pexels"}]
+        except Exception as e:
+            print(f"[stock] Pexels {pid}: no se pudo bajar ({type(e).__name__} {str(e)[:100]})", file=sys.stderr)
+            return []
     evitar = evitar if evitar is not None else set()
     candidatas = []
     for clave, f in (("PEXELS_API_KEY", _pexels), ("PIXABAY_API_KEY", _pixabay), ("FOTOS_LIBRES", _nasa), ("FOTOS_LIBRES", _openverse)):
