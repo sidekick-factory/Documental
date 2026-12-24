@@ -634,8 +634,9 @@
    "gancho": {
     "dice": "Lo que iba a encontrar en esos números le costaría años de lucha.",
     "ver": "stock",
-    "busca": "red planet mars",
-    "pide": "the red planet mars as a bright reddish star over a dark landscape at night"
+    "busca": "pexels:12498725",
+    "pide": "the red planet mars as a bright reddish star over a dark landscape at night",
+    "alt_busca": "red planet mars"
    }
   },
   {
@@ -1073,9 +1074,8 @@
     {
      "dice": "No sabemos si fue así. Pero él lo cargó como una culpa.",
      "ver": "stock",
-     "busca": "pexels:3728298",
-     "pide": "rain running down a small window at night, a candle inside",
-     "alt_busca": "rain window night"
+     "busca": "rain window night",
+     "pide": "rain running down a small window at night, a candle inside"
     }
    ],
    "gancho": {
@@ -1214,7 +1214,7 @@
     {
      "dice": "Para entender la tercera ley no hacen falta fórmulas.",
      "ver": "stock",
-     "busca": "pexels:12498725",
+     "busca": "pexels:33173621",
      "pide": "a brass orrery with planets on a dark table",
      "alt_busca": "planets solar system"
     },
@@ -1711,9 +1711,8 @@
     {
      "dice": "Pero quedaron las palabras que él mismo había preparado para su tumba. Decían:",
      "ver": "stock",
-     "busca": "pexels:14325290",
-     "pide": "an old stone grave inscription covered with moss",
-     "alt_busca": "old stone inscription"
+     "busca": "old stone inscription",
+     "pide": "an old stone grave inscription covered with moss"
     },
     {
      "dice": "medí los cielos, ahora mido las sombras de la tierra. Mi mente era del cielo, la sombra de mi cuerpo yace aquí.",
@@ -1731,7 +1730,7 @@
     {
      "dice": "Kepler respondió con calma.",
      "ver": "stock",
-     "busca": "pexels:4996846",
+     "busca": "pexels:12282174",
      "pide": "a calm night sky with a few stars over a quiet river",
      "alt_busca": "calm night sky"
     },

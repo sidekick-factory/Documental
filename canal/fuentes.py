@@ -125,8 +125,11 @@ def stock(busqueda: str, carpeta: Path, cuantas: int = 1, evitar: set | None = N
         if evitar is not None and url in evitar:
             return []
         try:
-            rr = requests.get(f"https://images.pexels.com/photos/{pid}/pexels-photo-{pid}.jpeg?auto=compress&cs=tinysrgb&w=2600",
-                              headers=AGENTE, timeout=60)
+            for ext in ("jpeg", "png", "jpg"):   # algunas fotos están guardadas como png
+                rr = requests.get(f"https://images.pexels.com/photos/{pid}/pexels-photo-{pid}.{ext}?auto=compress&cs=tinysrgb&w=2600",
+                                  headers=AGENTE, timeout=60)
+                if rr.status_code != 404:
+                    break
             rr.raise_for_status()
             if evitar is not None:
                 evitar.add(url)
