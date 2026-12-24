@@ -141,17 +141,10 @@
     "alt_busca": "planets solar system orbit"
    },
    {
-    "dice": "Se llama Johannes Kepler.",
+    "dice": "Se llama Johannes Kepler. Para defenderla, dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes.",
     "ver": "frase",
     "texto": "SE LLAMA JOHANNES KEPLER",
     "busca": "File:Johannes-kepler-tabulae-rudolphinae-google-arts-culture.jpg"
-   },
-   {
-    "dice": "Para defenderla, dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes.",
-    "ver": "stock",
-    "pide": "a man in a black 17th century coat riding a horse along a muddy country road under grey clouds, seen from behind",
-    "busca": "pexels:1462348",
-    "alt_busca": "horse rider country road"
    },
    {
     "dice": "Pero hay algo que vuelve esta historia todavía más extraña.",
@@ -240,17 +233,10 @@
      "alt_busca": "old wooden door dark"
     },
     {
-     "dice": "Su padre, Heinrich, era un soldado a sueldo, violento, que se iba a pelear guerras ajenas y un día ya no volvió.",
+     "dice": "Su padre, Heinrich, era un soldado a sueldo, violento, que se iba a pelear guerras ajenas y un día ya no volvió. Su madre, Katharina, era hija de un posadero.",
      "ver": "real",
      "busca": "File:Landsknechte, Inventarnummer 42,41.jpg",
      "alt": "old sword armor"
-    },
-    {
-     "dice": "Su madre, Katharina, era hija de un posadero.",
-     "ver": "stock",
-     "pide": "the interior of a 16th century German village inn, wooden tables, a woman in an apron, firelight",
-     "busca": "pexels:5662826",
-     "alt_busca": "old tavern interior"
     },
     {
      "dice": "Tenía mal carácter, discutía con los vecinos y sabía de hierbas y remedios.",
@@ -383,17 +369,10 @@
      "busca": "Cellarius Harmonia Macrocosmica Copernican"
     },
     {
-     "dice": "En 1594, a punto de terminar teología, le llegó una noticia que no esperaba.",
+     "dice": "En 1594, a punto de terminar teología, le llegó una noticia que no esperaba. En Graz, en Austria, necesitaban un profesor de matemáticas, y sus superiores lo eligieron a él.",
      "ver": "real",
      "busca": "File:Eggenberg (Merian).jpg",
      "rotulo": "Graz · 1594"
-    },
-    {
-     "dice": "En Graz, en Austria, necesitaban un profesor de matemáticas, y sus superiores lo eligieron a él.",
-     "ver": "stock",
-     "pide": "an old Austrian city on a river below a castle hill, late 16th century, view from a distance",
-     "alt_busca": "",
-     "busca": "pexels:31899496"
     },
     {
      "dice": "Kepler no quería ir. Sentía que lo alejaban de su vocación.",
@@ -550,19 +529,11 @@
      "busca": "pexels:32767032"
     },
     {
-     "dice": "Kepler era luterano. Le ofrecieron quedarse si cambiaba de fe. Se negó.",
+     "dice": "Kepler era luterano. Le ofrecieron quedarse si cambiaba de fe. Se negó. En 1600 tuvo que abandonar la ciudad con su esposa, Barbara, y su hijastra, perdiendo buena parte de lo que tenían.",
      "ver": "stock",
      "busca": "pexels:7790776",
      "pide": "an open lutheran bible on a wooden table in a plain room",
      "alt_busca": "old bible open"
-    },
-    {
-     "dice": "En 1600 tuvo que abandonar la ciudad con su esposa, Barbara, y su hijastra, perdiendo buena parte de lo que tenían.",
-     "ver": "stock",
-     "pide": "a family with a loaded horse cart leaving through a city gate on a cold morning, 1600, seen from behind",
-     "busca": "pexels:14638286",
-     "rotulo": "Graz · 1600",
-     "alt_busca": "horse cart road"
     },
     {
      "dice": "Fue a Praga.",
@@ -595,19 +566,11 @@
      "busca": "File:Brahe Uraniborg 1598.jpg"
     },
     {
-     "dice": "Pero desconfiaban el uno del otro, y Tycho le mostraba los datos con cuentagotas.",
+     "dice": "Pero desconfiaban el uno del otro, y Tycho le mostraba los datos con cuentagotas. En octubre de 1601, Tycho enfermó y murió en pocos días.",
      "ver": "stock",
      "busca": "pexels:366791",
      "pide": "a locked wooden chest with papers sticking out, candlelight",
      "alt_busca": "old papers locked box"
-    },
-    {
-     "dice": "En octubre de 1601, Tycho enfermó y murió en pocos días.",
-     "ver": "stock",
-     "pide": "a dying nobleman in a canopy bed in a dark 1601 room, people standing around with candles",
-     "busca": "pexels:12715452",
-     "rotulo": "Praga · octubre de 1601",
-     "alt_busca": "candles dark room"
     },
     {
      "dice": "Según contaron quienes estaban con él, repetía una frase en su delirio: que no parezca que he vivido en vano.",
@@ -641,13 +604,7 @@
    "titulo": "La guerra con Marte",
    "tomas": [
     {
-     "dice": "Kepler la llamó su guerra con Marte.",
-     "ver": "stock",
-     "busca": "mars planet",
-     "pide": "a bright reddish star low in the night sky above a city of towers"
-    },
-    {
-     "dice": "Durante años intentó que la órbita del planeta encajara en un círculo perfecto, como todos creían desde la antigüedad.",
+     "dice": "Kepler la llamó su guerra con Marte. Durante años intentó que la órbita del planeta encajara en un círculo perfecto, como todos creían desde la antigüedad.",
      "ver": "real",
      "busca": "Astronomia nova Mars orbit diagram",
      "como": "copia"
@@ -783,19 +740,11 @@
      "alt": "antique telescope brass"
     },
     {
-     "dice": "Galileo casi no le respondió. Kepler siguió defendiéndolo igual.",
+     "dice": "Galileo casi no le respondió. Kepler siguió defendiéndolo igual. En 1611, Praga se llenó de soldados.",
      "ver": "stock",
      "busca": "pexels:15873606",
      "pide": "a stack of folded letters tied with string on a desk",
      "alt_busca": "old letters envelopes"
-    },
-    {
-     "dice": "En 1611, Praga se llenó de soldados.",
-     "ver": "stock",
-     "pide": "soldiers with muskets and pikes filling a cobbled square of an old city, smoke, 1611",
-     "busca": "pexels:18122013",
-     "rotulo": "Praga · 1611",
-     "alt_busca": "old city square"
     },
     {
      "dice": "El emperador Rodolfo, su protector, fue obligado por su propio hermano a ceder el poder, y murió al año siguiente.",
@@ -818,18 +767,11 @@
      "alt_busca": "wooden toy"
     },
     {
-     "dice": "Pocos meses después murió su esposa, Barbara.",
+     "dice": "Pocos meses después murió su esposa, Barbara. Kepler quedó solo con dos hijos pequeños, sin protector y sin sueldo seguro.",
      "ver": "stock",
      "pide": "a funeral procession of a few mourners in black walking through a snowy churchyard, 1611",
      "busca": "pexels:6771012",
      "alt_busca": "cemetery fog"
-    },
-    {
-     "dice": "Kepler quedó solo con dos hijos pequeños, sin protector y sin sueldo seguro.",
-     "ver": "stock",
-     "busca": "pexels:7930485",
-     "pide": "an empty wooden chair by a window in a bare room, grey light",
-     "alt_busca": "empty chair window"
     },
     {
      "dice": "Se mudó a Linz, en Austria, como profesor.",
@@ -847,18 +789,11 @@
      "alt_busca": "old letter handwriting"
     },
     {
-     "dice": "con sus virtudes y defectos, como quien compara órbitas.",
+     "dice": "con sus virtudes y defectos, como quien compara órbitas. Eligió a Susanna, una joven huérfana y humilde. Fue un buen matrimonio.",
      "ver": "stock",
      "busca": "pexels:13208025",
      "pide": "an old brass balance scale on a desk with papers",
      "alt_busca": "old scale balance"
-    },
-    {
-     "dice": "Eligió a Susanna, una joven huérfana y humilde. Fue un buen matrimonio.",
-     "ver": "stock",
-     "pide": "a modest 17th century wedding in a small church, a young bride and groom seen from behind",
-     "busca": "pexels:12266311",
-     "alt_busca": "old church wedding"
     },
     {
      "dice": "Pero los años no le dieron respiro: varios de los hijos que tuvieron murieron siendo muy pequeños. Kepler seguía calculando. Era su forma de no hundirse.",
@@ -936,32 +871,18 @@
      "alt_busca": "shadows dark alley"
     },
     {
-     "dice": "Y para empeorar las cosas, según cuentan los historiadores que estudiaron las actas,",
+     "dice": "Y para empeorar las cosas, según cuentan los historiadores que estudiaron las actas, Katharina intentó arreglar el asunto ofreciéndole una copa de plata al funcionario local.",
      "ver": "stock",
      "busca": "pexels:16514852",
      "pide": "piles of old court documents tied with string in an archive",
      "alt_busca": "old documents archive"
     },
     {
-     "dice": "Katharina intentó arreglar el asunto ofreciéndole una copa de plata al funcionario local.",
-     "ver": "stock",
-     "pide": "an old woman offering a silver goblet to a stern official sitting at a desk, 17th century office",
-     "busca": "pexels:31184288",
-     "alt_busca": "silver goblet"
-    },
-    {
-     "dice": "Eso solo la hundió más.",
+     "dice": "Eso solo la hundió más. En esos años, en el sur de Alemania, miles de personas fueron juzgadas por brujería, y muchas terminaron en la hoguera.",
      "ver": "stock",
      "busca": "pexels:9807244",
      "pide": "rain falling on a cobbled street at night, a single lantern",
      "alt_busca": "rain dark"
-    },
-    {
-     "dice": "En esos años, en el sur de Alemania, miles de personas fueron juzgadas por brujería, y muchas terminaron en la hoguera.",
-     "ver": "stock",
-     "pide": "an old woman standing before stern judges at a long wooden table in a dim courtroom, 1620",
-     "alt_busca": "",
-     "busca": "pexels:14766052"
     },
     {
      "dice": "Kepler, el matemático del emperador, recibió la noticia lejos, en Linz.",
@@ -1043,18 +964,11 @@
      "alt_busca": "candle flame dark"
     },
     {
-     "dice": "un hijo que escribe sobre una madre que sabe de hierbas y habla con espíritus,",
+     "dice": "un hijo que escribe sobre una madre que sabe de hierbas y habla con espíritus, mientras su madre real, que sabe de hierbas, es acusada de hechicera.",
      "ver": "stock",
      "pide": "an old woman grinding herbs in a mortar by a window, seen from behind",
      "busca": "pexels:5480036",
      "alt_busca": "mortar pestle herbs"
-    },
-    {
-     "dice": "mientras su madre real, que sabe de hierbas, es acusada de hechicera.",
-     "ver": "stock",
-     "pide": "villagers pointing at an old woman standing alone in a muddy street, 1615",
-     "busca": "pexels:13517378",
-     "alt_busca": "old woman alone"
     },
     {
      "dice": "Años más tarde, en las notas que agregó al texto, Kepler sospechó que su sueño había dado munición a quienes hablaban contra ella. No sabemos si fue así. Pero él lo cargó como una culpa.",
@@ -1092,18 +1006,11 @@
      "busca": "pexels:24738018"
     },
     {
-     "dice": "Tenía más de setenta años.",
+     "dice": "Tenía más de setenta años. Estuvo así catorce meses, y su familia tuvo que pagar incluso a los guardias que la vigilaban.",
      "ver": "stock",
      "pide": "an old woman's wrinkled hands with an iron shackle on the wrist, straw floor, close-up",
      "busca": "pexels:5140412",
      "alt_busca": "rusty chains"
-    },
-    {
-     "dice": "Estuvo así catorce meses, y su familia tuvo que pagar incluso a los guardias que la vigilaban.",
-     "ver": "stock",
-     "pide": "two guards playing dice at a table beside a prison cell door, candlelight, 1620",
-     "busca": "pexels:32868382",
-     "alt_busca": "old coins table"
     },
     {
      "dice": "Kepler podría haberse quedado lejos, cuidando su nombre y su puesto.",
@@ -1113,17 +1020,10 @@
      "alt_busca": "old road fog"
     },
     {
-     "dice": "No lo hizo.",
+     "dice": "No lo hizo. Dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes para defenderla.",
      "ver": "frase",
      "texto": "NO LO HIZO",
      "busca": "File:Johannes-kepler-tabulae-rudolphinae-google-arts-culture.jpg"
-    },
-    {
-     "dice": "Dejó sus libros, viajó a Württemberg y se metió de lleno en las leyes para defenderla.",
-     "ver": "stock",
-     "pide": "a man on horseback crossing a wooden bridge over a river at dusk, 1620, seen from behind",
-     "busca": "pexels:4082489",
-     "alt_busca": "horse bridge"
     },
     {
      "dice": "Leyó cada acusación. Respondió cada testimonio.",
@@ -1298,17 +1198,10 @@
      "alt_busca": "piano keys dark"
     },
     {
-     "dice": "¿Y la Tierra? Kepler escribió que la Tierra canta mi, fa, mi.",
+     "dice": "¿Y la Tierra? Kepler escribió que la Tierra canta mi, fa, mi. Y añadió que, por esas sílabas, se podía adivinar que en nuestro hogar reinan la miseria y el hambre.",
      "ver": "cita",
      "texto": "La Tierra canta *mi, fa, mi*.",
      "autor": "Johannes Kepler, La armonía del mundo, 1619"
-    },
-    {
-     "dice": "Y añadió que, por esas sílabas, se podía adivinar que en nuestro hogar reinan la miseria y el hambre.",
-     "ver": "stock",
-     "busca": "pexels:30596239",
-     "pide": "the earth at night seen from high above, dreamlike",
-     "alt_busca": "earth night"
     },
     {
      "dice": "Mi de miseria. Fa de fames, hambre en latín.",
@@ -1343,17 +1236,10 @@
      "busca": "pexels:16153573"
     },
     {
-     "dice": "Era una forma de quebrar a los acusados por el miedo. Muchos confesaban ahí mismo cualquier cosa.",
+     "dice": "Era una forma de quebrar a los acusados por el miedo. Muchos confesaban ahí mismo cualquier cosa. Katharina tenía setenta y cuatro años.",
      "ver": "real",
      "busca": "Daumenschraube",
      "alt": "rusty iron chains"
-    },
-    {
-     "dice": "Katharina tenía setenta y cuatro años.",
-     "ver": "stock",
-     "pide": "an old woman in a plain dress standing in a dark stone room facing a hooded man, seen from behind",
-     "busca": "pexels:7216020",
-     "alt_busca": "old woman shadow"
     },
     {
      "dice": "Según las actas del proceso, respondió que podían hacer con ella lo que quisieran, que aunque le arrancaran las venas una por una, no tenía nada que confesar.",
@@ -1381,17 +1267,10 @@
      "alt_busca": "door light"
     },
     {
-     "dice": "Su hijo había ganado.",
+     "dice": "Su hijo había ganado. Pero no pudo volver tranquila a su pueblo, donde algunos todavía querían verla muerta.",
      "ver": "frase",
      "texto": "SU HIJO HABÍA GANADO",
      "busca": "File:Johannes-kepler-tabulae-rudolphinae-google-arts-culture.jpg"
-    },
-    {
-     "dice": "Pero no pudo volver tranquila a su pueblo, donde algunos todavía querían verla muerta.",
-     "ver": "stock",
-     "pide": "a German village street at dusk with people watching from windows and doorways",
-     "busca": "pexels:18720262",
-     "alt_busca": "village dusk"
     },
     {
      "dice": "Murió en abril de 1622, seis meses después de salir libre.",
