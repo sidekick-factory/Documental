@@ -526,7 +526,54 @@
     },
     "nota": "El guion se escribió en el chat con tu plan de Claude: no tiene costo aparte medido."
    }
+  },
+  {
+   "id": "pascua-costumbre-pagana",
+   "tag": "doc-pascua-costumbre-pagana-20261224-2342",
+   "titulo": "Jesús nunca comió huevos de Pascua: la cena que un emperador cambió en el año 325",
+   "canal": "genios-es",
+   "idioma": "es",
+   "dia": "2026-12-24",
+   "issue": 15,
+   "largo": {
+    "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-pascua-costumbre-pagana-20261224-2342/largo.mp4",
+    "seg": 1543.5,
+    "miniatura": "https://github.com/sidekick-factory/Documental/releases/download/doc-pascua-costumbre-pagana-20261224-2342/miniatura.jpg"
+   },
+   "shorts": [
+    {
+     "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-pascua-costumbre-pagana-20261224-2342/short-1.mp4",
+     "seg": 52.5,
+     "titulo": "Un emperador cambió la Pascua en el año 325"
+    },
+    {
+     "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-pascua-costumbre-pagana-20261224-2342/short-2.mp4",
+     "seg": 50.6,
+     "titulo": "El anciano que discutió con el obispo de Roma"
+    },
+    {
+     "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-pascua-costumbre-pagana-20261224-2342/short-3.mp4",
+     "seg": 51.4,
+     "titulo": "El conejo de Pascua no está en la Biblia"
+    },
+    {
+     "url": "https://github.com/sidekick-factory/Documental/releases/download/doc-pascua-costumbre-pagana-20261224-2342/short-4.mp4",
+     "seg": 52.0,
+     "titulo": "El nombre de la Pascua en inglés viene de una diosa"
+    }
+   ],
+   "imagenes_reales": 160,
+   "minutos_maquina": 41.0,
+   "gasto": {
+    "total_usd": 0.0,
+    "por_etapa": {
+     "voz": 0.0,
+     "imagenes": 0.0,
+     "maquina": 0.0
+    },
+    "nota": "El guion se escribió en el chat con tu plan de Claude: no tiene costo aparte medido."
+   }
   }
  ],
- "actualizado": "2026-12-24T20:46:33+00:00"
+ "actualizado": "2026-12-24T23:42:37+00:00"
 }
