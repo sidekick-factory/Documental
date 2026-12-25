@@ -73,7 +73,13 @@
  "miniatura": {
   "persona": "La última cena",
   "busca": "File:Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg",
-  "objeto": "pexels:2072158",
+  "objeto": "pexels:6625194",
+  "objeto_recorte": [
+   0.12,
+   0.48,
+   0.68,
+   0.88
+  ],
   "versiones": [
    [
     "¿CHOCOLATE EN LA",
@@ -89,7 +95,7 @@
  "apertura": {
   "tomas": [
    {
-    "dice": "Nicea, en Asia Menor. Verano del año 325.",
+    "dice": "Año 325. Es verano en Nicea, una ciudad de la actual Turquía.",
     "ver": "real",
     "busca": "File:Nicaea icon.jpg",
     "rotulo": "Nicea · año 325",
@@ -116,13 +122,13 @@
     "busca": "File:Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg"
    },
    {
-    "dice": "Desde los tiempos de los apóstoles, muchas iglesias de Asia la celebraban el catorce de Nisán, el día de la Pascua en que Jesús celebró su última cena.",
+    "dice": "Muchas iglesias de Asia la celebraban el catorce de Nisán, el mismo día en que Jesús celebró la Pascua con sus discípulos, siguiendo su ejemplo.",
     "ver": "real",
     "busca": "File:Laatste Avondmaal, RP-P-OB-6999.jpg",
     "rotulo": "14 de Nisán"
    },
    {
-    "dice": "Decían haberlo recibido del apóstol Juan.",
+    "dice": "Decían que el apóstol Juan, que estuvo en aquella cena, la había guardado así con ellos.",
     "ver": "real",
     "busca": "File:Johannes de evangelist op Patmos, RP-P-OB-4320.jpg",
     "como": "copia"
@@ -283,14 +289,14 @@
      "autor": "Lucas 22:19"
     },
     {
-     "dice": "Esa misma noche fue arrestado. Al día siguiente lo crucificaron, mientras en el templo se sacrificaban los corderos de la Pascua.",
+     "dice": "Los corderos se sacrificaban la tarde del catorce. Esa noche, Jesús comió la Pascua con sus discípulos. Después fue arrestado, y al día siguiente, el quince, lo crucificaron.",
      "ver": "real",
      "busca": "File:Kruisiging van Christus, RP-P-OB-2191.jpg"
     },
     {
-     "dice": "Para sus seguidores, la coincidencia no era casual.",
+     "dice": "Para sus seguidores, él era el cordero de esa Pascua.",
      "ver": "frase",
-     "texto": "NO ERA CASUAL"
+     "texto": "ÉL ERA EL CORDERO"
     },
     {
      "dice": "Pablo lo escribió a los cristianos de Corinto, unos veinte años después.",
@@ -379,7 +385,7 @@
      "como": "copia"
     },
     {
-     "dice": "Para Policarpo, la fecha no era un detalle: era lo que había visto hacer a los apóstoles.",
+     "dice": "Para Policarpo, la fecha no era un detalle: era el ejemplo que Jesús había dado y que los apóstoles siguieron.",
      "ver": "real",
      "busca": "File:Polycarp of Smyrna.jpg",
      "como": "copia"
@@ -610,7 +616,39 @@
      "rotulo": "Éfeso"
     },
     {
-     "dice": "Polícrates le escribió una carta que Eusebio copió palabra por palabra. Es una de las voces más claras de aquella época. Esta es la carta entera.",
+     "dice": "Antes de leerla, una pregunta: ¿por qué hombres así se aferraban a una fecha, hasta arriesgar la vida?",
+     "ver": "real",
+     "busca": "File:Gezicht op een ruïne in Efeze met figuren langs een pad aan het water, RP-P-1904-2336.jpg"
+    },
+    {
+     "dice": "Para ellos, la Pascua del catorce no era una costumbre más. Era lo que Jesús hizo la noche antes de morir, y lo que les pidió repetir.",
+     "ver": "real",
+     "busca": "File:Laatste Avondmaal, RP-P-1950-61.jpg"
+    },
+    {
+     "dice": "Pablo lo había escrito a los corintios con estas palabras: sed imitadores de mí, así como yo de Cristo.",
+     "ver": "cita",
+     "texto": "Sed *imitadores de mí*, así como yo *de Cristo*.",
+     "autor": "1 Corintios 11:1"
+    },
+    {
+     "dice": "Imitar a Cristo incluía hacer lo que él hizo, el día en que lo hizo.",
+     "ver": "real",
+     "busca": "File:Laatste Avondmaal, RP-P-OB-6999.jpg"
+    },
+    {
+     "dice": "Y conocían una regla muy antigua de las Escrituras: no añadiréis a la palabra que yo os mando, ni disminuiréis de ella.",
+     "ver": "cita",
+     "texto": "*No añadiréis* a la palabra que yo os mando, *ni disminuiréis* de ella.",
+     "autor": "Deuteronomio 4:2"
+    },
+    {
+     "dice": "Por eso Polícrates empieza su carta con esa misma idea: sin añadir ni quitar.",
+     "ver": "real",
+     "busca": "File:Gezicht op Efeze met tempel en standbeeld, RP-P-1916-410.jpg"
+    },
+    {
+     "dice": "Polícrates le escribió a Víctor una carta que Eusebio copió palabra por palabra. Esta es la carta entera.",
      "ver": "stock",
      "busca": "pexels:7978824",
      "alt_busca": ""
@@ -668,6 +706,31 @@
      "ver": "cita",
      "texto": "Ellos… aprobaron esta carta, sabiendo que *no llevo en vano mis canas*, sino que siempre he vivido *en Cristo Jesús*.",
      "autor": "Polícrates de Éfeso, en Eusebio, Historia de la Iglesia V.24"
+    },
+    {
+     "dice": "Varios de los nombres de esa carta murieron como mártires: Policarpo, Traseas, Sagaris.",
+     "ver": "real",
+     "busca": "File:Polycarpus op de brandstapel doodgestoken, RP-P-OB-44.233.jpg"
+    },
+    {
+     "dice": "Dieron su vida por la fe que habían recibido. Y en esa fe, recordar la muerte de Jesús en su día era seguir su ejemplo.",
+     "ver": "real",
+     "busca": "File:Jean-Léon Gérôme - The Christian Martyrs' Last Prayer - Walters 37113.jpg"
+    },
+    {
+     "dice": "Dieron su vida por seguir un ejemplo.",
+     "ver": "frase",
+     "texto": "DIERON SU VIDA POR UN EJEMPLO"
+    },
+    {
+     "dice": "En Roma, en cambio, ya se habían cambiado muchas cosas: la fiesta se había movido al domingo, y el ayuno se alargaba hasta ese día.",
+     "ver": "real",
+     "busca": "File:Forum Romanum te Rome Veduta di Campo Vaccino (titel op object) Gezichten op Rome (serietitel) Vedute di Roma disegnate ed incise da Giambattista Piranesi architetto Ve(nez)iano (serietitel), RP-P-OB-39.335.jpg"
+    },
+    {
+     "dice": "Y su obispo quería que todas las iglesias hicieran lo mismo.",
+     "ver": "real",
+     "busca": "File:Gezicht op Rome, RP-P-1919-2038.jpg"
     },
     {
      "dice": "Víctor intentó separar de la comunión a todas las iglesias de Asia.",
@@ -844,7 +907,7 @@
      "alt_busca": "full moon church"
     },
     {
-     "dice": "Algunos historiadores ven en Nicea un acuerdo para la unidad. Otros, el momento en que una costumbre apostólica quedó fuera de la ley.",
+     "dice": "Algunos historiadores ven en Nicea un acuerdo para la unidad. Otros, el momento en que el ejemplo que Jesús dio, y que los apóstoles siguieron, quedó fuera de la ley.",
      "ver": "real",
      "busca": "File:Boekverbranding tijdens het Concilie van Nicea, RP-P-1906-4113.jpg"
     },
@@ -1399,7 +1462,7 @@
    "gancho": "Un emperador cambió la Pascua en el año 325",
    "capitulo": 6,
    "cierre": "La historia completa está en el video del canal.",
-   "texto": "Desde los tiempos de los apóstoles, muchas iglesias de Asia recordaban la muerte de Jesús el catorce de Nisán, la fecha de la Pascua bíblica. Decían haberlo aprendido del apóstol Juan. Pero en el año 325, el emperador Constantino reunió a unos trescientos obispos en Nicea y decidió que todos celebraran el mismo día, y no según esa costumbre. Después escribió a las iglesias que era indigno seguir la costumbre de los judíos en la fiesta más santa. Pocos años más tarde, un sínodo en Antioquía declaró ajenos a la Iglesia a los clérigos que siguieran guardando el catorce. La fecha de los apóstoles se volvió motivo de expulsión."
+   "texto": "Muchas iglesias de Asia recordaban la muerte de Jesús el catorce de Nisán, el día en que él celebró la Pascua con sus discípulos. Seguían su ejemplo, como lo había hecho el apóstol Juan. Pero en el año 325, el emperador Constantino reunió a unos trescientos obispos en Nicea y decidió que todos celebraran el mismo día, y no según esa costumbre. Después escribió a las iglesias que era indigno seguir la costumbre de los judíos en la fiesta más santa. Pocos años más tarde, un sínodo en Antioquía declaró ajenos a la Iglesia a los clérigos que siguieran guardando el catorce. Seguir el ejemplo de Jesús en esa fecha se volvió motivo de expulsión."
   },
   {
    "gancho": "El anciano que discutió con el obispo de Roma",

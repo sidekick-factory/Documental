@@ -113,7 +113,8 @@ def producir(g: dict, sal: Path, prueba=False, muestra=False) -> dict:
     miniaturas = []
     for i, v in enumerate(versiones[:1 if muestra else 3], 1):
         nombre_m = "miniatura.jpg" if i == 1 else f"miniatura-{i}.jpg"
-        M.miniatura(retrato, v, sal / nombre_m, mi.get("sub", ""), objeto=objeto if i == 1 or mi.get("objeto_en_todas") else None)
+        M.miniatura(retrato, v, sal / nombre_m, mi.get("sub", ""), objeto=objeto if i == 1 or mi.get("objeto_en_todas") else None,
+                    objeto_centro=mi.get("objeto_centro", (0.5, 0.5)), objeto_recorte=mi.get("objeto_recorte"))
         miniaturas.append(nombre_m)
     shorts = []
     musica_fondo = str(tr / "largo" / "musica" / "fondo.wav") if musica else None

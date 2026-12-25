@@ -223,7 +223,7 @@ def short(imagenes: list[str], audio: str, palabras: list, gancho: str, cierre: 
 
 # ------------------------------------------------------------------ miniatura
 def miniatura(retrato: str | None, lineas: list[str], salida: Path, sub: str = "", w=1280, h=720,
-              objeto: str | None = None) -> None:
+              objeto: str | None = None, objeto_centro=(0.5, 0.5), objeto_recorte=None) -> None:
     """Como las del canal de referencia: el retrato real en sepia a la izquierda sobre fondo oscuro, y a la derecha
     2 o 3 líneas enormes en letra condensada: la primera blanca, la última amarilla. Opcional, una línea chica abajo."""
     img = E.mesa(w, h).copy()
@@ -237,7 +237,7 @@ def miniatura(retrato: str | None, lineas: list[str], salida: Path, sub: str = "
             dm.line([(x, 0), (x, h)], fill=int(255 * min(1.0, max(0.0, (foto.width - x) / (foto.width * 0.45))) ** 1.3))
         img.paste(foto, (0, 0), mascara)
     if objeto:
-        _objeto_marcado(img, objeto, w, h)
+        _objeto_marcado(img, objeto, w, h, objeto_centro, objeto_recorte)
     d = ImageDraw.Draw(img)
     pal = [p.upper() for p in lineas[:3]] or ["?"]
     tam = int(h * (0.24 if len(pal) <= 2 else 0.18))
@@ -259,12 +259,16 @@ def miniatura(retrato: str | None, lineas: list[str], salida: Path, sub: str = "
     img.save(salida, quality=93)
 
 
-def _objeto_marcado(img, objeto: str, w: int, h: int) -> None:
+def _objeto_marcado(img, objeto: str, w: int, h: int, centro=(0.5, 0.5), recorte=None) -> None:
     """Lo que no encaja, en color y dentro de un círculo rojo sobre el retrato en sepia, con una flecha hacia el texto:
     la rareza que da intriga (por ejemplo, un huevo de chocolate sobre la mesa de la última cena)."""
     diam = int(h * 0.37)
     cx, cy = int(w * 0.125), int(h * 0.735)
-    foto = ImageOps.fit(Image.open(objeto).convert("RGB"), (diam, diam), centering=(0.5, 0.5))
+    foto = Image.open(objeto).convert("RGB")
+    if recorte:   # fracciones x0, y0, x1, y1 de la foto: para acercarse al objeto
+        fw, fh = foto.size
+        foto = foto.crop((int(recorte[0] * fw), int(recorte[1] * fh), int(recorte[2] * fw), int(recorte[3] * fh)))
+    foto = ImageOps.fit(foto, (diam, diam), centering=tuple(centro))
     foto = ImageEnhance.Color(ImageEnhance.Contrast(foto).enhance(1.15)).enhance(1.25)
     circ = Image.new("L", (diam, diam), 0)
     ImageDraw.Draw(circ).ellipse((0, 0, diam - 1, diam - 1), fill=255)
